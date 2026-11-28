@@ -659,7 +659,7 @@ export class ForesightCharacterSheet extends Component {
       this.FIELDS = [
         ...(fields || []),
         ...(fundamentals || []).flatMap((f: any) => [
-          { name: f.name, parent: null, years: f.basicYears ?? 1, thread: 'Magic', tags: ['fantasy'], note: `${f.note || ''} (Basic)`, magic: 'basic' },
+          { name: f.name, parent: null, years: f.basicYears ?? 2, thread: 'Magic', tags: ['fantasy'], note: `${f.note || ''} (Basic)`, magic: 'basic' },
           { name: `${f.name} (Advanced)`, parent: f.name, years: f.advancedYears ?? 3, thread: 'Magic', tags: ['fantasy'], note: `${f.note || ''} (Advanced — requires Magical Talent)`, magic: 'advanced' },
         ]),
       ]

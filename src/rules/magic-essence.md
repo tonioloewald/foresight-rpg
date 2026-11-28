@@ -3,7 +3,7 @@
 
 *imbue qualities/effects into a target (give) and draw power or qualities out (take); merged Instil & Tap. Taking effects are one complexity level harder than the matching giving effect — giving is easier than taking* *(formerly Instil + Tap)*
 
-A **Fundamental** — a Field of Magical Knowledge whose applications reach **touch** and last **immediate**; the usual props are **a fertile, living egg**. Learn it **Basic** (1 yr) for the easy end, **Advanced** (3 yr) for the deep.
+A **Fundamental** — a Field of Magical Knowledge whose applications reach **touch** and last **immediate**; the usual props are **a fertile, living egg**. Learn it **Basic** (2 yr) for the easy end; **Advanced** takes a further **3 yr** and needs the talent.
 
 Its **32 applications**, by intensity:
 

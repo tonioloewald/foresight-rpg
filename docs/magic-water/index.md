@@ -3,7 +3,7 @@
 
 *command water, liquids, and ice*
 
-A **Fundamental** — a Field of Magical Knowledge whose applications reach **30m** and last **5min**; the usual props are **a mouthful of water (consumed)**. Learn it **Basic** (1 yr) for the easy end, **Advanced** (3 yr) for the deep.
+A **Fundamental** — a Field of Magical Knowledge whose applications reach **30m** and last **5min**; the usual props are **a mouthful of water (consumed)**. Learn it **Basic** (2 yr) for the easy end; **Advanced** takes a further **3 yr** and needs the talent.
 
 Its **9 applications**, by intensity:
 

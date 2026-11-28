@@ -3,7 +3,7 @@
 
 *hasten, delay, or perceive the flow of time*
 
-A **Fundamental** — a Field of Magical Knowledge whose applications reach **10m** and last **10min**; the usual props are **a timepiece**. Learn it **Basic** (1 yr) for the easy end, **Advanced** (3 yr) for the deep.
+A **Fundamental** — a Field of Magical Knowledge whose applications reach **10m** and last **10min**; the usual props are **a timepiece**. Learn it **Basic** (2 yr) for the easy end; **Advanced** takes a further **3 yr** and needs the talent.
 
 Its **7 applications**, by intensity:
 

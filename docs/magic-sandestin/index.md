@@ -3,7 +3,7 @@
 
 *summon and bind magical servitor entities to carry complex effects*
 
-A **Fundamental** — a Field of Magical Knowledge whose applications reach **Note: the sandestin is created in the invoker's current** and last **24h**; the usual props are **based on intensity: 0 requires the brain of a bird;**. Learn it **Basic** (1 yr) for the easy end, **Advanced** (3 yr) for the deep.
+A **Fundamental** — a Field of Magical Knowledge whose applications reach **Note: the sandestin is created in the invoker's current** and last **24h**; the usual props are **based on intensity: 0 requires the brain of a bird;**. Learn it **Basic** (2 yr) for the easy end; **Advanced** takes a further **3 yr** and needs the talent.
 
 Its **6 applications**, by intensity:
 

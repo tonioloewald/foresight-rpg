@@ -3,7 +3,7 @@
 
 *command earth, stone, and metal*
 
-A **Fundamental** — a Field of Magical Knowledge whose applications reach **10m** and last **10min**; the usual props are **a piece of intrusive igneous rock (eg. granite), and**. Learn it **Basic** (1 yr) for the easy end, **Advanced** (3 yr) for the deep.
+A **Fundamental** — a Field of Magical Knowledge whose applications reach **10m** and last **10min**; the usual props are **a piece of intrusive igneous rock (eg. granite), and**. Learn it **Basic** (2 yr) for the easy end; **Advanced** takes a further **3 yr** and needs the talent.
 
 Its **12 applications**, by intensity:
 

@@ -3,7 +3,7 @@
 
 *hold a magical effect in reserve, released on a trigger or condition*
 
-A **Fundamental** — a Field of Magical Knowledge whose applications reach **infinite** and last **see below**; the usual props are **a leash, or an hourglass**. Learn it **Basic** (1 yr) for the easy end, **Advanced** (3 yr) for the deep.
+A **Fundamental** — a Field of Magical Knowledge whose applications reach **infinite** and last **see below**; the usual props are **a leash, or an hourglass**. Learn it **Basic** (2 yr) for the easy end; **Advanced** takes a further **3 yr** and needs the talent.
 
 Its **4 applications**, by intensity:
 

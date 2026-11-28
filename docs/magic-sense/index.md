@@ -3,7 +3,7 @@
 
 *grant, sharpen, or manipulate the senses* *(formerly Perception)*
 
-A **Fundamental** — a Field of Magical Knowledge whose applications reach **touch** and last **1 hour**; the usual props are **animal eyes, ears, tongues, lips, noses, etc. as**. Learn it **Basic** (1 yr) for the easy end, **Advanced** (3 yr) for the deep.
+A **Fundamental** — a Field of Magical Knowledge whose applications reach **touch** and last **1 hour**; the usual props are **animal eyes, ears, tongues, lips, noses, etc. as**. Learn it **Basic** (2 yr) for the easy end; **Advanced** takes a further **3 yr** and needs the talent.
 
 Its **8 applications**, by intensity:
 

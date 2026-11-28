@@ -3,7 +3,7 @@
 
 *command and conjure air, wind, and gases*
 
-A **Fundamental** — a Field of Magical Knowledge whose applications reach **40m** and last **2min**; the usual props are **a fan (or perhaps even an ardent admirer)**. Learn it **Basic** (1 yr) for the easy end, **Advanced** (3 yr) for the deep.
+A **Fundamental** — a Field of Magical Knowledge whose applications reach **40m** and last **2min**; the usual props are **a fan (or perhaps even an ardent admirer)**. Learn it **Basic** (2 yr) for the easy end; **Advanced** takes a further **3 yr** and needs the talent.
 
 Its **12 applications**, by intensity:
 

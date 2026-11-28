@@ -3,7 +3,7 @@
 
 *call creatures, spirits, or objects to you*
 
-A **Fundamental** — a Field of Magical Knowledge whose applications reach **varies** and last **until arrival**; the usual props are **a chime**. Learn it **Basic** (1 yr) for the easy end, **Advanced** (3 yr) for the deep.
+A **Fundamental** — a Field of Magical Knowledge whose applications reach **varies** and last **until arrival**; the usual props are **a chime**. Learn it **Basic** (2 yr) for the easy end; **Advanced** takes a further **3 yr** and needs the talent.
 
 Its **6 applications**, by intensity:
 

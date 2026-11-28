@@ -34,7 +34,7 @@ const fieldsRaw: any[] = await read('fields')
 // and an Advanced one, the latter gated behind the Magical Talent factor.
 const fundRaw: any[] = await read('magic-fundamentals')
 for (const f of fundRaw) {
-  fieldsRaw.push({ name: f.name, parent: null, years: f.basicYears ?? 1, thread: 'Magic', tags: ['fantasy'], magic: 'basic' })
+  fieldsRaw.push({ name: f.name, parent: null, years: f.basicYears ?? 2, thread: 'Magic', tags: ['fantasy'], magic: 'basic' })
   fieldsRaw.push({ name: `${f.name} (Advanced)`, parent: f.name, years: f.advancedYears ?? 3, thread: 'Magic', tags: ['fantasy'], magic: 'advanced' })
 }
 

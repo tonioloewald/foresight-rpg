@@ -3,7 +3,7 @@
 
 *sense and sway feelings* *(formerly Emotions)*
 
-A **Fundamental** — a Field of Magical Knowledge whose applications reach **10m** and last **varies**; the usual props are **a pen**. Learn it **Basic** (1 yr) for the easy end, **Advanced** (3 yr) for the deep.
+A **Fundamental** — a Field of Magical Knowledge whose applications reach **10m** and last **varies**; the usual props are **a pen**. Learn it **Basic** (2 yr) for the easy end; **Advanced** takes a further **3 yr** and needs the talent.
 
 Its **3 applications**, by intensity:
 

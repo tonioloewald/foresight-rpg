@@ -3,7 +3,7 @@
 
 *mind-to-mind contact and magical messaging*
 
-A **Fundamental** — a Field of Magical Knowledge whose applications reach **10m** and last **10min**; the usual props are **an earhorn**. Learn it **Basic** (1 yr) for the easy end, **Advanced** (3 yr) for the deep.
+A **Fundamental** — a Field of Magical Knowledge whose applications reach **10m** and last **10min**; the usual props are **an earhorn**. Learn it **Basic** (2 yr) for the easy end; **Advanced** takes a further **3 yr** and needs the talent.
 
 Its **9 applications**, by intensity:
 
