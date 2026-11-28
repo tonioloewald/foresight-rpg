@@ -128,6 +128,36 @@ export class ForesightCharacterSheet extends Component {
 
   private uid = () => 'b' + this.uidc++
 
+  /** Points left, right now. */
+  private get pts() {
+    return this.loaded ? R.pools(this.char, this.SKILLS, this.SKILLNAMES).pts : 0
+  }
+
+  /**
+   * Run a spending action, and if it takes the character into debt for the
+   * first time, ask. Declining undoes it.
+   *
+   * The tool warns, it does not forbid — but going over budget is the one
+   * overspend you can make without noticing, because it is the difference
+   * between two numbers rather than a rule with a name.
+   */
+  private async spending(apply: () => void, undo: () => void) {
+    const before = this.pts
+    apply()
+    const after = this.pts
+    if (after < 0 && before >= 0) {
+      const ok = await TosiDialog.confirm(
+        `That takes you ${-after} point${after === -1 ? '' : 's'} over budget. Spend them anyway?`
+      )
+      if (!ok) {
+        undo()
+        this.changed()
+        return
+      }
+    }
+    this.changed()
+  }
+
   private changed = () => {
     // touch() keeps the bound inputs (name/concept/wound/…) in sync, but the
     // derived views are rendered explicitly: queueRender() dedupes against the
@@ -143,9 +173,17 @@ export class ForesightCharacterSheet extends Component {
     const next = (c.buyBonus[a] || 0) + d
     // attributes sell DOWN to the floor (3) as well as buying up
     if ((c.base[a] || 0) + R.conferAttr(c, a) + next < R.ATTR_FLOOR) return
-    c.buyBonus[a] = next
-    R.clampSkills(c, this.SKILLS)
-    this.changed()
+    const prev = c.buyBonus[a] || 0
+    void this.spending(
+      () => {
+        c.buyBonus[a] = next
+        R.clampSkills(c, this.SKILLS)
+      },
+      () => {
+        c.buyBonus[a] = prev
+        R.clampSkills(c, this.SKILLS)
+      }
+    )
   }
 
   /**
@@ -167,8 +205,10 @@ export class ForesightCharacterSheet extends Component {
     }
     if (!c.skills[name]) {
       if (d < 0) return // already absent
-      c.skills[name] = { level: 0 } // acquire at level 0
-      this.changed()
+      await this.spending(
+        () => { c.skills[name] = { level: 0 } }, // acquire at level 0
+        () => { delete c.skills[name] }
+      )
       return
     }
     const mx = R.maxLevel(c, this.SKILLS, name)
@@ -190,8 +230,11 @@ export class ForesightCharacterSheet extends Component {
       return
     }
     if (conf + lv > mx) lv = Math.max(0, mx - conf)
-    c.skills[name].level = lv
-    this.changed()
+    const prev = c.skills[name].level || 0
+    await this.spending(
+      () => { c.skills[name].level = lv },
+      () => { c.skills[name].level = prev }
+    )
   }
 
   private applyArchetype = (name: string) => {
@@ -271,9 +314,11 @@ export class ForesightCharacterSheet extends Component {
       const ok = await TosiDialog.confirm(`You already have ${name}. Add it a second time?`)
       if (!ok) return
     }
-    this.char.field.push({ name, years })
+    await this.spending(
+      () => { this.char.field.push({ name, years }) },
+      () => { this.char.field.splice(this.char.field.findIndex((f) => f.name === name && f.years === years), 1) }
+    )
     ;(this.parts.fieldName as any).value = ''
-    this.changed()
   }
 
   private addChip = (kind: 'ltf' | 'quirk', partName: string) => {
@@ -287,8 +332,11 @@ export class ForesightCharacterSheet extends Component {
 
   private addAward = () => {
     const note = ((this.parts.awardNote as any)?.value || '').trim()
-    const amt = Number((this.parts.awardAmt as any)?.value) || 0
-    if (!amt) return
+    // Experience comes in sessions, not in arbitrary slivers: 5 to 25 points,
+    // in fives. Clamp rather than refuse — a typed 7 becomes 5, not an error.
+    const raw = Number((this.parts.awardAmt as any)?.value) || 0
+    if (!raw) return
+    const amt = Math.min(25, Math.max(5, Math.round(raw / 5) * 5))
     this.char.awards.push({ note, amt })
     ;(this.parts.awardNote as any).value = ''
     this.changed()
@@ -518,7 +566,7 @@ export class ForesightCharacterSheet extends Component {
       div(
         { class: 'fs-row' },
         input({ part: 'awardNote', placeholder: 'reason' }),
-        input({ part: 'awardAmt', type: 'number', class: 'fs-num', value: '0' }),
+        input({ part: 'awardAmt', type: 'number', class: 'fs-num', value: '5', min: '5', max: '25', step: '5' }),
         button({ class: 'fs-step', style: { width: 'auto', padding: '0 0.7em' }, onClick: this.addAward }, 'Award')
       ),
       div({ part: 'awardList' })
@@ -630,8 +678,11 @@ export class ForesightCharacterSheet extends Component {
     })
     sel.value = R.WEALTH[cur].name
     sel.onchange = () => {
-      this.char.wealth = sel.value
-      this.changed()
+      const prev = this.char.wealth
+      void this.spending(
+        () => { this.char.wealth = sel.value },
+        () => { this.char.wealth = prev; sel.value = R.WEALTH[R.wealthTier(this.char)].name }
+      )
     }
     host.replaceChildren(sel)
     // The <select> is hidden when printing, so the tier NAME has to live in the
