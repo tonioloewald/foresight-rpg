@@ -136,6 +136,16 @@ Quirks, perks and flaws are all deviations from an attribute's default — which
 
 Decide your character's name, sex, age (within reason, given the backgrounds — each adult factor is one to five years), personality, and life story. ForeSight includes a set of **character sketches** — potted personalities from adventure stories — to draw on, alter, or ignore. There are no rules here aside from common sense and your understanding of human nature.
 
+### Education after creation costs points *and* years
+
+Fields are **4 points a year** at creation and **4 points a year afterwards** — the price never changes. What changes is that at creation the years are already behind you, and after it **they have to actually pass.**
+
+> **Buying a field in play is buying the points, not the time.** Three years of Medicine costs 12 points *and* three years in which the character was studying rather than adventuring.
+
+That is the same capability-for-capacity exchange the whole system runs on — background factors are years lived, ageing pays in time, a flaw is an argument about how the years went. It also quietly prices the thing that would otherwise be free: a character cannot emerge from a weekend's downtime as a surgeon, however many points they have banked.
+
+*(The GM decides what the years look like: a long sea voyage, a winter snowed in, a stretch in prison, or simply a campaign that skips ahead. The character builder asks for confirmation when you add a field to a character that has already earned experience, because that is the point at which the time becomes real.)*
+
 ### Wealth
 
 **Wealth is a seven-rung ladder**, and where you sit on it is bought like anything else: **10 points to climb a rung, 5 back if you sell one.** The default is **Getting By** and costs nothing. *(The asymmetry is deliberate — poverty is a real drawback, but it must not be a bargain, or every character funds themselves by being destitute.)*

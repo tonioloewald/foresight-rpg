@@ -314,6 +314,18 @@ export class ForesightCharacterSheet extends Component {
       const ok = await TosiDialog.confirm(`You already have ${name}. Add it a second time?`)
       if (!ok) return
     }
+    // AFTER CREATION, education costs points AND time. The price is the same
+    // 4 a year it always was — what changes is that the years have to actually
+    // pass in play. A character carrying experience awards is one in play, so
+    // that is the signal used here.
+    if (this.char.awards.length) {
+      const ok = await TosiDialog.confirm(
+        `${years} year${years === 1 ? '' : 's'} of ${name} costs ${years * R.FIELD_COST_PER_YEAR} points — and after creation the ${
+          years === 1 ? 'year' : `${years} years`
+        } of study must also pass in play. Begin it?`
+      )
+      if (!ok) return
+    }
     await this.spending(
       () => { this.char.field.push({ name, years }) },
       () => { this.char.field.splice(this.char.field.findIndex((f) => f.name === name && f.years === years), 1) }
