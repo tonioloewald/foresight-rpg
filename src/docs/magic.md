@@ -60,6 +60,24 @@ These modify the Incantation roll, which starts from the skill's **BEF of 5**. S
 - **A fire bolt** — one application at intensity 2. Difficulty **2**. As a primary action that is EF 3 (**27%**); ritual-cast, EF 9 (**81%**). The power-pool roll is WP at EF 5, so **45%** of the time it is free.
 - **A warded gate** — Permanence (intensity 5) over three other applications. Difficulty **6.5**. As a primary action the ease factor is *negative*: **it cannot be attempted at all in a fight.** Ritual-cast it is EF 4.5 (**40%**), and the power-pool roll is WP at EF 0.5 — about **4%**, so it will cost him a level of exhaustion essentially always.
 
+### What a magician can earn back
+
+**Difficulty is not the end of the sum.** Three modifiers reward what the *player* brings, and they stack with each other and with the tempo:
+
+| | | EF |
+|---|---|---|
+| **Sympathy** — *Opposition* | the effect is the antithesis of what it harms — a flame in the shape of a mongoose, sent against a cobra | **+1** |
+| **Sympathy** — *Contagion* | it incorporates part of its target: hair, nail clippings, blood they shed earlier | **+1** |
+| **Sympathy** — *Similarity* | it does to a likeness what it will do to the target — pins in a figurine; a clay horse to summon a horse | **+1** |
+| **Aesthetic** | the effect and its manner satisfy the GM's sense of what is *properly magical* | **+1** |
+| **Poetry** | the player composes apt verse, in a metre fitting the setting, describing *this* effect and no other, and the casting is long enough to recite it | **+1** |
+
+**So a prepared, well-described ritual can earn +5 on top of the tempo's +6** — which is how a cabal of ordinary magicians gets a great work finished, and why the figure in the story is always surrounded by apparatus. *(2004 had all of these as optional rules. They are core here; only the **Strong Aesthetic** variant — −4 for the anachronistic through +2 for the delightful — stays optional, being, as the source says, "recommended only for whimsical GMs with tolerant players".)*
+
+> **These are the same principle as the social skills' BEF of 3: price the good habit, never penalise its absence.** 2004 says it outright about Poetry — if the verse is not deemed appropriate, *"no penalties should accrue (bar the lack of the EF bonus)"*. Nothing here punishes a player who just says "I cast it". The bonuses are there to make **describing your magic the most effective way to do magic**, which is the countermove that turns ritual casting from a delay into a scene. Without them, long casting is a tax; with them, it is the part of magic players will remember.
+>
+> *(And 2004's own flourish is worth keeping: a bad poem costs nothing, but a backfire may follow "the same verse malignly misinterpreted" — your doggerel becomes the shape of your disaster.)*
+
 > **Which is the whole shape of magic in two lines.** Small effects are castable in combat and often free. **Great works can only be ritual-cast and always cost their maker** — no amount of willpower changes that, and the roll exists only to tell a candle-flame from a cathedral.
 
 ## Effects are composed from Fundamentals

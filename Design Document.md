@@ -1255,6 +1255,24 @@ So the big effects are in, and not grudgingly:
 
 > **That is the whole shape of magic in two lines, and it now comes out of the arithmetic rather than out of this document's prose.** Small effects are castable in combat and often free. **Great works can only be ritual-cast and always cost their maker.** Every claim made above about the wizard — preparation as his real stat, the prepared haymaker, not Tim the Enchanter — is now a consequence of two formulae rather than an intention described in paragraphs.
 
+#### The earned modifiers, and 2004's optional rules were its best ones (2026-11-29, Tonio)
+
+*"There's other sources of positive modifiers such as sympathy."*
+
+**There are three, all recovered from `legacy/foresight2004/magic/flavour.html`, where they sat as optional rules.** They are core now.
+
+- **The Law of Sympathy — +1 each, stacking.** *Opposition* (the effect is the antithesis of what it harms: a flame-mongoose against a cobra), *Contagion* (it incorporates part of its target: hair, nail clippings, blood shed earlier), *Similarity* (it does to a likeness what it will do to the target: pins in a figurine, a clay horse to summon a horse).
+- **The Law of Aesthetic — +1** if the effect and its manner satisfy the GM's sense of what is properly magical. The **Strong** variant (−4 for the anachronistic to +2 for the delightful) stays optional; the source itself recommends it *"only for whimsical GMs with tolerant players"*.
+- **The Law of Poetry — +1** for apt verse in a fitting metre, describing this effect and no other, with the casting long enough to recite it.
+
+**So a prepared, well-described ritual earns up to +5 on top of the tempo's +6.** Which is both the answer to *how does a cabal of ordinary magicians finish a great work* and the reason the figure in the story is always surrounded by apparatus: **the apparatus is mechanically load-bearing.**
+
+> **These are the same principle as the social skills' BEF of 3 — *price the good habit, never penalise its absence* — and 2004 states it explicitly** about Poetry: if the verse is not appropriate, *"no penalties should accrue (bar the lack of the EF bonus)"*. The 2004 text got right what the *"Interact or Die"* material got wrong by writing its equivalent as a −2, which this document already corrected once. **Nothing punishes the player who just says "I cast it"**; the bonuses exist to make describing your magic the most effective way to do magic.
+>
+> **And this is the countermove the friction test demands.** Long casting is *compressible* (a ritual is a check, not forty rolls) and *answerable* (choose your tempo) — but without these it fails the third condition, **rewarded**, and a tempo ladder with no earned bonuses is just a tax on being in a hurry. **Sympathy is what turns ritual casting from a delay into a scene.**
+
+**A larger observation, since it keeps recurring: 2004's optional rules contain several of its best ideas, and this edition has now promoted four of them.** The optional list includes *"Expansion rule gives all magicians basic Expansion"* and *"Extension rule gives all magicians basic Extension"* — **which is exactly the free-Basic-Metamagic decision made earlier today, arrived at independently and already present in the source as a suggestion.** *"Casting allows ultra-fast spell invocation"* is now the snap-cast tempo. Sympathy, Aesthetic and Poetry are core. **The pattern is that 2004 knew what its good ideas were and lacked the confidence to make them rules** — so `optional.html` should be read as a list of candidate core mechanics rather than as a grab-bag, and the remaining entries (Naturals, Minor Incantation, Flashy Magic's intensity formula, Cold Iron, Fire & Forget) deserve the same pass.
+
 **Calibration note.** Whether ritual at **+6** is right now has an answer to be tested against, because the two halves are finally commensurable: ritual + a 20-plus score makes Difficulty ~11 effects reachable, which is about the ceiling the fundamentals offer (Permanence at 5 plus a dozen applications). **That looks deliberate rather than accidental, and it is the first calibration claim in magic that can be checked by arithmetic instead of by argument.**
 
 ### Decided: matrices and permanence cost character points, not an EP debt (2026-11-29, Tonio)
