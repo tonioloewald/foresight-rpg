@@ -1228,10 +1228,19 @@ So the 50/50 flight-for-40-minutes is William *as built*. The system was working
 
 **The haymaker's price is paid in advance and carried into the fight.** That is a better shape than a spell-slot, because the cost is *visible on the character* the whole time — he is walking around diminished, and anyone who delays the fight by a day beats him.
 
-> **The one exposure, and it is real: rest launders the cost.** Mana exhaustion recovers with rest, so a wizard with a week could prepare a haymaker, rest it off, prepare another, and arrive fresh with five of them. That is **Tim arriving by the back door** — the exact failure the guard above names. Two brakes already exist and a third is needed:
-> - **Basic Abeyance only holds for a day**, so a Basic caster cannot bank beyond one rest cycle. This is most of the defence, and it is already in the data.
-> - **Master Abeyance (§1A3) holds indefinitely** and is Advanced, hence gated behind Magical Talent plus three years. The exposure is specifically here.
-> - **Therefore: an abeyed effect holds its mana.** The exhaustion levels an abeyed effect cost do **not** rest off while it waits — the power is committed, like a charged capacitor, and comes back only when the effect is released or abandoned. So a wizard's standing arsenal is capped by his own exhaustion track: carry two haymakers and he is visibly worn; carry four and he is incapacitated. **This is an inference required to make the ruling above true rather than something Tonio stated**, so it is the piece to overrule if the intent was different.
+**And abeyance itself is not free** (Tonio, 2026-11-28): *"You need mental effort to do it or you need to assign a sandestin to do it (think of it as a one use wand)."* **Something has to hold the effect**, and the framework's existing control modes say what:
+
+| Mode | Who holds it | What it costs you |
+|---|---|---|
+| **Controlled** | you, by concentrating | ongoing **mental effort** — you are occupied while it waits, and you cannot be occupied many times over |
+| **Fixed** | a set timer | nothing ongoing, but **no flexibility**: it fires when it fires, so you must *predict the moment* rather than wait for it |
+| **Bestowed** | a **sandestin** assigned to the job | the sandestin — **this is a one-use wand**, and it is the cost of having one |
+
+**This is the real answer to the stockpile problem, and it is better than the "held mana" rule I had inferred, which is withdrawn.** Each mode caps the arsenal by itself and for a different reason: *controlled* because attention does not divide, *fixed* because an effect on a timer is useless unless you guessed right, *bestowed* because every banked haymaker costs a bound sandestin. The week of preparation that worried me buys a week's worth of **sandestins**, which is a visible, expensive, negotiable thing in the world rather than a free consequence of resting.
+
+> **Note the ladder this exposes.** A **bestowed abeyance is a one-use wand**; **Matrix Creation** (Advanced Metamagic, §11A8) puts an effect in an object *reusably*; **Permanence** (§11A9) makes it simply true. The game already has a complete item-creation progression and it is spelled out in control modes rather than in an item chapter — which is why the item rules, when they come, must be written *from* this and not beside it.
+
+**The 1B1/1B2/1A3 descriptors already encode this**, so it is a reading of the data rather than an addition to it: **Simple Abeyance is *fixed, bestowed* only** — it cannot be concentrated, so the cheapest abeyance is the one you must aim in advance — while **Abeyance and Master Abeyance add *controlled***.
 
 **Design consequence for the unwritten chapters.** Anything that lets a caster buy probability *without* spending time — a cheap EF bonus, a per-day free ritual, an item that pre-stores difficulty — is Tim the Enchanter arriving by the back door, and must be priced against that, not against its own flavour text.
 

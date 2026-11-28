@@ -57,9 +57,15 @@ By default **magic is just fatigue**: gathering power is taxing, and casting in 
 
 > *A Mana Cost 5 incantation is WP at **EF 2**. A magician with WP 9 avoids the cost 18% of the time — which is to say, a big spell is paid for.*
 
-**An abeyed effect holds its mana.** Levels taken to build an effect you then hold in reserve do **not** rest off while it waits: the power is committed until the effect is released or abandoned. This is what stops a week of preparation becoming an arsenal — a wizard may walk into a fight with a prepared haymaker, but he walks in **tired**, and he can only carry as many as his exhaustion track will bear. Two and he is visibly worn; four and he is incapacitated before anything has happened.
+**And holding an effect in reserve is not free either — something must hold it.** Abeyance offers three answers, and they are the three control modes already printed on every application:
 
-> *This is the price of the famous trick: build the horrific thing at a ritual ease factor where you can actually land it, abey it, and loose it when the fight starts. The shot is free because you paid yesterday — and you spend that fight as a tired man, down to easy magic.*
+- **Controlled** — you hold it by **concentrating**. Ongoing mental effort, and attention does not divide: you are occupied while it waits.
+- **Fixed** — a **set timer**. Nothing ongoing, but no flexibility: it fires when it fires, so you must predict the moment instead of waiting for it.
+- **Bestowed** — a **sandestin** holds it for you. Think of it as **a one-use wand** — and the wand costs you a bound sandestin.
+
+So a week of preparation does not quietly become an arsenal. It becomes a week's worth of sandestins, or a row of timers you had to guess right, or a wizard concentrating on yesterday instead of today.
+
+> *This is the price of the famous trick: build the horrific thing at a ritual ease factor where you can actually land it, abey it, and loose it when the fight starts. The shot is free because you paid yesterday — and you spend that fight as a tired man, down to easy magic, having left something behind to hold the fuse.*
 
 | WP | cost 0 | cost 1 | cost 2 | cost 3 | cost 4 | cost 5 |
 |--:|--:|--:|--:|--:|--:|--:|
