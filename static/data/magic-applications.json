@@ -7,7 +7,7 @@
     "range": "infinite",
     "duration": "see below",
     "props": "a leash, or an hourglass",
-    "note": "this is pretty nifty! Voluntarily ending an abeyance counts as an Action Point action. Optional : if an abeyed effect is \"placed in\" an object/substance deemed suitable by the GM, then the effect will be abeyed until the object/substance is used or consumed in the appropriate manner. If the object/substance is not utilised before the abeyance would be expended, then the effect is lost. (Eg. an application of Images, designed to produce the appearance of a door, could be placed in a container of paint. If Abeyance §2 were used, then if the paint were brushed on a section of wall within the next day, the image of the door would appear. If the paint were left for more than a day before being used, its virtue would be lost, and it would merely be paint.) The object/substance used should also have arcane components/ingredients (GM's discretion; preferably reflecting the nature of the props) added, costing at least as much as similar ingredients for conjurors.",
+    "note": "this is pretty nifty! Voluntarily ending an abeyance is a secondary action. Optional : if an abeyed effect is \"placed in\" an object/substance deemed suitable by the GM, then the effect will be abeyed until the object/substance is used or consumed in the appropriate manner. If the object/substance is not utilised before the abeyance would be expended, then the effect is lost. (Eg. an application of Images, designed to produce the appearance of a door, could be placed in a container of paint. If Abeyance §2 were used, then if the paint were brushed on a section of wall within the next day, the image of the door would appear. If the paint were left for more than a day before being used, its virtue would be lost, and it would merely be paint.) The object/substance used should also have arcane components/ingredients (GM's discretion; preferably reflecting the nature of the props) added, costing at least as much as similar ingredients for conjurors.",
     "applications": [
       {
         "intensity": 0,
@@ -134,7 +134,7 @@
         "code": "§2A9",
         "name": "Poisonous Vapours",
         "source": "air",
-        "desc": "Create a volume of poisonous vapour occupying a volume 1m×1m×1m (**fixed**).\n\nThose breathing the gas must successfully perform a PR roll or suffer one point of damage each pulse thereafter, until achieving a QR1 or 2 on one of the pain resistance rolls.",
+        "desc": "Create a volume of poisonous vapour occupying a volume 1m×1m×1m (**fixed**).\n\nThose breathing the gas must make an **ST** check each turn — poison and disease are resisted by ST, not willpower — or take **a level of fatigue exhaustion**, until achieving a QR1 or 2 on one of them. Exhaustion 5 is collapse, and may be death.\n\n*(2026 translation: the original read \"a PR roll or one point of damage each pulse\". Pain Resistance is gone and damage has no \"points\", only levels, so gas that wears you down is read as exhaustion rather than as a wound. **A judgement call** — the alternative, a wound level per turn, kills in six.)*",
         "variable": null,
         "desc_raw": "Create a volume of poisonous vapour occupying a volume 1mx1mx1m. Those breathing the gas must subsequently successfully perform a PR roll or suffer one point of damage each pulse thereafter until achieving a QR1 or 2 (on one of the pain resistance rolls). (Fixed.)"
       },
@@ -152,7 +152,7 @@
         "code": "§2A11",
         "name": "Summon Air Elemental",
         "source": "air",
-        "desc": "Summon an elemental of air (**controlled**). The elemental appears in 2×(QR-1) pulses. See [5.2].",
+        "desc": "Summon an elemental of air (**controlled**). The elemental appears in 2×(QR-1) turns. See [5.2].",
         "variable": null,
         "desc_raw": "Summon an elemental of air (controlled). The elemental appears in 2x(QR-1) pulses. See [5.2]."
       },
@@ -161,7 +161,7 @@
         "code": "§2A12",
         "name": "Lightning Bolt",
         "source": "air",
-        "desc": "Create a lightning bolt 1m wide extending from the invoker to a point within range (**immediate**).\n\nAnyone touched by the lightning bolt, or placed in electrical contact with it, takes **DC6** and is automatically stunned. If he/she achieves a QR10 on his/her PR roll (for the damage) he/she dies of heart failure, and must be revived by a skilled person (at least if in low-tech surroundings) within a minute.\n\nA lightning bolt damages through heat and moisture.",
+        "desc": "Create a lightning bolt 1m wide extending from the invoker to a point within range (**immediate**).\n\nAnyone touched by the lightning bolt, or placed in electrical contact with it, takes **DC6** and is automatically stunned. If he/she achieves a QR10 on his/her WP check (for the damage) he/she dies of heart failure, and must be revived by a skilled person (at least if in low-tech surroundings) within a minute.\n\nA lightning bolt damages through heat and moisture.",
         "variable": null,
         "desc_raw": "Create a lightning bolt 1m wide extending from the invoker to a point within range. Anyone touched by the lightning bolt, or placed in electrical contact with it takes DC 6 and is automatically stunned; if he/she achieves a QR10 on his/her PR roll (for the damage) he/she dies of heart failure and must be revived by a skilled person (at least if in low-tech surroundings) within a minute. A lightning bolt damages through heat and moisture (immediate). Variable : at intensity Z'takes DC 4Z-6 and'"
       }
@@ -606,7 +606,7 @@
         "code": "§6A9",
         "name": "Geas",
         "source": "compulsion",
-        "desc": "Geas the recipient to perform a task according to a 25- (or fewer) word instruction to which he/she has verbally agreed.\n\nOnce laid, the geas will cause the recipient pain if he/she knowingly acts against the letter of it: the recipient must make a PR roll once per hour for the first day (cumulative) of such action, once per five minutes for the second day, and once per pulse thereafter. Failure stuns the recipient normally; a QR10 increases his/her damage level by one.\n\n(Duration infinite, **controlled** or **fixed**, **bestowed**.) !!!",
+        "desc": "Geas the recipient to perform a task according to a 25- (or fewer) word instruction to which he/she has verbally agreed.\n\nOnce laid, the geas will cause the recipient pain if he/she knowingly acts against the letter of it: the recipient must make a WP check once per hour for the first day (cumulative) of such action, once per five minutes for the second day, and once per turn thereafter. Failure stuns the recipient normally; a QR10 increases his/her damage level by one.\n\n(Duration infinite, **controlled** or **fixed**, **bestowed**.) !!!",
         "variable": "at intensity Z'a (Z+1)x5 (or fewer) word'",
         "desc_raw": "Geas recipient to perform a task according to a 25 (or fewer) word instruction to which he/she has verbally agreed. Once laid, the geas will cause the recipient pain if he/she acts against the letter of it knowingly (ie. recipient must make a PR roll once per hour for the first day - cumulative - of such action, once per five minutes for the second day, and once per pulse thereafter; failure stuns the recipient normally, a QR10 increases his/her damage level by one). (Duration infinite, Controlled or fixed, bestowed.) !!!"
       },
@@ -624,7 +624,7 @@
         "code": "§6A11",
         "name": "Bind Will",
         "source": "compulsion",
-        "desc": "Bind the will of a target to that of the invoker, so that he/she does the invoker's bidding (but is otherwise free to do as he/she pleases).\n\nIf faced with a highly traumatic situation, forced to do something abhorrent, or alien to its nature, the target may make a resistance roll:\n\n- **QR1** — the binding is broken.\n- **QR2** — he/she may ignore the instructions which led to the roll (and receives a +1 modifier to subsequent rolls).\n- **QR3** — he/she hesitates (for one pulse) before continuing.\n- otherwise the roll has no effect.\n\n(Duration infinite, **fixed, bestowed**.) !!!",
+        "desc": "Bind the will of a target to that of the invoker, so that he/she does the invoker's bidding (but is otherwise free to do as he/she pleases).\n\nIf faced with a highly traumatic situation, forced to do something abhorrent, or alien to its nature, the target may make a resistance roll:\n\n- **QR1** — the binding is broken.\n- **QR2** — he/she may ignore the instructions which led to the roll (and receives a +1 modifier to subsequent rolls).\n- **QR3** — he/she hesitates (for one turn) before continuing.\n- otherwise the roll has no effect.\n\n(Duration infinite, **fixed, bestowed**.) !!!",
         "variable": null,
         "desc_raw": "Bind the will of a target to that of the invoker, so that he/she does the invoker's bidding (but is otherwise free to do as he/she pleases). If faced a highly traumatic situation, forced to do something abhorrent, or alien to its nature, the target may make a resistance roll. If he/she achieves a QR1, then the binding is broken; QR2, he/she may ignore the instructions which led to the roll (and receives a +1 modifier to subsequent rolls); QR3, he/she hesitates (for one pulse) before continuing; otherwise the roll has no effect. (Duration infinite, fixed, bestowed.) !!!"
       }
@@ -664,7 +664,7 @@
         "code": "§10A3",
         "name": "Expansion",
         "source": "expansion",
-        "desc": "Increase/decrease the size of an object (less than 3m×3m×3m) touched by the invoker by up to 50%. The extra mass must be made up by depleting objects in the immediate vicinity of the recipient, or shedding it (as applicable).\n\nThis change has a like effect on ST, and so forth, but may cause a living recipient to suffer heart failure: he/she/it must make a PR roll at -1 per expansion (beyond the first) currently affecting him/her/it, each pulse, or lose one point of fatigue (or die of heart failure on a QR10).\n\n(**Controlled** or **fixed**, **bestowed**.)",
+        "desc": "Increase/decrease the size of an object (less than 3m×3m×3m) touched by the invoker by up to 50%. The extra mass must be made up by depleting objects in the immediate vicinity of the recipient, or shedding it (as applicable).\n\nThis change has a like effect on ST, and so forth, but may cause a living recipient to suffer heart failure: he/she/it must make a WP check at -1 per expansion (beyond the first) currently affecting him/her/it, each turn, or take **a level of fatigue exhaustion** — or die of heart failure on a QR10.\n\n(**Controlled** or **fixed**, **bestowed**.)\n\n*(2026 translation: \"one point of fatigue\" became a level, there being no points any more. **A judgement call** — a level a turn is markedly harsher than a point was, which may be right for having your body magically inflated, and may be too much.)*",
         "variable": "at intensity Z'by up to 25Z%'PR roll at &endash;Z/2 (round down), each pulse, or lose'",
         "desc_raw": "Increase/Decrease the size of an object (less than 3mx3mx3m) touched by the invoker by up to 50%. The extra mass must be made up by depleting objects in the immediate vicinity of the recipient, or shedding it (as applicable). This change has a like effect on ST, and so forth, but may cause a living recipient to suffer heart failure, and he/she/it must make a PR roll at -1 per expansion (beyond the first) currently affecting him/her/it, each pulse, or lose one point of fatigue (or die of heart failure on a QR10). (Controlled or fixed, bestowed.)"
       },
@@ -700,7 +700,7 @@
         "code": "§11B3",
         "name": "Link",
         "source": "extension",
-        "desc": "Increase the duration of any non-immediate magical effect of which this application is a part indefinitely, by paying a continuing fatigue cost for the effect.\n\nThe invoker must pay fatigue equal to the energy of the effect (were this application not a part of it) at intervals equal to the effect's normal duration (ie. the duration of the effect without this application).\n\nThe effect is then treated as controlled, whether or not it would otherwise be controlled, insofar as the invoker must concentrate on the effect he/she is sustaining or it will dissipate as though its time had elapsed (similarly the invoker may end the effect at any time); this does not prevent the invoker from controlling those aspects of the effect which would normally be controlled otherwise.\n\nThe invoker begins paying fatigue when the effect's duration would normally expire. A character maintaining an effect in the above manner cannot regain fatigue by resting.",
+        "desc": "Increase the duration of any non-immediate magical effect of which this application is a part indefinitely, by continuing to pay for it out of the power pool.\n\nAt each interval equal to the effect's normal duration (its duration without this application), the invoker makes the power-pool roll again for it — **WP at EF 7 − the effect's Difficulty** — taking a level of mana exhaustion on a failure.\n\nThe effect is then treated as controlled, whether or not it would otherwise be controlled, insofar as the invoker must concentrate on the effect he/she is sustaining or it will dissipate as though its time had elapsed (similarly the invoker may end the effect at any time); this does not prevent the invoker from controlling those aspects of the effect which would normally be controlled otherwise.\n\nThe invoker begins paying when the effect's duration would normally expire. A character maintaining an effect in this way **cannot rest off that track** while it is sustained.",
         "variable": null,
         "desc_raw": "Increase the duration of any non-immediate magical effect of which the application is a part indefinitely by paying a continuing fatigue cost for the effect. The invoker must pay fatigue equal to the energy of the effect, were this application not a part of it, at intervals equal to the effect's normal duration (ie. the duration of the effect without this application). The effect is then treated as controlled, whether or not it would otherwise be controlled, insofar as the invoker must concentrate on the effect he/she is sustaining or it will dissipate as though its time had elapsed (similarly the invoker may end the effect at any time); this does not prevent the invoker from controlling those aspects of the effect which would normally be controlled otherwise. The invoker begins paying fatigue when the effect's duration would normally expire. A character maintaining an effect in the above manner cannot regain fatigue by resting."
       },
@@ -745,7 +745,7 @@
         "code": "§11A8",
         "name": "Matrix Creation",
         "source": "extension",
-        "desc": "Create a \"matrix\" for any effect of which this application is a part, in some chosen object within range.\n\nThe matrix may be used by a character to invoke the effect (without this application) by performing the number of incant actions which would normally be required to invoke it (ie. its energy were this application not a part of it) while holding (and pointing, or whatever) the object containing the matrix.\n\nThe use of any matrix, even one made by a sorceror, requires the presence of the props associated with its component applications. Non-consumed props may be incorporated into the matrix; consumed props will have to be supplied by the user.\n\nAfter performing the requisite number of incant actions, the matrix user makes an Incant roll as though invoking the effect him/herself (even a non-magician may do this):\n\n- **QR1-4** — successful invocation.\n- **QR7** — successful invocation (although the effect will be very easy to resist), and a D20 backfire.\n- **QR10** — a D100 backfire, and the destruction of the matrix.\n\nOptional (even if Casting is in use): Casting can be used instead of Incantation, as above, by performing a single Cast action.\n\nNote (2026 revision): creating a matrix costs the magician **10 character points**, and a week's uninterrupted rest. The points are spent whether or not the invocation succeeded — you cannot find out it failed without having done the work.\n\n*This replaces 2004's \"50 EPs and −1 to all activity until paid\", which was a debt a character could fail to pay and so a penalty with no ceiling. The price is now in the currency the rest of the system uses, and there is no lingering modifier.*",
+        "desc": "Create a \"matrix\" for any effect of which this application is a part, in some chosen object within range.\n\nThe matrix may be used by a character to invoke the effect (without this application) by spending the effect's **careful-cast time in primary actions** — its highest intensity plus its number of other applications, this one excluded — while holding (and pointing, or whatever) the object containing the matrix.\n\nThe use of any matrix, even one made by a sorceror, requires the presence of the props associated with its component applications. Non-consumed props may be incorporated into the matrix; consumed props will have to be supplied by the user.\n\nHaving spent those actions, the matrix user makes an Incantation roll as though invoking the effect him/herself (even a non-magician may do this):\n\n- **QR1-4** — successful invocation.\n- **QR7** — successful invocation (although the effect will be very easy to resist), and a D20 backfire.\n- **QR10** — a D100 backfire, and the destruction of the matrix.\n\nA matrix may instead be fired as a **snap-cast** — a single secondary action at **−2** — which is what the old Casting skill bought and is now simply the fast end of the tempo ladder.\n\nNote (2026 revision): creating a matrix costs the magician **10 character points**, and a week's uninterrupted rest. The points are spent whether or not the invocation succeeded — you cannot find out it failed without having done the work.\n\n*This replaces 2004's \"50 EPs and −1 to all activity until paid\", which was a debt a character could fail to pay and so a penalty with no ceiling. The price is now in the currency the rest of the system uses, and there is no lingering modifier.*",
         "variable": null,
         "desc_raw": "Create a \"matrix\" for any effect of which this application is a part in some chosen object within range. The matrix may be used by a character to invoke the effect (without this application) by performing the number (ie. its energy were this application not a part of it) of incant actions which would normally be required to invoke it while holding (and pointing, or whatever) the object containing the matrix. The use of any matrix, even one made by a sorceror, requires the presence of the props associated with its component applications. Non-consumed props may be incorporated into the matrix; consumed props will have to be supplied by the user. After performing the requisite number of incant actions, the matrix user makes an Incant roll as though invoking the effect him/herself (even a non-magician may do this). A QR1-4 indicates successful invocation; QR7 indicates successful invocation (although the effect will be very eavy to resist), and a D20 backfire; QR10 indicates a D100 backfire, and the destruction of the matrix. Optional (even if Casting is in use): Casting can be used instead of Incantation, as above, by performing a single Cast action. Note : After attempting (successfully, or otherwise) the invocation of an effect including this application, the magician will be extremely fatigued, and suffer at -1 modifier to all activity, and in order to recover must pay 50 EPs, and rest for at least one week, without interruption."
       },
@@ -985,7 +985,7 @@
         "code": "§8A9",
         "name": "Summon Earth Elemental",
         "source": "earth",
-        "desc": "Summon an elemental of earth (requires one cubic metre of earth, clay, or stone; **controlled**). The elemental appears in 2×(QR-1) pulses. See [5.2].",
+        "desc": "Summon an elemental of earth (requires one cubic metre of earth, clay, or stone; **controlled**). The elemental appears in 2×(QR-1) turns. See [5.2].",
         "variable": null,
         "desc_raw": "Summon an elemental of earth (requires one cubic metre of earth, clay, or stone, controlled). The elemental appears in 2x(QR-1) pulses. See [5.2]."
       },
@@ -1145,7 +1145,7 @@
         "code": "§14A9",
         "name": "Fatigue Vessel",
         "source": "instill",
-        "desc": "The invoker can instil a non-living object with a capacity to retain fatigue. Anyone holding the object (which feels as warm as flesh) can put fatigue into it, or draw fatigue from it, as an Action Point action. The object can hold a maximum of five points of fatigue.\n\nWhile this effect continues, the object is treated as a living thing capable of being \"killed\" (it has a DT appropriate to its size).\n\nIf a sandestin application is combined with this effect, then the sandestin can utilise the fatigue points to perform, for example, incant actions. (Duration: 5 minutes.)",
+        "desc": "The invoker can instil a non-living object with a capacity to retain fatigue. Anyone holding the object (which feels as warm as flesh) can put fatigue into it, or draw fatigue from it, as a secondary action. The object can hold a maximum of **five levels** of fatigue exhaustion — the whole track.\n\nWhile this effect continues, the object is treated as a living thing capable of being \"killed\" (it has a DT appropriate to its size).\n\nIf a sandestin application is combined with this effect, then the sandestin can draw on the stored levels to act — casting, for example. (Duration: 5 minutes.)",
         "variable": "at intensity Z'maximum of 10Z&endash;25 points'",
         "desc_raw": "The invoker can instil a non-living object with a capacity to retain fatigue. Anyone holding the object (which will feel as warm as flesh) can put fatigue into it, or draw fatigue from it, as an action point action. The object can hold a maximum of five points of fatigue. While this effect continues, the object is treated as a living thing capable of being \"killed\" (it has a DT appropriate to its size). If a sandestin application is combined with this effect, then the sandestin can utilise the fatigue points to perform, for example, incant actions. ( Duration: 5 minutes.)"
       },
@@ -1235,7 +1235,7 @@
         "code": "§22B4",
         "name": "Inflict Pain",
         "source": "tap",
-        "desc": "The invoker may cause pain to one target (who must be of the invoker's race), forcing the target to make a PR roll (modified by -1 per additional application simultaneously affecting the target) or become stunned — just as an S result does. (Range 10m.)",
+        "desc": "The invoker may cause pain to one target (who must be of the invoker's race), forcing the target to make a WP check (modified by -1 per additional application simultaneously affecting the target) or become stunned — just as an S result does. (Range 10m.)",
         "variable": null,
         "desc_raw": "The invoker may cause pain to one target (who must be of the invoker's race), forcing the target to make a PR roll (modified by -1 per additional application simultaneously affecting the target) or become stunned - just as an S result does. (Range 10m.)"
       },
@@ -1289,7 +1289,7 @@
         "code": "§22A10",
         "name": "Mass Pain",
         "source": "tap",
-        "desc": "The invoker may cause pain to all within 10m, forcing all people and creatures in this region to make a PR roll (modified by -1 per additional application simultaneously affecting a given target) or become stunned.",
+        "desc": "The invoker may cause pain to all within 10m, forcing all people and creatures in this region to make a WP check (modified by -1 per additional application simultaneously affecting a given target) or become stunned.",
         "variable": null,
         "desc_raw": "The invoker may cause pain to all within 10m, forcing all people and creatures in this region to make a PR roll (modified by -1 per additional application simultaneously affecting a given target) or become stunned."
       },
@@ -1427,7 +1427,7 @@
         "code": "§12A7",
         "name": "Summon Fire Elemental",
         "source": "fire",
-        "desc": "Summon an elemental of fire (**controlled**). The elemental appears in 2×(QR-1) pulses. See [5.2].",
+        "desc": "Summon an elemental of fire (**controlled**). The elemental appears in 2×(QR-1) turns. See [5.2].",
         "variable": null,
         "desc_raw": "Summon an elemental of fire (controlled). The elemental appears in 2x(QR-1) pulses. See [5.2]."
       },
@@ -1736,7 +1736,7 @@
         "code": "§15B5",
         "name": "Stench",
         "source": "odours&tastes",
-        "desc": "Produce an intense and nauseating scent (say skunk oil or burning rubber) causing all in the affected region (up to 5m×5m×5m) to make PR rolls or become stunned (**fixed**).",
+        "desc": "Produce an intense and nauseating scent (say skunk oil or burning rubber) causing all in the affected region (up to 5m×5m×5m) to make WP checks or become stunned (**fixed**).",
         "variable": null,
         "desc_raw": "Produce an intense and nauseating scent causing all in affected region (up to 5mx5mx5m) to make PR rolls or become stunned (say skunk oil or burning rubber, fixed)"
       },
@@ -2285,7 +2285,7 @@
         "code": "§24A9",
         "name": "Summon Water Elemental",
         "source": "water",
-        "desc": "Summon an elemental of water (**controlled**). The elemental appears in 2×(QR-1) pulses. See [5.2].",
+        "desc": "Summon an elemental of water (**controlled**). The elemental appears in 2×(QR-1) turns. See [5.2].",
         "variable": null,
         "desc_raw": "Summon an elemental of water (controlled). The elemental appears in 2x(QR-1) pulses. See [5.2]."
       }
