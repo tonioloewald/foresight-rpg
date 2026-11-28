@@ -631,7 +631,7 @@
     ]
   },
   {
-    "fundamental": "Dimension",
+    "fundamental": "Metamagic",
     "sources": [
       "expansion",
       "extension"
@@ -639,7 +639,7 @@
     "range": "100m",
     "duration": "10min",
     "props": "a telescoping rod, or a balloon",
-    "note": "Merged Expansion + Extension.",
+    "note": "Merged Expansion + Extension, and promoted out of the fundamentals proper: this is the scaling machinery every other fundamental borrows. The five BASIC applications are FREE TO ANY MAGICIAN — anyone who can cast at all may reach further and hold an effect longer, because charging for \"I want this to last\" taxes a capability the base effect already paid for. The ADVANCED half is a single purchase, and it is gated because its top end does not scale an effect so much as change its category: Matrix Creation and Permanence turn a spell into an artifact.",
     "applications": [
       {
         "intensity": 0,

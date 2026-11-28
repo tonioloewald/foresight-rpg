@@ -910,7 +910,7 @@ Planned one-pagers (each its own concept):
 
   **Fundamentals — Basic vs. Advanced (provisional, will do for now).** Magical knowledge is organised into *fundamentals*, each a field of knowledge split into two tiers that slot into the fields hierarchy: a **Basic** fundamental covers all effects up to **intensity (complexity) 1**; the **Advanced** fundamental covers everything beyond. Basic = shallow/cheap, Advanced = deep/expensive — the same broad-to-specific gating as ordinary fields, and the primary lever pacing magical power.
 
-  **The 23 fundamentals (final set).** Abeyance, Air, Apportation, Cancellation, Communication, Compulsion, Dimension *(was Expansion + Extension)*, Divination, Earth, Emotion *(was Emotions)*, Essence *(was Instil + Tap — taking effects are one complexity level harder than the matching giving effect; giving is easier than taking)*, Fire, Form *(was Shaping)*, Image *(was Images)*, Sandestin, Scent *(was Odours & Tastes)*, Sense *(was Perception)*, Sound *(was Sounds)*, Summon, Time, Touch *(was Tactile Sensations)*, Water, Wood. Each has a **Basic** tier (effects to complexity 1) and an **Advanced** tier. Data: `docs/data/magic-fundamentals.json`.
+  **The 23 fundamentals (final set).** Abeyance, Air, Apportation, Cancellation, Communication, Compulsion, **Metamagic** *(was Expansion + Extension, briefly merged as "Dimension" — **its Basic tier is free to any magician**; see below)*, Divination, Earth, Emotion *(was Emotions)*, Essence *(was Instil + Tap — taking effects are one complexity level harder than the matching giving effect; giving is easier than taking)*, Fire, Form *(was Shaping)*, Image *(was Images)*, Sandestin, Scent *(was Odours & Tastes)*, Sense *(was Perception)*, Sound *(was Sounds)*, Summon, Time, Touch *(was Tactile Sensations)*, Water, Wood. Each has a **Basic** tier (effects to complexity 1) and an **Advanced** tier. Data: `docs/data/magic-fundamentals.json`.
 
   **Effect control modes (a property of each application).** How an effect behaves once cast:
   - **Controlled** — the *caster* owns the spell. A target or object receives the effect, but the caster sustains it, can switch it off, and it lapses if the subject leaves range. (Cast Fly on an object and you steer it by remote control.)
@@ -1176,6 +1176,18 @@ bookkeeping* applied to character creation rather than to play.
 *(Related, same pass: a boring childhood stopped being a background factor, and
 the free-versus-expensive upbringing split went with it. Both were bookkeeping
 around a non-choice.)*
+
+## Decided: Metamagic, and its Basic half is free (2026-11-28, Tonio)
+
+Expansion and Extension were fundamentals in 2004; this project merged them into one called **Dimension**. Both arrangements were wrong in the same way, and the fix is **Metamagic**: still one of the 23, but with **its Basic tier free to any magician** and its Advanced tier a single gated purchase.
+
+**What was wrong.** Metamagic does nothing by itself — every application modifies an effect built from some *other* fundamental. A fundamental that is **useless alone and indispensable to everyone** is not a choice, it is a toll: every serious magician buys it, so it decides nothing and costs two years of bookkeeping to establish that nothing. And it prices the same capability twice, once in the effect and again in the effect reaching what you aimed it at. **Charging for "I want this to last" is charging for the costume, not the capability** — the inverse of the usual failure, and harder to see because the toll looks like content.
+
+**Where the line falls, and why it was already drawn.** Basic is complexity ≤ 1, which here means **Reach, Minor Extension, Greater Reach, Lesser Extension, Link** — free, no study, part of knowing how to cast. Advanced is **Expansion, Amplification, Extension, Silent Link, Greater Extension, Master Extension, Matrix Creation, Permanence** — three years, Magical Talent required. **2004's own section codes split it in exactly the same place** (§10B1–B2 and §11B1–B3 against §10A3+ and §11A4+), so this is the existing Basic/Advanced rule applied rather than a new boundary invented for the occasion.
+
+**Why the top half stays gated**, and this is the load-bearing half of the ruling: **above complexity 1 the applications stop scaling an effect and start changing its category.** Doubling a duration is more of the same thing. **Matrix Creation and Permanence turn a spell into an artifact** — a different kind of object in the world, which persists without a caster and can be carried, stolen, inherited and stockpiled. Run the benchmark-against-the-mundane lens: a ten-minute effect and a permanent one are not one effect at two sizes, they are a trick and a piece of infrastructure. **Amplification** belongs here for a different reason — it lets a magician bend any numerical constraint in their own favour, which is a general-purpose escape from the rest of the pricing.
+
+**What the free half still costs.** Complexity, therefore **Mana** and therefore **EF**. Reach is free to *know* and never free to *use*. That is what keeps "free" from meaning "unlimited": the limit was always the power pool, not the tuition.
 
 ## Decided: the tool warns, it does not forbid (2026-11-28, Tonio)
 

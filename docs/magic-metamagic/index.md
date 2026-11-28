@@ -1,51 +1,27 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <script>
-    document.documentElement.classList.add('tosi-js')
-    document.addEventListener('click', function (e) {
-      if (customElements.get('tosi-doc-system')) return
-      var b = e.target.closest && e.target.closest('.doc-nav .nav-toggle')
-      if (!b) return
-      var open = b.closest('.nav-branch').classList.toggle('-open')
-      b.setAttribute('aria-expanded', String(open))
-    })
-    try {
-      var p = JSON.parse(localStorage.getItem('tosi-doc-system-prefs') || '{}')
-      var t = p.theme || 'system'
-      if (t === 'dark' || (t === 'system' && matchMedia('(prefers-color-scheme: dark)').matches))
-        document.documentElement.classList.add('darkmode')
-      if (p.highContrast) document.documentElement.classList.add('high-contrast')
-    } catch (e) {}
-  </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="../doc-system.css?v=df5f525595a5" data-tosi-doc-system />
-  <title>Dimension — ForeSight RPG</title>
-  <meta name="description" content="Size, reach, range, and the scaling of effects (merged Expansion &amp; Extension) (formerly Expansion + Extension)" />
-  <link rel="canonical" href="https://foresight-rpg.com/magic-dimension/" />
-  <link rel="alternate" type="text/markdown" href="index.md" title="Dimension — ForeSight RPG (markdown)" />
-  <meta property="og:type" content="article" />
-  <meta property="og:site_name" content="ForeSight RPG" />
-  <meta property="og:title" content="Dimension — ForeSight RPG" />
-  <meta property="og:description" content="Size, reach, range, and the scaling of effects (merged Expansion &amp; Extension) (formerly Expansion + Extension)" />
-  <meta property="og:url" content="https://foresight-rpg.com/magic-dimension/" />
-  <meta name="twitter:card" content="summary" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Dimension","description":"Size, reach, range, and the scaling of effects (merged Expansion & Extension) (formerly Expansion + Extension)","url":"https://foresight-rpg.com/magic-dimension/","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"ForeSight RPG","url":"https://foresight-rpg.com"}}</script>
-  <link rel="icon" href="../favicon.svg" />
-</head>
-<body>
-  <tosi-doc-system docs="../docs.json?v=e7509b3e0f5f" config="{&quot;projectName&quot;:&quot;ForeSight RPG&quot;,&quot;bookVolumes&quot;:&quot;/epub-volumes.json&quot;,&quot;ebooks&quot;:[{&quot;title&quot;:&quot;ForeSight RPG&quot;,&quot;url&quot;:&quot;/foresight-rpg.epub&quot;},{&quot;title&quot;:&quot;ForeSight 1986 — Original Edition (community restoration)&quot;,&quot;url&quot;:&quot;/foresight-rpg-foresight-1986.epub&quot;}]}">
-  <article class="doc-content" data-doc="magic-dimension.md">
-<h1 id="dimension">Dimension</h1>
+# Metamagic
 <!--{ "parent": "magic", "order": 7 }-->
 
-<p><em>size, reach, range, and the scaling of effects (merged Expansion &amp; Extension)</em> <em>(formerly Expansion + Extension)</em></p>
-<p>A <strong>Fundamental</strong> — a Field of Magical Knowledge whose applications reach <strong>100m</strong> and last <strong>10min</strong>; the usual props are <strong>a telescoping rod, or a balloon</strong>. Learn it <strong>Basic</strong> (2 yr) for the easy end; <strong>Advanced</strong> takes a further <strong>3 yr</strong> and needs the talent.</p>
-<p>Its <strong>13 applications</strong>, by intensity:</p>
-<!-- magic-apps: Dimension -->
+*the range, size, amplitude and duration of **other** effects — the scaling machinery every fundamental borrows* *(formerly Expansion + Extension, then briefly the Dimension fundamental)*
+
+**Metamagic is not a fundamental like the others, because it does nothing on its own.** Every one of its applications is a modifier on an effect built from some *other* fundamental: it makes a fire reach further, an image last longer, a compulsion hold without concentration. There is no such thing as casting Metamagic by itself.
+
+## The Basic half is free to any magician
+
+**Reach, Minor Extension, Greater Reach, Lesser Extension and Link cost nothing and need no study.** If you can incant at all, you have them.
+
+That is a deliberate reversal of the old arrangement, in which Expansion and Extension were fundamentals you bought. The reasoning: a fundamental that is useless alone and indispensable to everyone is not a choice, it is a toll. Every serious magician would have bought it, which means it decided nothing and cost two years of bookkeeping to establish. Worse, it priced the same capability twice — once in the effect, and again in the effect reaching the thing you aimed it at. **Charging for "I want this to last" is charging for the costume, not the capability.**
+
+So the basics are simply part of knowing how to cast. They still cost **complexity** in the effect you are building, and so they still cost **Mana** and **EF** — what they no longer cost is years.
+
+## The Advanced half is one purchase, and it is gated
+
+Everything from **Expansion** upward is **Advanced Metamagic**: a single advanced fundamental, three years, requiring **Magical Talent** like any other.
+
+It is gated because the top of this list stops being scaling and becomes a change of category. Doubling a duration is more of the same thing; **Matrix Creation** and **Permanence** make a spell into an artifact, which is a different kind of object in the world. Judged by the benchmark-against-the-mundane lens, a ten-minute effect and a permanent one are not the same effect at different sizes — one is a trick and the other is infrastructure. **Amplification** earns its place here too, being the application that lets a magician turn any numerical constraint in their own favour.
+
+Its **13 applications**, by intensity — the first five free, the rest bought:
+
+<!-- magic-apps: Metamagic -->
 <div class="entity-view">
 <style>
 .ev-table{width:100%;border-collapse:collapse;margin:0 0 1.5em;font-size:.92em}
@@ -71,98 +47,3 @@
 <div class="ev-static"><table class="ev-table"><thead><tr><th>Application</th><th align="center">Int</th><th align="center">§</th></tr></thead><tbody><tr><td><a href="#app-reach">Reach</a></td><td align="center">0</td><td align="center">§10B1</td></tr><tr><td><a href="#app-minor-extension">Minor Extension</a></td><td align="center">0</td><td align="center">§11B1</td></tr><tr><td><a href="#app-greater-reach">Greater Reach</a></td><td align="center">1</td><td align="center">§10B2</td></tr><tr><td><a href="#app-lesser-extension">Lesser Extension</a></td><td align="center">1</td><td align="center">§11B2</td></tr><tr><td><a href="#app-link">Link</a></td><td align="center">1</td><td align="center">§11B3</td></tr><tr><td><a href="#app-expansion">Expansion</a></td><td align="center">2</td><td align="center">§10A3</td></tr><tr><td><a href="#app-amplification">Amplification</a></td><td align="center">2</td><td align="center">§10A4</td></tr><tr><td><a href="#app-extension">Extension</a></td><td align="center">2</td><td align="center">§11A4</td></tr><tr><td><a href="#app-silent-link">Silent Link</a></td><td align="center">2</td><td align="center">§11A5</td></tr><tr><td><a href="#app-greater-extension">Greater Extension</a></td><td align="center">3</td><td align="center">§11A6</td></tr><tr><td><a href="#app-master-extension">Master Extension</a></td><td align="center">4</td><td align="center">§11A7</td></tr><tr><td><a href="#app-matrix-creation">Matrix Creation</a></td><td align="center">4</td><td align="center">§11A8</td></tr><tr><td><a href="#app-permanence">Permanence</a></td><td align="center">5</td><td align="center">§11A9</td></tr></tbody></table><div class="ev-cards"><section class="ev-card" id="app-reach"><h3>Reach</h3><dl class="ev-fields"><dt>Intensity</dt><dd>0</dd><dt>Code</dt><dd>§10B1</dd><dt>Source</dt><dd>expansion</dd></dl><p class="ev-body">Increase the range or one of the dimensional restrictions of an effect of which this application is a constituent by 25%. (Eg. if the volume affected were 4×4×4, it could be increased to 4×5×4, or the effect's range could be increased by one quarter.) (<strong>Fixed</strong>.)</p></section><section class="ev-card" id="app-minor-extension"><h3>Minor Extension</h3><dl class="ev-fields"><dt>Intensity</dt><dd>0</dd><dt>Code</dt><dd>§11B1</dd><dt>Source</dt><dd>extension</dd></dl><p class="ev-body">Increase by 50% the duration of any non-immediate magical effect of which this application is a part (<strong>fixed</strong>). (Eg. an effect whose normal duration is 10 minutes would last 15 minutes if it had this application added.)</p></section><section class="ev-card" id="app-greater-reach"><h3>Greater Reach</h3><dl class="ev-fields"><dt>Intensity</dt><dd>1</dd><dt>Code</dt><dd>§10B2</dd><dt>Source</dt><dd>expansion</dd></dl><p class="ev-body">Increase the range or one of the dimensional restrictions of an effect of which this application is a constituent by 100%. (Eg. if the volume affected were 2×2×2, it could be increased to 2×2×4, or the effect's range could be doubled.) (<strong>Fixed</strong>.)</p></section><section class="ev-card" id="app-lesser-extension"><h3>Lesser Extension</h3><dl class="ev-fields"><dt>Intensity</dt><dd>1</dd><dt>Code</dt><dd>§11B2</dd><dt>Source</dt><dd>extension</dd></dl><p class="ev-body">Quadruple the duration of any non-immediate magical effect of which this application is a part (<strong>fixed</strong>).</p></section><section class="ev-card" id="app-link"><h3>Link</h3><dl class="ev-fields"><dt>Intensity</dt><dd>1</dd><dt>Code</dt><dd>§11B3</dd><dt>Source</dt><dd>extension</dd></dl><p class="ev-body">Increase the duration of any non-immediate magical effect of which this application is a part indefinitely, by paying a continuing fatigue cost for the effect. The invoker must pay fatigue equal to the energy of the effect (were this application not a part of it) at intervals equal to the effect's normal duration (ie. the duration of the effect without this application). The effect is then treated as controlled, whether or not it would otherwise be controlled, insofar as the invoker must concentrate on the effect he/she is sustaining or it will dissipate as though its time had elapsed (similarly the invoker may end the effect at any time); this does not prevent the invoker from controlling those aspects of the effect which would normally be controlled otherwise. The invoker begins paying fatigue when the effect's duration would normally expire. A character maintaining an effect in the above manner cannot regain fatigue by resting.</p></section><section class="ev-card" id="app-expansion"><h3>Expansion</h3><dl class="ev-fields"><dt>Intensity</dt><dd>2</dd><dt>Code</dt><dd>§10A3</dd><dt>Source</dt><dd>expansion</dd></dl><p class="ev-body">Increase/decrease the size of an object (less than 3m×3m×3m) touched by the invoker by up to 50%. The extra mass must be made up by depleting objects in the immediate vicinity of the recipient, or shedding it (as applicable). This change has a like effect on ST, and so forth, but may cause a living recipient to suffer heart failure: he/she/it must make a PR roll at -1 per expansion (beyond the first) currently affecting him/her/it, each pulse, or lose one point of fatigue (or die of heart failure on a QR10). (<strong>Controlled</strong> or <strong>fixed</strong>, <strong>bestowed</strong>.)</p></section><section class="ev-card" id="app-amplification"><h3>Amplification</h3><dl class="ev-fields"><dt>Intensity</dt><dd>2</dd><dt>Code</dt><dd>§10A4</dd><dt>Source</dt><dd>expansion</dd></dl><p class="ev-body">Increase/decrease any one numerical constraint on the effects of an application which is part of the same effect as this application by up to 50%. This application may not be used to modify the parameters of (this or other) applications of the Expansion fundamental, nor to alter the duration of an effect. (<strong>Bestowed</strong>.)</p></section><section class="ev-card" id="app-extension"><h3>Extension</h3><dl class="ev-fields"><dt>Intensity</dt><dd>2</dd><dt>Code</dt><dd>§11A4</dd><dt>Source</dt><dd>extension</dd></dl><p class="ev-body">Increase, by a factor of twenty, the duration of any non-immediate magical effect of which this application is a part (<strong>fixed</strong>).</p></section><section class="ev-card" id="app-silent-link"><h3>Silent Link</h3><dl class="ev-fields"><dt>Intensity</dt><dd>2</dd><dt>Code</dt><dd>§11A5</dd><dt>Source</dt><dd>extension</dd></dl><p class="ev-body">As Link (§11B3), but the invoker need not concentrate on the effect in order to maintain it — he/she need merely continue to pay its fatigue requirements.</p></section><section class="ev-card" id="app-greater-extension"><h3>Greater Extension</h3><dl class="ev-fields"><dt>Intensity</dt><dd>3</dd><dt>Code</dt><dd>§11A6</dd><dt>Source</dt><dd>extension</dd></dl><p class="ev-body">Increase, by a factor of two hundred, the duration of any non-immediate magical effect of which this application is a part (<strong>fixed</strong>).</p></section><section class="ev-card" id="app-master-extension"><h3>Master Extension</h3><dl class="ev-fields"><dt>Intensity</dt><dd>4</dd><dt>Code</dt><dd>§11A7</dd><dt>Source</dt><dd>extension</dd></dl><p class="ev-body">Increase, by a factor of twenty-five hundred, the duration of any non-immediate magical effect of which this application is a part (<strong>fixed</strong>).</p></section><section class="ev-card" id="app-matrix-creation"><h3>Matrix Creation</h3><dl class="ev-fields"><dt>Intensity</dt><dd>4</dd><dt>Code</dt><dd>§11A8</dd><dt>Source</dt><dd>extension</dd></dl><p class="ev-body">Create a &quot;matrix&quot; for any effect of which this application is a part, in some chosen object within range. The matrix may be used by a character to invoke the effect (without this application) by performing the number of incant actions which would normally be required to invoke it (ie. its energy were this application not a part of it) while holding (and pointing, or whatever) the object containing the matrix. The use of any matrix, even one made by a sorceror, requires the presence of the props associated with its component applications. Non-consumed props may be incorporated into the matrix; consumed props will have to be supplied by the user. After performing the requisite number of incant actions, the matrix user makes an Incant roll as though invoking the effect him/herself (even a non-magician may do this): - <strong>QR1-4</strong> — successful invocation. - <strong>QR7</strong> — successful invocation (although the effect will be very easy to resist), and a D20 backfire. - <strong>QR10</strong> — a D100 backfire, and the destruction of the matrix. Optional (even if Casting is in use): Casting can be used instead of Incantation, as above, by performing a single Cast action. Note: after attempting (successfully or otherwise) the invocation of an effect including this application, the magician will be extremely fatigued, suffering a -1 modifier to all activity; to recover, he/she must pay 50 EPs, and rest for at least one week, without interruption.</p></section><section class="ev-card" id="app-permanence"><h3>Permanence</h3><dl class="ev-fields"><dt>Intensity</dt><dd>5</dd><dt>Code</dt><dd>§11A9</dd><dt>Source</dt><dd>extension</dd></dl><p class="ev-body">Render permanent any non-immediate magical effect of which this application is a part. Any applications contained in an effect of which this application is part may be treated as bestowed (<strong>fixed</strong>). !!! Note: after attempting (successfully or otherwise) the invocation of an effect including this application, the magician will be extremely fatigued, suffering a -1 modifier to all activity; to recover, he/she must pay 100 EPs, and rest for at least one month, without interruption.</p></section></div></div>
 </div>
 <!-- /magic-apps -->
-
-  </article>
-  <nav class="doc-nav" aria-label="Documentation">
-  <ul>
-    <li><a class="doc-link" href="../">ForeSight RPG</a></li>
-    <li class="nav-branch"><div class="nav-branch-head"><button type="button" class="nav-toggle" aria-expanded="false" aria-controls="tosi-nav-core" aria-label="Core Rules"></button><a class="doc-link" href="../core/">Core Rules</a></div>
-    <ul id="tosi-nav-core">
-      <li><a class="doc-link" href="../introduction/">Introduction</a></li>
-      <li><a class="doc-link" href="../the-one-rule/">The One Rule</a></li>
-      <li><a class="doc-link" href="../creating-characters/">Creating Characters</a></li>
-      <li><a class="doc-link" href="../scores/">Scores</a></li>
-      <li><a class="doc-link" href="../quality-ratings/">Quality Ratings &amp; Yield</a></li>
-      <li><a class="doc-link" href="../open-ended-resolution/">Open-Ended Resolution</a></li>
-      <li><a class="doc-link" href="../skills/">Skills</a></li>
-      <li><a class="doc-link" href="../quirks/">Quirks, Perks and Flaws</a></li>
-      <li><a class="doc-link" href="../character-builder/">Character Builder</a></li>
-    </ul></li>
-    <li class="nav-branch"><div class="nav-branch-head"><button type="button" class="nav-toggle" aria-expanded="false" aria-controls="tosi-nav-conflict" aria-label="Conflict"></button><a class="doc-link" href="../conflict/">Conflict</a></div>
-    <ul id="tosi-nav-conflict">
-      <li><a class="doc-link" href="../initiative/">Initiative</a></li>
-      <li><a class="doc-link" href="../intense-action/">Intense Action</a></li>
-      <li><a class="doc-link" href="../fire-combat/">Fire Combat</a></li>
-      <li><a class="doc-link" href="../melee-combat/">Melee Combat</a></li>
-      <li><a class="doc-link" href="../pursuit/">Pursuit</a></li>
-      <li><a class="doc-link" href="../damage/">Damage</a></li>
-      <li><a class="doc-link" href="../exhaustion/">Exhaustion</a></li>
-    </ul></li>
-    <li class="nav-branch"><div class="nav-branch-head"><button type="button" class="nav-toggle" aria-expanded="false" aria-controls="tosi-nav-world" aria-label="Equipment &amp; World"></button><a class="doc-link" href="../world/">Equipment &amp; World</a></div>
-    <ul id="tosi-nav-world">
-      <li><a class="doc-link" href="../equipment/">Equipment</a></li>
-      <li><a class="doc-link" href="../equipment-find/">Find Equipment</a></li>
-      <li><a class="doc-link" href="../weapons/">Weapons</a></li>
-      <li><a class="doc-link" href="../armor/">Armor</a></li>
-      <li><a class="doc-link" href="../vehicles/">Vehicles</a></li>
-      <li><a class="doc-link" href="../spacecraft/">Spacecraft</a></li>
-      <li><a class="doc-link" href="../tools/">Tools &amp; Gear</a></li>
-      <li><a class="doc-link" href="../the-svu/">The SVU</a></li>
-      <li><a class="doc-link" href="../technology-levels/">Technology Levels</a></li>
-    </ul></li>
-    <li class="nav-branch -open"><div class="nav-branch-head"><button type="button" class="nav-toggle" aria-expanded="true" aria-controls="tosi-nav-magic" aria-label="Magic"></button><a class="doc-link" href="../magic/">Magic</a></div>
-    <ul id="tosi-nav-magic">
-      <li><a class="doc-link" href="../magic-find/">Find an Effect</a></li>
-      <li><a class="doc-link" href="../magic-abeyance/">Abeyance</a></li>
-      <li><a class="doc-link" href="../magic-air/">Air</a></li>
-      <li><a class="doc-link" href="../magic-apportation/">Apportation</a></li>
-      <li><a class="doc-link" href="../magic-cancellation/">Cancellation</a></li>
-      <li><a class="doc-link" href="../magic-communication/">Communication</a></li>
-      <li><a class="doc-link" href="../magic-compulsion/">Compulsion</a></li>
-      <li><a class="doc-link current" href="../magic-dimension/" aria-current="page">Dimension</a></li>
-      <li><a class="doc-link" href="../magic-divination/">Divination</a></li>
-      <li><a class="doc-link" href="../magic-earth/">Earth</a></li>
-      <li><a class="doc-link" href="../magic-emotion/">Emotion</a></li>
-      <li><a class="doc-link" href="../magic-essence/">Essence</a></li>
-      <li><a class="doc-link" href="../magic-fire/">Fire</a></li>
-      <li><a class="doc-link" href="../magic-form/">Form</a></li>
-      <li><a class="doc-link" href="../magic-image/">Image</a></li>
-      <li><a class="doc-link" href="../magic-sandestin/">Sandestin</a></li>
-      <li><a class="doc-link" href="../magic-scent/">Scent</a></li>
-      <li><a class="doc-link" href="../magic-sense/">Sense</a></li>
-      <li><a class="doc-link" href="../magic-sound/">Sound</a></li>
-      <li><a class="doc-link" href="../magic-summon/">Summon</a></li>
-      <li><a class="doc-link" href="../magic-time/">Time</a></li>
-      <li><a class="doc-link" href="../magic-touch/">Touch</a></li>
-      <li><a class="doc-link" href="../magic-water/">Water</a></li>
-      <li><a class="doc-link" href="../magic-wood/">Wood</a></li>
-      <li><a class="doc-link" href="../chi/">Ch'i</a></li>
-    </ul></li>
-    <li class="nav-branch"><div class="nav-branch-head"><button type="button" class="nav-toggle" aria-expanded="false" aria-controls="tosi-nav-reference" aria-label="Reference"></button><a class="doc-link" href="../reference/">Reference</a></div>
-    <ul id="tosi-nav-reference">
-      <li><a class="doc-link" href="../gm-cheat-sheet/">ForeSight — GM Cheat Sheet</a></li>
-      <li><a class="doc-link" href="../character-sheet-paper/">ForeSight — Character Sheet</a></li>
-      <li><a class="doc-link" href="../playtest-pack/">ForeSight — Playtest Pack</a></li>
-    </ul></li>
-    <li class="nav-branch"><div class="nav-branch-head"><button type="button" class="nav-toggle" aria-expanded="false" aria-controls="tosi-nav-foresight-1986" aria-label="ForeSight 1986"></button><a class="doc-link" href="../foresight-1986/">ForeSight 1986</a></div>
-    <ul id="tosi-nav-foresight-1986">
-      <li><a class="doc-link" href="../1986-01-foreword/">ForeWord — Introduction &amp; Definitions</a></li>
-      <li><a class="doc-link" href="../1986-02-characters/">Characters</a></li>
-      <li><a class="doc-link" href="../1986-03-resolution/">Resolution System</a></li>
-      <li><a class="doc-link" href="../1986-04-combat/">Combat</a></li>
-      <li><a class="doc-link" href="../1986-05-travel/">Travel &amp; Vehicles</a></li>
-      <li><a class="doc-link" href="../1986-06-equipment/">Equipment</a></li>
-      <li><a class="doc-link" href="../1986-07-star-system/">Star System Generation</a></li>
-      <li><a class="doc-link" href="../1986-08-spacecraft/">Spacecraft Design</a></li>
-      <li><a class="doc-link" href="../1986-09-appendices/">Appendices</a></li>
-      <li><a class="doc-link" href="../1986-10-commentary/">Designer's Commentary</a></li>
-    </ul></li>
-  </ul>
-  </nav>
-  <ul class="doc-navbar">
-    <li><a href="https://github.com/tonioloewald/foresight-rpg" data-icon="github">GitHub</a></li>
-  </ul>
-  </tosi-doc-system>
-  <script type="module" src="../hydrate-04vm2yps.js"></script>
-</body>
-</html>

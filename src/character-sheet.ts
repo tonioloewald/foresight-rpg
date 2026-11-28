@@ -942,7 +942,12 @@ export class ForesightCharacterSheet extends Component {
             button({ onClick: () => (c.field.splice(i, 1), this.changed()) }, '×')
           )
         ),
-        ...conferred.map((f) => span({ class: 'fs-chip fs-muted' }, `${f.name} (${f.years}y — ${f.src})`))
+        ...conferred.map((f) => span({ class: 'fs-chip fs-muted' }, `${f.name} (${f.years}y — ${f.src})`)),
+        // Basic Metamagic is free to any magician and so is never bought —
+        // but a sheet is for USE, so a caster's sheet has to say they have it.
+        ...(R.hasSkill(c, 'Incantation') && !c.field.some((f: any) => f.name === 'Metamagic')
+          ? [span({ class: 'fs-chip fs-muted' }, 'Metamagic, Basic (free to any magician)')]
+          : [])
       )
     )
     if (this.parts.fieldDatalist && this.FIELDS.length) {

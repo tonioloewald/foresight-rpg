@@ -60,16 +60,6 @@
     "note": "command and bend the will of others"
   },
   {
-    "name": "Dimension",
-    "formerly": "Expansion + Extension",
-    "basicYears": 2,
-    "advancedYears": 3,
-    "tags": [
-      "fantasy"
-    ],
-    "note": "size, reach, range, and the scaling of effects (merged Expansion & Extension)"
-  },
-  {
     "name": "Divination",
     "formerly": null,
     "basicYears": 2,
@@ -138,6 +128,17 @@
       "fantasy"
     ],
     "note": "visual illusion"
+  },
+  {
+    "name": "Metamagic",
+    "formerly": "Expansion + Extension",
+    "basicYears": 0,
+    "advancedYears": 3,
+    "tags": [
+      "fantasy"
+    ],
+    "note": "scaling: the range, size, amplitude and duration of OTHER effects. Basic is free to any magician; Advanced is bought like any other fundamental",
+    "basicFree": true
   },
   {
     "name": "Sandestin",

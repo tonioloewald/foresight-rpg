@@ -1,13 +1,27 @@
-# Dimension
+# Metamagic
 <!--{ "parent": "magic", "order": 7 }-->
 
-*size, reach, range, and the scaling of effects (merged Expansion & Extension)* *(formerly Expansion + Extension)*
+*the range, size, amplitude and duration of **other** effects — the scaling machinery every fundamental borrows* *(formerly Expansion + Extension, then briefly the Dimension fundamental)*
 
-A **Fundamental** — a Field of Magical Knowledge whose applications reach **100m** and last **10min**; the usual props are **a telescoping rod, or a balloon**. Learn it **Basic** (2 yr) for the easy end; **Advanced** takes a further **3 yr** and needs the talent.
+**Metamagic is not a fundamental like the others, because it does nothing on its own.** Every one of its applications is a modifier on an effect built from some *other* fundamental: it makes a fire reach further, an image last longer, a compulsion hold without concentration. There is no such thing as casting Metamagic by itself.
 
-Its **13 applications**, by intensity:
+## The Basic half is free to any magician
 
-<!-- magic-apps: Dimension -->
+**Reach, Minor Extension, Greater Reach, Lesser Extension and Link cost nothing and need no study.** If you can incant at all, you have them.
+
+That is a deliberate reversal of the old arrangement, in which Expansion and Extension were fundamentals you bought. The reasoning: a fundamental that is useless alone and indispensable to everyone is not a choice, it is a toll. Every serious magician would have bought it, which means it decided nothing and cost two years of bookkeeping to establish. Worse, it priced the same capability twice — once in the effect, and again in the effect reaching the thing you aimed it at. **Charging for "I want this to last" is charging for the costume, not the capability.**
+
+So the basics are simply part of knowing how to cast. They still cost **complexity** in the effect you are building, and so they still cost **Mana** and **EF** — what they no longer cost is years.
+
+## The Advanced half is one purchase, and it is gated
+
+Everything from **Expansion** upward is **Advanced Metamagic**: a single advanced fundamental, three years, requiring **Magical Talent** like any other.
+
+It is gated because the top of this list stops being scaling and becomes a change of category. Doubling a duration is more of the same thing; **Matrix Creation** and **Permanence** make a spell into an artifact, which is a different kind of object in the world. Judged by the benchmark-against-the-mundane lens, a ten-minute effect and a permanent one are not the same effect at different sizes — one is a trick and the other is infrastructure. **Amplification** earns its place here too, being the application that lets a magician turn any numerical constraint in their own favour.
+
+Its **13 applications**, by intensity — the first five free, the rest bought:
+
+<!-- magic-apps: Metamagic -->
 <div class="entity-view">
 <style>
 .ev-table{width:100%;border-collapse:collapse;margin:0 0 1.5em;font-size:.92em}

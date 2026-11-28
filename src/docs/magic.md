@@ -50,7 +50,7 @@ Because the system is generative, balance can't live in a spell list; it lives i
 - [Cancellation](/magic-cancellation/)
 - [Communication](/magic-communication/)
 - [Compulsion](/magic-compulsion/)
-- [Dimension](/magic-dimension/)
+- [Metamagic](/magic-metamagic/)
 - [Divination](/magic-divination/)
 - [Earth](/magic-earth/)
 - [Emotion](/magic-emotion/)
