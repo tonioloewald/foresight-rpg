@@ -37,7 +37,7 @@
   <link rel="icon" href="../favicon.svg" />
 </head>
 <body>
-  <tosi-doc-system docs="../docs.json?v=c889274ee293" config="{&quot;projectName&quot;:&quot;ForeSight RPG&quot;,&quot;bookVolumes&quot;:&quot;/epub-volumes.json&quot;,&quot;ebooks&quot;:[{&quot;title&quot;:&quot;ForeSight RPG&quot;,&quot;url&quot;:&quot;/foresight-rpg.epub&quot;},{&quot;title&quot;:&quot;ForeSight 1986 — Original Edition (community restoration)&quot;,&quot;url&quot;:&quot;/foresight-rpg-foresight-1986.epub&quot;}]}">
+  <tosi-doc-system docs="../docs.json?v=eb92bfe99f07" config="{&quot;projectName&quot;:&quot;ForeSight RPG&quot;,&quot;bookVolumes&quot;:&quot;/epub-volumes.json&quot;,&quot;ebooks&quot;:[{&quot;title&quot;:&quot;ForeSight RPG&quot;,&quot;url&quot;:&quot;/foresight-rpg.epub&quot;},{&quot;title&quot;:&quot;ForeSight 1986 — Original Edition (community restoration)&quot;,&quot;url&quot;:&quot;/foresight-rpg-foresight-1986.epub&quot;}]}">
   <article class="doc-content" data-doc="magic.md">
 <h1 id="magic">Magic</h1>
 <!--{ "pin": "top", "order": 4 }-->
@@ -117,8 +117,39 @@
 </blockquote>
 <p><strong>Careful casting is the interesting rung</strong>, because its price is <em>stated in the effect&#39;s own structure</em>: the highest intensity among its parts, plus one per other application. A simple effect is careful-cast in a couple of actions; an intricate one takes long enough that you had better not be in a fight. The effect tells you how long it takes to do properly.</p>
 <p><strong>Team casting needs no special rule.</strong> Two mechanisms already cover it: the general <strong>cooperative-task chaining</strong> (one contributor&#39;s quality becomes the next one&#39;s ease factor, via the one chaining number <code>5 − QR</code>), and <strong><a href="/magic-abeyance/">External Link</a></strong> for effects assembled out of separately-cast pieces — where each author rolls for their own piece and the specification does the coordinating.</p>
+<h3 id="and-what-the-effect-costs-you">…and what the effect costs you</h3>
+<p><strong>The effect&#39;s difficulty is derived from what it is made of</strong> — there is no table to consult and no per-spell cost to look up:</p>
 <blockquote>
-<p>⚠ <strong>The other half of this is not yet written: the effect&#39;s own difficulty.</strong> The tempo ladder says what <em>time</em> buys; nothing yet says numerically what an effect&#39;s <strong>complexity</strong> costs in ease factor, so the net EF for a given spell cannot be computed from the rules as they stand. Intensity is the obvious axis and the Mana Cost rule (<code>EF 7 − Cost</code>, on the WP roll) is the model to follow. <strong>Until that exists, this table is half a mechanic</strong> — the GM sets the difficulty and the table modifies it.</p>
+<p><strong>Difficulty = highest intensity among its applications + (number of other applications ÷ 2)</strong></p>
+</blockquote>
+<p><strong>That one number does both jobs.</strong> It is subtracted from the casting ease factor, <em>and</em> it is the penalty on the power-pool roll that decides whether the effort drains you:</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Casting</strong></td>
+<td>Incantation at <strong>EF 5 + tempo − Difficulty</strong></td>
+</tr>
+<tr>
+<td><strong>Power pool</strong></td>
+<td>WP (BEF 7) at <strong>EF 7 − Difficulty</strong>; fail and take a level of mana exhaustion</td>
+</tr>
+<tr>
+<td><strong>Careful-cast time</strong></td>
+<td><em>highest intensity + number of other applications</em> primary actions (not halved)</td>
+</tr>
+</tbody></table>
+<p><strong>Worked, for a magician with Incantation 9 and WP 9:</strong></p>
+<ul>
+<li><strong>A fire bolt</strong> — one application at intensity 2. Difficulty <strong>2</strong>. As a primary action that is EF 3 (<strong>27%</strong>); ritual-cast, EF 9 (<strong>81%</strong>). The power-pool roll is WP at EF 5, so <strong>45%</strong> of the time it is free.</li>
+<li><strong>A warded gate</strong> — Permanence (intensity 5) over three other applications. Difficulty <strong>6.5</strong>. As a primary action the ease factor is <em>negative</em>: <strong>it cannot be attempted at all in a fight.</strong> Ritual-cast it is EF 4.5 (<strong>40%</strong>), and the power-pool roll is WP at EF 0.5 — about <strong>4%</strong>, so it will cost him a level of exhaustion essentially always.</li>
+</ul>
+<blockquote>
+<p><strong>Which is the whole shape of magic in two lines.</strong> Small effects are castable in combat and often free. <strong>Great works can only be ritual-cast and always cost their maker</strong> — no amount of willpower changes that, and the roll exists only to tell a candle-flame from a cathedral.</p>
 </blockquote>
 <h2 id="effects-are-composed-from-fundamentals">Effects are composed from Fundamentals</h2>
 <p>A <strong>Fundamental</strong> is a <em>Field of Magical Knowledge</em> (so it obeys the <a href="/fields/">Fields</a> rules — <strong>Basic</strong> covers the easy end, <strong>Advanced</strong> the deep). Each Fundamental offers a set of <strong>Applications</strong>, each rated by an <strong>Intensity</strong> (its difficulty and mana flux). A <strong>Magical Effect</strong> is one core application plus any number of <strong>modifiers</strong> — a <em>spell</em> and its <em>metaspells</em> — assembled just like modifying any other object in ForeSight. An effect is only ever as good as its meanest part: its <strong>range and duration are the smallest</strong> of its components&#39;. The GM adjudicates whether the combination actually produces the intended effect.</p>

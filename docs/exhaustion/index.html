@@ -37,7 +37,7 @@
   <link rel="icon" href="../favicon.svg" />
 </head>
 <body>
-  <tosi-doc-system docs="../docs.json?v=c889274ee293" config="{&quot;projectName&quot;:&quot;ForeSight RPG&quot;,&quot;bookVolumes&quot;:&quot;/epub-volumes.json&quot;,&quot;ebooks&quot;:[{&quot;title&quot;:&quot;ForeSight RPG&quot;,&quot;url&quot;:&quot;/foresight-rpg.epub&quot;},{&quot;title&quot;:&quot;ForeSight 1986 — Original Edition (community restoration)&quot;,&quot;url&quot;:&quot;/foresight-rpg-foresight-1986.epub&quot;}]}">
+  <tosi-doc-system docs="../docs.json?v=eb92bfe99f07" config="{&quot;projectName&quot;:&quot;ForeSight RPG&quot;,&quot;bookVolumes&quot;:&quot;/epub-volumes.json&quot;,&quot;ebooks&quot;:[{&quot;title&quot;:&quot;ForeSight RPG&quot;,&quot;url&quot;:&quot;/foresight-rpg.epub&quot;},{&quot;title&quot;:&quot;ForeSight 1986 — Original Edition (community restoration)&quot;,&quot;url&quot;:&quot;/foresight-rpg-foresight-1986.epub&quot;}]}">
   <article class="doc-content" data-doc="exhaustion.md">
 <h1 id="exhaustion">Exhaustion</h1>
 <!--{ "parent": "conflict", "order": 7 }-->
@@ -146,9 +146,14 @@
 <h2 id="magic-and-the-other-powers">Magic, and the other powers</h2>
 <p>By default <strong>magic is just fatigue</strong>: gathering power is taxing, and casting in a <strong>mana-poor</strong> place is simply more exhausting, a <strong>mana-rich</strong> one less — a modifier, not a second resource to track. A setting that wants magic to feel <em>separate</em> can give it its <strong>own track</strong> (Mana), and likewise <strong>Spirit</strong> for mystic disciplines; each track wears down independently (your Mana can be wrung dry while your Spirit is fresh) and stacks per the rule above.</p>
 <h3 id="the-mana-roll-exactly">The mana roll, exactly</h3>
-<p><strong>An incantation&#39;s Mana Cost is an ease-factor penalty on a roll to avoid paying for it.</strong> Cast, then roll <strong>WP</strong> (an attribute, so <strong>BEF 7</strong>) at <strong>EF 7 − the Mana Cost</strong>. Fail and you take <strong>one level of mana exhaustion</strong>, which is <strong>−1 to further magic</strong> until you rest it off; succeed and the spell was free.</p>
+<p><strong>There is no &quot;mana cost&quot; to look up. An effect&#39;s difficulty is derived from what it is made of</strong>, and that one number does two jobs — it is the penalty on casting it <em>and</em> the penalty on not being drained by it:</p>
 <blockquote>
-<p><em>A Mana Cost 5 incantation is WP at <strong>EF 2</strong>. A magician with WP 9 avoids the cost 18% of the time — which is to say, a big spell is paid for.</em></p>
+<p><strong>Difficulty = highest intensity among the effect&#39;s applications + (number of other applications ÷ 2)</strong></p>
+</blockquote>
+<p><strong>The power-pool roll:</strong> having cast, roll <strong>WP</strong> (an attribute, so <strong>BEF 7</strong>) at <strong>EF 7 − Difficulty</strong>. Fail and take <strong>one level of mana exhaustion</strong> — <strong>−1 to further magic</strong> until it is rested off. Succeed and the effect was free.</p>
+<p><em>(The halving means extra applications tire you at half the rate they complicate the casting, which is why a broad effect is more a test of skill than of stamina, and a single intense one is the reverse. A half-point is real: carry it, since the success chance is just Score × EF, and round the chance down.)</em></p>
+<blockquote>
+<p><em>A lone intensity-2 application is Difficulty 2 — <strong>WP at EF 5</strong>, so WP 9 shrugs it off 45% of the time. A warded gate with Permanence (5) over three other applications is Difficulty <strong>6.5</strong> — <strong>WP at EF 0.5</strong>, about 4%. <strong>A great work always costs its maker</strong>, and no amount of willpower changes that; the roll is only there to tell a candle-flame from a cathedral.</em></p>
 </blockquote>
 <p><strong>And holding an effect in reserve is not free either — something must hold it.</strong> Abeyance offers three answers, and they are the three control modes already printed on every application:</p>
 <ul>

@@ -1230,7 +1230,32 @@ So the big effects are in, and not grudgingly:
 
 **Team casting needs no special rule, which the 2004 source itself implies.** `fundamentals/resolution.html` files cooperative work under the *general* resolution case — one contributor's quality becomes the next one's ease factor, via the one chaining number `5 − QR` — so a conclave is an ordinary cooperative task. Add **External Link** for effects assembled from separately-cast pieces, each author rolling their own, and team casting is fully covered by machinery that already exists. *(Another instance of **write the structure, not the cast of the scene**: the general rule covers magicians without having been written for them.)*
 
-> ⚠ **The missing half, and it should be logged as such rather than quietly left.** The ladder says what **time** buys; **nothing says numerically what an effect's complexity costs in ease factor.** So the net EF for a given spell still cannot be computed from the rules — the GM sets the difficulty and this table modifies it. **Intensity is the obvious axis, and the Mana Cost rule (`EF 7 − Cost`) is the model to copy.** Until it exists, the tempo ladder is half a mechanic, and it is the half that was easier to write. **It also means the ladder cannot yet be calibrated**: whether ritual at +6 is too generous depends entirely on what a mighty effect subtracts, so the two numbers have to be set together.
+#### The missing half, supplied: one derived difficulty, used twice (2026-11-29, Tonio)
+
+*"There's no mana cost now there's power pool exhaustion and that's WP with a −(max intensity + number of other effects/2). And difficulty for casting is max intensity + number of other effects/2."*
+
+> **Difficulty = highest intensity among the effect's applications + (number of other applications ÷ 2)**
+
+**And that single number does both jobs:**
+
+| | |
+|---|---|
+| **Casting** | Incantation at **EF 5 + tempo − Difficulty** |
+| **Power pool** | WP (BEF 7) at **EF 7 − Difficulty**; fail and take a level of mana exhaustion |
+| **Careful-cast time** | *highest intensity + number of other applications* primary actions — the same quantity **unhalved** |
+
+**Three things this fixes at once.** The tempo ladder stops being half a mechanic, so a spell's actual chance is now computable from the rules. **The per-application "Mana Cost" disappears** — it was a number somebody would have had to assign 232 times, and it is now *derived from data already present* (intensity, and a count). And the casting and stamina costs stop being independently tunable, which removes a whole class of calibration error: **you cannot now make a spell easy to cast but exhausting, or vice versa, by accident.**
+
+**The halving is the load-bearing detail.** Extra applications tire you at *half* the rate they complicate the casting — so **a broad effect is a test of skill and an intense one is a test of stamina**, which is a genuine distinction between two kinds of magician and it falls out of one division. *(A half-point is real; carry it, since the success chance is just Score × EF, and round the chance down. The EF ladder's rungs are a menu of common values, not a constraint on the arithmetic.)*
+
+**Worked, for a magician with Incantation 9 and WP 9:**
+
+- **A fire bolt** — one application, intensity 2, Difficulty **2**. Primary action EF 3 (**27%**); ritual EF 9 (**81%**). Power pool: WP at EF 5, so free **45%** of the time.
+- **A warded gate** — Permanence (5) over three other applications, Difficulty **6.5**. As a primary action the ease factor is **negative — it cannot be attempted in a fight at all.** Ritual-cast, EF 4.5 (**40%**), and the power-pool roll is WP at EF 0.5, about **4%**.
+
+> **That is the whole shape of magic in two lines, and it now comes out of the arithmetic rather than out of this document's prose.** Small effects are castable in combat and often free. **Great works can only be ritual-cast and always cost their maker.** Every claim made above about the wizard — preparation as his real stat, the prepared haymaker, not Tim the Enchanter — is now a consequence of two formulae rather than an intention described in paragraphs.
+
+**Calibration note.** Whether ritual at **+6** is right now has an answer to be tested against, because the two halves are finally commensurable: ritual + a 20-plus score makes Difficulty ~11 effects reachable, which is about the ceiling the fundamentals offer (Permanence at 5 plus a dozen applications). **That looks deliberate rather than accidental, and it is the first calibration claim in magic that can be checked by arithmetic instead of by argument.**
 
 ### Decided: matrices and permanence cost character points, not an EP debt (2026-11-29, Tonio)
 

@@ -41,7 +41,26 @@ These modify the Incantation roll, which starts from the skill's **BEF of 5**. S
 
 **Team casting needs no special rule.** Two mechanisms already cover it: the general **cooperative-task chaining** (one contributor's quality becomes the next one's ease factor, via the one chaining number `5 − QR`), and **[External Link](/magic-abeyance/)** for effects assembled out of separately-cast pieces — where each author rolls for their own piece and the specification does the coordinating.
 
-> ⚠ **The other half of this is not yet written: the effect's own difficulty.** The tempo ladder says what *time* buys; nothing yet says numerically what an effect's **complexity** costs in ease factor, so the net EF for a given spell cannot be computed from the rules as they stand. Intensity is the obvious axis and the Mana Cost rule (`EF 7 − Cost`, on the WP roll) is the model to follow. **Until that exists, this table is half a mechanic** — the GM sets the difficulty and the table modifies it.
+### …and what the effect costs you
+
+**The effect's difficulty is derived from what it is made of** — there is no table to consult and no per-spell cost to look up:
+
+> **Difficulty = highest intensity among its applications + (number of other applications ÷ 2)**
+
+**That one number does both jobs.** It is subtracted from the casting ease factor, *and* it is the penalty on the power-pool roll that decides whether the effort drains you:
+
+| | |
+|---|---|
+| **Casting** | Incantation at **EF 5 + tempo − Difficulty** |
+| **Power pool** | WP (BEF 7) at **EF 7 − Difficulty**; fail and take a level of mana exhaustion |
+| **Careful-cast time** | *highest intensity + number of other applications* primary actions (not halved) |
+
+**Worked, for a magician with Incantation 9 and WP 9:**
+
+- **A fire bolt** — one application at intensity 2. Difficulty **2**. As a primary action that is EF 3 (**27%**); ritual-cast, EF 9 (**81%**). The power-pool roll is WP at EF 5, so **45%** of the time it is free.
+- **A warded gate** — Permanence (intensity 5) over three other applications. Difficulty **6.5**. As a primary action the ease factor is *negative*: **it cannot be attempted at all in a fight.** Ritual-cast it is EF 4.5 (**40%**), and the power-pool roll is WP at EF 0.5 — about **4%**, so it will cost him a level of exhaustion essentially always.
+
+> **Which is the whole shape of magic in two lines.** Small effects are castable in combat and often free. **Great works can only be ritual-cast and always cost their maker** — no amount of willpower changes that, and the roll exists only to tell a candle-flame from a cathedral.
 
 ## Effects are composed from Fundamentals
 

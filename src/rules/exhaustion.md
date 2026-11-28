@@ -53,9 +53,15 @@ By default **magic is just fatigue**: gathering power is taxing, and casting in 
 
 ### The mana roll, exactly
 
-**An incantation's Mana Cost is an ease-factor penalty on a roll to avoid paying for it.** Cast, then roll **WP** (an attribute, so **BEF 7**) at **EF 7 − the Mana Cost**. Fail and you take **one level of mana exhaustion**, which is **−1 to further magic** until you rest it off; succeed and the spell was free.
+**There is no "mana cost" to look up. An effect's difficulty is derived from what it is made of**, and that one number does two jobs — it is the penalty on casting it *and* the penalty on not being drained by it:
 
-> *A Mana Cost 5 incantation is WP at **EF 2**. A magician with WP 9 avoids the cost 18% of the time — which is to say, a big spell is paid for.*
+> **Difficulty = highest intensity among the effect's applications + (number of other applications ÷ 2)**
+
+**The power-pool roll:** having cast, roll **WP** (an attribute, so **BEF 7**) at **EF 7 − Difficulty**. Fail and take **one level of mana exhaustion** — **−1 to further magic** until it is rested off. Succeed and the effect was free.
+
+*(The halving means extra applications tire you at half the rate they complicate the casting, which is why a broad effect is more a test of skill than of stamina, and a single intense one is the reverse. A half-point is real: carry it, since the success chance is just Score × EF, and round the chance down.)*
+
+> *A lone intensity-2 application is Difficulty 2 — **WP at EF 5**, so WP 9 shrugs it off 45% of the time. A warded gate with Permanence (5) over three other applications is Difficulty **6.5** — **WP at EF 0.5**, about 4%. **A great work always costs its maker**, and no amount of willpower changes that; the roll is only there to tell a candle-flame from a cathedral.*
 
 **And holding an effect in reserve is not free either — something must hold it.** Abeyance offers three answers, and they are the three control modes already printed on every application:
 
