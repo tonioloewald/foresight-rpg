@@ -1177,6 +1177,25 @@ bookkeeping* applied to character creation rather than to play.
 the free-versus-expensive upbringing split went with it. Both were bookkeeping
 around a non-choice.)*
 
+## The coverage claim, and where the ceiling is (2026-11-28, Tonio)
+
+*"This magic system can do anything D&D can do including all the magic items and artifacts until you get to godlike stuff like wishes."*
+
+**That is a falsifiable claim about the catalogue, and it should be tested rather than asserted** — see the validation note below. But the *shape* of it is the important part, because the ceiling is not where you would expect.
+
+**The boundary is expressibility, not power.** The system is **generative**: effects compose from the 23 fundamentals, graded by intensity, scaled by Metamagic, held by Abeyance, bound into objects by Matrix Creation and made true by Permanence. Anything you can *write as a composition* is reachable, and — crucially — **priceable**, because the price falls out of the composition. That is the single property that makes the catalogue trustworthy.
+
+So the big effects are in, and not grudgingly:
+
+- **Raising the dead** — Essence. **Stasis** — Time with Abeyance. **Flight** — Form and Apportation, scaled. **Scrying, charm, invisibility, teleport, polymorph** — each a composition of fundamentals with a stated intensity.
+- **Every item tier**, by control mode rather than by an item chapter: **bestowed abeyance** is a one-use wand, **Matrix Creation** a reusable staff, **Permanence** an artifact.
+
+**A wish is not a stronger spell. It is not a spell.** *"Describe an outcome and have it happen"* has no composition, so it has no price, and admitting one effect whose cost cannot be derived would undo the property that makes every other cost mean something. D&D's own wish is the spell every edition spends a sidebar fencing in — its unboundedness is a known defect, not a feature to match.
+
+> **The rule this gives a GM, and it is worth more than the claim:** when a player asks for a godlike effect, **name the composition or refuse.** If it can be written as fundamentals and intensities, price it and let them have it, however large. If it cannot, it is not magic — **it is a plot**, and plots are granted by the story, not bought with points. That is a clean, non-arbitrary place to draw the line, and it never requires the GM to argue about how powerful is too powerful.
+
+**Validation.** The claim deserves the same treatment as the equipment-matching pilot (board #3062, *can testers pick Anduril and the Millennium Falcon out of the equipment data?*): take D&D's canonical spell and item lists and **build them from the fundamentals**, recording what resists. Anything that cannot be composed is either a gap in the 23, a missing application, or correctly outside the ceiling — and the three are easy to tell apart once you try to write the composition down.
+
 ## Not a calibration problem: comparing scores across skills is meaningless (2026-11-28, Tonio)
 
 **The claim, which was mine and was wrong:** Incantation is double-penalised — a halved formula *and* a tripled cost — because William's Incantation scores **9** where Ezekiel's Archery scores **18**, so the party's wizard is worse at his one trick than its archer, having paid more. Therefore cut Incantation's cost from 6 to 4.
