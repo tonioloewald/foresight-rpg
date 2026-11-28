@@ -63,4 +63,4 @@
 
 **Exhaustion** (fatigue, mana, etc.): hard exertion → WP check (BEF 7): **QR1–3** fine, **QR4–7** +1 level, **QR10** worse or the effort fails. **Full** penalty to its own domain, **half** to all else — *except fatigue, which is full against everything*; tracks **stack** (round half **away from zero**). Clears by **rest, one level at a time** — depth 1 = breather, 2 = long break, 3 = sleep, 4 = near-coma, 5+ = intervention. 4+ converts to wounds.
 
-**Power pools** (Mana/Piety/Spirit): gather roll → **QR1–3** free · **QR4** comes but +1 exhaustion · **QR7** doesn't come · **QR10** fizzle + exhaustion. **Push it:** take a level for a one-off **+4**.
+**Mana / Piety / Spirit** — separate exhaustion tracks, not point pools, and **no skill of their own: the roll is WP**. An incantation's **Mana Cost is an EF penalty**: roll **WP** (BEF 7) at **EF 7 − Cost**; fail and take **one level** of that track (−1 to further magic). **Push it:** take a level for a one-off **+4**.
