@@ -1194,6 +1194,24 @@ So the big effects are in, and not grudgingly:
 
 > **The rule this gives a GM, and it is worth more than the claim:** when a player asks for a godlike effect, **name the composition or refuse.** If it can be written as fundamentals and intensities, price it and let them have it, however large. If it cannot, it is not magic — **it is a plot**, and plots are granted by the story, not bought with points. That is a clean, non-arbitrary place to draw the line, and it never requires the GM to argue about how powerful is too powerful.
 
+### Decided: matrices and permanence cost character points, not an EP debt (2026-11-29, Tonio)
+
+*"We should replace the EP costs mentioned in the rules with character points. 10 or 25 instead of 25 or 50 to remove the unshakeable exhaustion effects of creating matrices or permanent effects."*
+
+**2004 charged for the two item-creation applications with a penalty you had to work off:**
+
+> *"the magician will be extremely fatigued, suffering a −1 modifier to all activity; to recover, he/she must pay 50 EPs, and rest for at least one week"* (Matrix Creation) — and **100 EPs and a month** for Permanence.
+
+**Now: Matrix Creation costs 10 character points, Permanence 25**, each plus the uninterrupted rest, and **the −1 is gone.** Spent whether or not the invocation succeeded — you cannot discover it failed without having done the work.
+
+**Why the old version was wrong, and it is a mechanism worth being able to recognise.** It is a **debt with no ceiling**. The −1 applies to *all activity* and persists until the magician can pay, in a currency earned in play — so a character who makes a matrix and then has a bad run is penalised on everything, indefinitely, with the penalty itself making the earning harder. **A cost you might never finish paying is not a price, it is a trap**, and it is the kind that looks reasonable in the text because the number is finite. Compare the rule this project already follows: *friction must cost decisions, not duration or bookkeeping.* An EP debt is all three at once.
+
+**Why character points are the right currency.** They are what the whole economy is already denominated in — attributes at 10, a field-year at 4, a background factor worth 60, experience awarded in fives. **So 10 points is about two sessions' awards and 25 is a third of a background factor**, which prices a wand as a real but reachable commitment and permanence as something you plan your character around. It also makes the cost *visible at the point of decision* rather than discovered afterwards as a condition.
+
+> **And it keeps the item ladder's gradient honest.** A **bestowed abeyance** (a one-use wand) is free beyond its own casting; a **matrix** costs 10; **permanence** costs 25 — rising exactly as the thing becomes more permanent and less revocable. Together with the social gate on great works, that is the whole item economy: an individual can afford a wand or, with real sacrifice, an artifact; **a civilisation is what you need for a city ward**, because those take many such payments from many people.
+
+**Two notes for the record.** The numbers in the source are **50 and 100 EP**, not the 25 and 50 Tonio recalled — so the new 10 and 25 are a *fifth* and a *quarter* of the originals rather than a halving, which is a deeper cut than it may have looked. And `desc_raw` in `magic-applications.json` still carries the 2004 wording verbatim; that field is the archival transcription and is deliberately left alone, so a grep for "EPs" will keep finding it there.
+
 ### The operators, where the generativity actually lives (2026-11-29, Tonio)
 
 *"The really interesting stuff falls out of advanced metamagic, abeyance, sandestin, and the bestowal rule."*
