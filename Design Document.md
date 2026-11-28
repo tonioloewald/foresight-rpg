@@ -1190,13 +1190,34 @@ So the big effects are in, and not grudgingly:
 - **Raising the dead** — Essence. **Stasis** — Time with Abeyance. **Flight** — Form and Apportation, scaled. **Scrying, charm, invisibility, teleport, polymorph** — each a composition of fundamentals with a stated intensity.
 - **Every item tier**, by control mode rather than by an item chapter: **bestowed abeyance** is a one-use wand, **Matrix Creation** a reusable staff, **Permanence** an artifact.
 
-**A wish is not a stronger spell. It is not a spell.** *"Describe an outcome and have it happen"* has no composition, so it has no price, and admitting one effect whose cost cannot be derived would undo the property that makes every other cost mean something. D&D's own wish is the spell every edition spends a sidebar fencing in — its unboundedness is a known defect, not a feature to match.
+**A wish is not a stronger spell. It is not a spell.** *"Describe an outcome and have it happen"* has no composition, so it has no price, and admitting one effect whose cost cannot be derived would undo the property that makes every other cost mean something. D&D's own wish is the spell every edition spends a sidebar fencing in — its unboundedness is a known defect, not a feature to match. **(And the deeper reason is the world one, not this one — see *What "balance" means here*: a wish is incommensurable with every mundane force, so no world containing it can be written down.)**
 
 > **The rule this gives a GM, and it is worth more than the claim:** when a player asks for a godlike effect, **name the composition or refuse.** If it can be written as fundamentals and intensities, price it and let them have it, however large. If it cannot, it is not magic — **it is a plot**, and plots are granted by the story, not bought with points. That is a clean, non-arbitrary place to draw the line, and it never requires the GM to argue about how powerful is too powerful.
 
-### Why the balance holds, structurally (2026-11-28, Tonio: *"and it has pretty solid game balance"*)
+### What "balance" means here, and it is not price parity (2026-11-29, Tonio)
 
-**The balance is not a tuned table of numbers; it is structural.** Worth setting the mechanisms out, because they are independent of each other and all point the same way:
+*"The balance isn't in things like this fundamental is the same value as that. It's that magic doesn't blow up the world in a way that other things cannot."*
+
+**This supersedes the framing in the section below, which was mine and was aimed at the wrong target.** I had treated balance as an internal property of the price list — is intensity 4 worth twice intensity 2, is Fire worth what Essence is worth. That is **bookkeeping**. It matters, and it is not what balance means.
+
+**Balance is a property of the world, not of the catalogue.** The question is never *"is this effect correctly priced against that one?"* but **"does magic change what the world must look like, in a way that nothing else does?"**
+
+**And the standard is commensurability, not weakness.** Plenty of mundane things blow up the world: gunpowder, the printing press, antibiotics, double-entry bookkeeping, a competent intelligence service, a railway. A setting absorbs those — it becomes a *different* setting, legibly, and play continues inside it. Magic is held to exactly that standard and no stricter one:
+
+- A wizard who flies is a man with an aeroplane. The world has aeroplanes in it; it still works.
+- A wizard who raises the dead is a hospital. Societies with hospitals are describable.
+- A wizard who scries is a spy network, or a newspaper.
+- **A wizard who wishes is nothing else at all** — and *that* is the real reason wishes are out. Earlier in this document I excluded them because they are unpriceable, which is true but secondary. The better reason: **a wish is incommensurable.** There is no mundane force it resembles, so there is no world you can write down in which it exists and ordinary life goes on. The exclusion is about the setting, not the arithmetic.
+
+> **The practical test, which replaces "is it worth the points":** take the effect, assume it is **reliable and available**, and ask what the world then has to be. Then ask what the world has to be given rifles, given money, given literacy. **If magic's answer sits in the same register, the effect is fine however powerful it is.** If magic's answer is a world that cannot contain it, the effect is wrong — and no price fixes that, because the problem was never the price.
+
+This is the *benchmark against the mundane* lens doing its real job. It was written down as a combat heuristic (judge an attack against a good archer) and a social one (a reliable truth detector is transformative), but those were instances. **The general form is this: magic must be world-commensurable, and the mundane is the yardstick because the mundane is what the setting already survived.**
+
+**What this demotes.** The mechanisms and the cost-curve work below are **not the balance** — they are what keeps the system honest and playable *given* that the balance question is already answered. Mis-tune the intensity curve and you get a system where everyone casts at one intensity: annoying, visible, fixable in a line. Get the world question wrong and you get a setting that quietly stops making sense, which no amount of tuning repairs.
+
+### How the structure supports it (2026-11-28)
+
+**The mechanisms are independent of each other and all point the same way** — and what they are mostly doing, read in light of the above, is keeping magic's consequences *inside the register the world can absorb*:
 
 | Mechanism | What it prevents |
 |---|---|
@@ -1211,7 +1232,7 @@ So the big effects are in, and not grudgingly:
 | **Generative pricing** — cost derives from composition | the mispriced spell, the classic failure of a hand-written list |
 | **Intensity grading, Basic/Advanced, Magical Talent** | the deep end being reachable without the rare gift and the years |
 
-> **And the one thing derived pricing changes about *where* the risk lives.** A hand-written spell list can have 232 independently mispriced entries; this catalogue cannot, because each price falls out of its composition. But the errors it *can* have propagate: **get the intensity cost-curve wrong and all 232 applications are wrong together.** Derived pricing concentrates risk rather than removing it — fewer places to be wrong, each one load-bearing.
+> **And the one thing derived pricing changes about *where* the risk lives** — a matter of internal hygiene, not of balance in the sense above. A hand-written spell list can have 232 independently mispriced entries; this catalogue cannot, because each price falls out of its composition. But the errors it *can* have propagate: **get the intensity cost-curve wrong and all 232 applications are wrong together.** Derived pricing concentrates risk rather than removing it — fewer places to be wrong, each one load-bearing.
 >
 > **So the playtest priority is the curve, not the catalogue.** Testing applications one by one is close to useless; testing whether intensity 4 is really twice as dear as intensity 2 in play is everything. Recorded in the Test Plan.
 

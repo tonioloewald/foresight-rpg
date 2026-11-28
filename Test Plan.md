@@ -237,9 +237,23 @@ The line, because over-stripping destroys the test:
 
 ---
 
+### The balance test is a world test (2026-11-29, Tonio)
+
+*"The balance isn't in things like this fundamental is the same value as that. It's that magic doesn't blow up the world in a way that other things cannot."*
+
+**So the headline magic test is not a numbers test at all, and it does not need a table to run.** Take an effect, assume it **reliable and available**, and write down what the world then has to be. Then write down what the world has to be given rifles, literacy, money, antibiotics, a postal service. **If magic's answer sits in the same register, the effect passes however powerful it is.** If magic's answer is a world that cannot contain it, no price repairs it.
+
+**How to run it as an actual exercise.** Pick ten applications spread across intensities and fundamentals — including the frightening ones (Permanence, Master Abeyance, the Essence resurrections, Compulsion's deep end) — and for each, in two or three sentences: *who has this, what do they do with it all day, and what institution grows up around it?* The failures announce themselves:
+
+- **An effect with no institution** is usually fine: a one-off, absorbed by the world as a curiosity.
+- **An effect that replaces an institution** is interesting and probably still fine — this is the aeroplane, the hospital, the newspaper. Note the replacement and move on; the setting is now a different setting, legibly.
+- **An effect that makes an institution impossible** — no secrets, so no diplomacy; no death, so no inheritance — is the real finding. Either it is priced out of reliability, or the setting is written around it on purpose.
+
+**This is the test that should gate the magic one-pager**, ahead of any numerical calibration, because a curve error is annoying and visible while a world error is quiet and structural.
+
 ### Test the intensity curve, not the applications (2026-11-28)
 
-**Derived pricing concentrates risk.** Because every one of the 232 magic applications is priced by its composition, they cannot be *independently* mispriced the way a hand-written spell list can. But the corollary is sharper: **if the intensity cost-curve is wrong, all 232 are wrong together.**
+*Secondary to the world test above: this is internal hygiene, not balance.* **Derived pricing concentrates risk.** Because every one of the 232 magic applications is priced by its composition, they cannot be *independently* mispriced the way a hand-written spell list can. But the corollary is sharper: **if the intensity cost-curve is wrong, all 232 are wrong together.**
 
 So testing applications one at a time is close to worthless — each one is a sample of the same curve. **Test the curve.**
 
