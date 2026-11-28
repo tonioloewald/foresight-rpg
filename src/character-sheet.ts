@@ -314,18 +314,21 @@ export class ForesightCharacterSheet extends Component {
       const ok = await TosiDialog.confirm(`You already have ${name}. Add it a second time?`)
       if (!ok) return
     }
-    // AFTER CREATION, education costs points AND time. The price is the same
-    // 4 a year it always was — what changes is that the years have to actually
-    // pass in play. A character carrying experience awards is one in play, so
-    // that is the signal used here.
-    if (this.char.awards.length) {
-      const ok = await TosiDialog.confirm(
-        `${years} year${years === 1 ? '' : 's'} of ${name} costs ${years * R.FIELD_COST_PER_YEAR} points — and after creation the ${
-          years === 1 ? 'year' : `${years} years`
-        } of study must also pass in play. Begin it?`
-      )
-      if (!ok) return
-    }
+    // Education costs points AND years, always — there is no "creation mode"
+    // and "play mode" to switch between. Characters lead lives between
+    // adventures: jobs, families, long projects. So the dialog states the
+    // years rather than gating on whether the character is "in play", and
+    // advances the age if it is a plain number, because that is the same fact
+    // written in the other place.
+    const age = Number(String(this.char.age).trim())
+    const ageing = Number.isFinite(age) && age > 0 ? ` You would be ${age} → ${age + years}.` : ''
+    const ok = await TosiDialog.confirm(
+      `${years} year${years === 1 ? '' : 's'} of ${name}: ${years * R.FIELD_COST_PER_YEAR} points, and ${
+        years === 1 ? 'a year' : `${years} years`
+      } of your character's life spent studying it.${ageing} Proceed?`
+    )
+    if (!ok) return
+    if (ageing) this.char.age = String(age + years)
     await this.spending(
       () => { this.char.field.push({ name, years }) },
       () => { this.char.field.splice(this.char.field.findIndex((f) => f.name === name && f.years === years), 1) }

@@ -136,15 +136,17 @@ Quirks, perks and flaws are all deviations from an attribute's default — which
 
 Decide your character's name, sex, age (within reason, given the backgrounds — each adult factor is one to five years), personality, and life story. ForeSight includes a set of **character sketches** — potted personalities from adventure stories — to draw on, alter, or ignore. There are no rules here aside from common sense and your understanding of human nature.
 
-### Education after creation costs points *and* years
+### Education costs points *and* years — and there is no "before play"
 
-Fields are **4 points a year** at creation and **4 points a year afterwards** — the price never changes. What changes is that at creation the years are already behind you, and after it **they have to actually pass.**
+Fields are **4 points a year**, and that price never changes. Neither does the other half of it: **a year of study is a year of your character's life**, whether that year is behind them when play starts or passes during the campaign.
 
-> **Buying a field in play is buying the points, not the time.** Three years of Medicine costs 12 points *and* three years in which the character was studying rather than adventuring.
+> **Buying a field is buying the points, not the time.** Three years of Medicine costs 12 points *and* three years in which the character was studying rather than adventuring.
 
-That is the same capability-for-capacity exchange the whole system runs on — background factors are years lived, ageing pays in time, a flaw is an argument about how the years went. It also quietly prices the thing that would otherwise be free: a character cannot emerge from a weekend's downtime as a surgeon, however many points they have banked.
+**Creation is not a different mode — it is just the years that happened first.** Characters are not suspended between sessions: they hold jobs, raise children, run farms, keep up correspondence, and sit exams. A campaign in which eighteen months pass is a campaign in which somebody could have finished a degree, and the system should let them. So the ledger is continuous, and the only question is ever *when* the years went by, never whether the rules are in a different state.
 
-*(The GM decides what the years look like: a long sea voyage, a winter snowed in, a stretch in prison, or simply a campaign that skips ahead. The character builder asks for confirmation when you add a field to a character that has already earned experience, because that is the point at which the time becomes real.)*
+That is the same capability-for-capacity exchange everything else runs on — a background factor is years lived, ageing pays in time, a flaw is an argument about how the years went. And it prices the one thing that would otherwise be free: nobody emerges from a weekend's downtime a surgeon, however many points they have banked.
+
+*(The GM decides what the years look like: a long sea voyage, a winter snowed in, a stretch in prison, or a campaign that simply skips ahead. The character builder states the years whenever a field is added, and advances the character's age to match, because those are the same fact written in two places.)*
 
 ### Wealth
 
