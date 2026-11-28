@@ -1209,6 +1209,16 @@ So the big effects are in, and not grudgingly:
 
 **Put those four together and you are not casting spells, you are building machines.** An effect that persists (Permanence, Matrix Creation), fires on a condition (Abeyance, Conditional Sandestin), judges its circumstances (Judging Sandestin), acts with real skills (Skilled Sandestin), and is operated by someone who is not its creator (bestowal). That is wards that interrogate intruders, golems, self-maintaining infrastructure, guardians that have outlived their makers, and — **Mind Transfer plus Permanence plus a bestowed sandestin** — the deathless king. *(Which is, on inspection, most of how one would build Ardasodom; the setting's nastiest institution derives from the operators rather than from anything written specially for it. That is the world-facing test passing.)*
 
+#### The artifact archetypes, derived (2026-11-29, Tonio)
+
+*"So it gets you the sword that only works in the hands of a bloodline or stormbringer and Persiflex."*
+
+**The famous artifacts are not special cases; they are compositions, and writing them out is the best available evidence for the coverage claim.**
+
+**The sword that only works for a bloodline.** **Matrix Creation** puts the effect in the blade reusably; **Permanence** keeps it there for ages; **bestowal** makes it someone else's to operate — and the bestowal's *specification* says whose. A **Conditional Sandestin** (§17B2) suffices if the test is simple (*"if the bearer is of the line of X"*); a **Judging Sandestin** (§17A4) if the sword must weigh a claim rather than check a fact, which is the more interesting sword. Nothing here is written for swords. *(This is also the equipment-matching pilot's own example — board #3062 asks whether a tester can find **Anduríl** in the equipment data, and Anduríl is exactly this composition.)*
+
+**Stormbringer.** **Greater Sandestin** (§17A5) gives the bound agent *"a mind and skills equal to those of the character who invoked it"*; Matrix Creation and Permanence put it in a blade forever. **And the horror is mechanical rather than flavour text.** Bestowal nominally makes the sword the wielder's to operate — but the thing operating it is as capable as the magician who made it, with its own clauses and its own judgement. **An agent of equal mind is not a tool, and the rules say so without needing a special case for cursed weapons.** *Who is wielding whom* becomes a live question the moment §17A5 is used, which is precisely the literary point. The design note: **the system's scariest artifact is not its most powerful one, it is the one whose agent is smart enough to disagree.**
+
 **This is the difference between a wizard and a magical civilisation**, and it is why the content fundamentals look so modest next to the claim that this system does everything D&D does. Fire at Advanced is a good flamethrower. **Fire plus the four operators is a foundry that runs itself, a beacon that has burned for four centuries, and a furnace that knows who is allowed to open it.**
 
 **Four consequences, and they reorder work already planned:**
