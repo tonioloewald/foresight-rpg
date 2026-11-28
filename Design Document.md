@@ -1234,7 +1234,19 @@ Which is exactly the commensurability claim arriving at its mechanism. Magic blo
 
 > **Cross-chapter consequence, and it reprioritises an unwritten chapter.** If standing and organisation are what gate world-altering magic, then **the Interpersonal rules are where magic's upper bound actually lives** (board #2990). They are not flavour beside the combat chapter; they are the governor on the most powerful system in the game. A magic one-pager written without them will quietly leave the ceiling undefined — which is an argument for drafting the two with one eye on each other.
 
-**One genuinely open question remains:** **how does a conclave's roll work?** *"Combining their knowledge and skills"* is the stated purpose of External Link, but nothing says whose Incantation is rolled for a shared effect, or how a chain of contributors' qualities combine. This is the single biggest undefined mechanic in magic, and every institution above depends on it.
+#### There is no conclave roll, and that was never undefined (2026-11-29, Tonio)
+
+I logged *"how does a conclave's roll work?"* as the biggest undefined mechanic in magic. It is not undefined; **I was looking for a mechanic that should not exist.**
+
+*"The creator of the incorporated effect makes the roll. It's clear from the rule. So the spell with the link creates that spell defining the spell that must be incorporated and the behavior of the completed effect. The next effect is then produced by whoever wants to do it."*
+
+**A chain is a sequence of ordinary castings, each rolled by its own author.** Nothing combines. The architect lays an effect carrying the link, and in doing so specifies two things — **what must be incorporated**, and **what the completed whole will do**. Whoever then produces that next effect casts it as they would cast anything, at their own ease factor, for their own quality rating, paying their own mana. The specification does the coordinating; no new resolution rule is required, and asking "whose roll?" is answered by "each person's, for their own piece."
+
+**Three consequences worth having written down, because they are what make institutional magic work:**
+
+- **The architect's power is in the specification, not the casting.** Whoever lays the link determines the behaviour of the finished work even though others build it. That is authorship, and it is the right shape for a founder, a guild, or a long-dead designer whose plan is still being executed.
+- **The architect need not be able to cast the pieces.** They need Abeyance and their own contribution; the fundamentals they lack are supplied by whoever brings those components. **This is precisely how a college exceeds any of its members** — and it means the great designer and the great caster are different roles, which is a good thing for a game to be able to express.
+- **Anyone who satisfies the specification can complete the work.** Including the wrong people. A half-built great work is therefore not merely inert scenery awaiting its owners — it is a **loaded weapon that anybody with the right component and the right knowledge can fire**, which is a far better adventure object than a locked door.
 
 ### What "balance" means here, and it is not price parity (2026-11-29, Tonio)
 
