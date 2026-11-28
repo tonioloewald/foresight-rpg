@@ -419,12 +419,13 @@
     "name": "Magical Apprenticeship",
     "category": "Unusual",
     "slot": 1,
-    "grant": 41,
+    "grant": 23,
     "tags": [
       "fantasy"
     ],
     "skills": {
-      "Theory": 1
+      "Theory": 1,
+      "Incantation": 0
     },
     "fields": [
       {
@@ -435,7 +436,7 @@
     "confers": [
       "taught the rudiments"
     ],
-    "note": "You were shown the shape of it. Whether you can do anything with that is the Magical Talent question."
+    "note": "You were shown the shape of it, and you can incant — badly. Whether you can do anything worth doing with that is the Magical Talent question."
   },
   {
     "name": "Superior Specimen",

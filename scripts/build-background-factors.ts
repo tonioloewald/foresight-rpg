@@ -143,8 +143,13 @@ const SPECS: Spec[] = [
   },
   {
     name: 'Magical Apprenticeship', category: 'Unusual', tags: ['fantasy'],
-    skills: { Theory: 1 }, fields: [['Lore', 2]], perks: ['taught the rudiments'],
-    note: 'You were shown the shape of it. Whether you can do anything with that is the Magical Talent question.',
+    // Incantation at 0: an apprenticeship that does not teach you to CAST is
+    // absurd on its face, and without this a character apprenticed to a
+    // magician still paid the 18-point entry (3 x cost 6) to learn incanting
+    // from scratch. Point-neutral against the budget, but it removes a trap:
+    // the apprentice can now cast badly rather than not at all.
+    skills: { Theory: 1, Incantation: 0 }, fields: [['Lore', 2]], perks: ['taught the rudiments'],
+    note: 'You were shown the shape of it, and you can incant — badly. Whether you can do anything worth doing with that is the Magical Talent question.',
   },
 
   // ── intrinsic: what you were born with ───────────────────────────────────
