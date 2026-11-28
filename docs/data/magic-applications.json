@@ -1624,9 +1624,9 @@
     "sources": [
       "sandestin"
     ],
-    "range": "Note: the sandestin is created in the invoker's current",
+    "range": "the sandestin is created in the invoker's current location, or in an object the invoker is touching, but the rest of the effect of which a sandestin is part may have greater range",
     "duration": "24h",
-    "props": "based on intensity: 0 requires the brain of a bird;",
+    "props": "based on intensity: 0 requires the brain of a bird; 1 requires the brain of a sheep or goat; 2 requires that of a dog, cat, or pig; 3 requires that of a monkey or ape; and 5 requires that of a man or woman",
     "note": null,
     "applications": [
       {

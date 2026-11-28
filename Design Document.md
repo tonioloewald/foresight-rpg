@@ -1229,6 +1229,37 @@ So the big effects are in, and not grudgingly:
 >
 > **And it marks a distinction worth keeping clear.** An artifact that controls the story is legitimate; a GM who controls the story through an artifact is not. The difference is that Persiflex is **a character with an agenda, operating in the open under stated terms** — the players can work out what it wants, lie to it, refuse it, or pass it on. That is the transparency principle holding: *the setting seen through the rules is just the setting.* The failure would be an oracle whose agenda is the GM's plot and whose terms are never stated.
 
+#### The sandestin's price is a bound mind, and it cuts both ways (2026-11-29, Tonio)
+
+*"It's also critical to observe that the more powerful sandestins are conscious trapped entities engaging in malicious compliance. So they're swords that cut two ways. One might even assume Persiflex was created by a magician who hadn't fully considered what he or she had created."*
+
+**The rules say this in the props, and our data had the line truncated.** Recovered from 2004 and now restored:
+
+> *Props: based on intensity: 0 requires the brain of a bird; 1 requires the brain of a sheep or goat; 2 requires that of a dog, cat, or pig; 3 requires that of a monkey or ape; and **5 requires that of a man or woman**.*
+
+**You build a mind out of a mind, and the better the servant the nearer it is to a person.** A Greater Sandestin — the one with *"a mind and skills equal to those of the character who invoked it"* — is made from a human brain. That is not subtext; it is a line item on the shopping list.
+
+**So the autonomy ladder is also a hostility ladder**, rung for rung, and it is the same rungs:
+
+| | capability | what resents you |
+|---|---|---|
+| §17B1 | a program that perceives only time | nothing — barely a mind |
+| §17B2 | **conditional** clauses | something that will find the edge of your conditions |
+| §17A3 | three of your skills (none IN-based — it *does*, it does not *think*) | a competent actor |
+| §17A4 | **qualitative judgement of its surroundings** | an **interpreter** — and interpretation is where malice lives |
+| §17A5 | a mind and skills **equal to yours** | an adversary of your own calibre, with a grievance |
+| §17A6 | mind transfer | *you*, somewhere else |
+
+> **This is the most elegant self-balancing mechanism in the system, and nobody had to write a rule for it.** Why does no magician field an army of Greater Sandestins? Not mana, not points, not a cap: **because each one is a conscious enemy of equal mind who knows exactly what was done to it.** The cost of a powerful servant is a powerful enemy, priced automatically, scaling with capability. *(Compare the balance keystone **coercion is never cheaper than consent** — which turns out to apply inside the magic system, to its own agents. A magician who binds minds has made a labour relations problem; one who can obtain willing service has not.)*
+
+**Three consequences, and the first one is a whole skill.**
+
+1. **The specification *is* the game.** Because a bound agent complies maliciously, **the precision of your prespecification is your only defence** — which turns External Link's bureaucratic-sounding clause (*"the behaviour of the completed effect must be determined in advance"*) into the central craft of a magical architect. **Lawyering is wizardry here**, and that is a genuinely good thing for players to be doing: it rewards exactly the care the system wants, and it fails in ways that are the player's own fault and therefore fair.
+2. **It gives the GM a legitimate adversarial lever**, which is rare and valuable. The sandestin is an NPC with a grievance, operating under stated terms, and the player's protection is their own precision. The GM is not punishing and not fudging — **they are playing a character who is looking for the gap.** Same transparency test the mirror passes.
+3. **Ancient artifacts are more dangerous than new ones, by construction.** *"Persiflex was created by a magician who hadn't fully considered what he or she had created"* — the terms were written by someone long dead who cannot be asked what they meant, bound to a mind that has had centuries to study them. **An artifact's danger grows with the gap between its maker's intent and its agent's reading of the text**, and that gap only widens. Which gives a setting its ruins for free, and its most frightening objects a reason to exist that is neither a curse nor a plot device.
+
+**And it hands the setting an ethical dimension at no cost.** Binding conscious entities is slavery; a magical civilisation built on the operators is built on bound minds. That is available as horror (Ardasodom), as politics (who is an abolitionist?), or as the ordinary moral compromise of every comfortable institution — and none of it needed writing, because it falls out of a props list.
+
 **A guard, since these three will be used as test probes** (board #3062 already uses Anduríl this way): **they are coverage TARGETS, not catalogue entries.** The job is to prove the composition can be written, never to ship someone else's artifact in `static/data/`. Tolkien's, Moorcock's and Vance's items stay in the Test Plan as things we must be *able* to build.
 
 **This is the difference between a wizard and a magical civilisation**, and it is why the content fundamentals look so modest next to the claim that this system does everything D&D does. Fire at Advanced is a good flamethrower. **Fire plus the four operators is a foundry that runs itself, a beacon that has burned for four centuries, and a furnace that knows who is allowed to open it.**
