@@ -1194,6 +1194,30 @@ So the big effects are in, and not grudgingly:
 
 > **The rule this gives a GM, and it is worth more than the claim:** when a player asks for a godlike effect, **name the composition or refuse.** If it can be written as fundamentals and intensities, price it and let them have it, however large. If it cannot, it is not magic — **it is a plot**, and plots are granted by the story, not bought with points. That is a clean, non-arbitrary place to draw the line, and it never requires the GM to argue about how powerful is too powerful.
 
+### Player-facing and world-facing applications are different things (2026-11-29, Tonio)
+
+*"If you look at advanced abeyance it has two very specific capabilities almost no one needs. One of them is a tool for snapping together really powerful magical effects."*
+
+Advanced Abeyance is **Master Abeyance** (§1A3 — delay indefinitely) and **External Link** (§1A4 — delay until another effect is incorporated). Both are, as Tonio says, things almost nobody needs. **And one of them is the most structurally important application in the catalogue.**
+
+**External Link is the assembly mechanism**, and 2004 states its purpose outright: *"to allow a group of magicians to build complex effects, combining their knowledge and skills, or to allow a single magician to produce a difficult effect in stages."* Its mechanics are a soldering iron:
+
+- The effect to be incorporated must be **prespecified**, and the completed behaviour **determined in advance**.
+- On incorporation the link **seals** and the two become one effect, which starts immediately.
+- **It can include itself** — so links chain, and a chain can be arbitrarily long.
+- Duration **24h**.
+
+**What that buys is not power but *scale*.** A single caster builds past their own per-casting ceiling by working in stages; a **conclave** pools fundamentals none of them has alone. The party wizard need not know all 23 — a college does. This is the application that makes magical *institutions* mechanically real, which is why it is the one to point the world test at.
+
+> **The design category this names, and it generalises past magic: some content exists to make the SETTING coherent, not to be bought by a PC.** Judging External Link by *"would a player take this?"* is the same category error as comparing an Incantation score with an Archery score — right question, wrong subject. **A world-facing application is doing its job if a player never buys it and the world could not be described without it.** The great works are all here: the standing portal, the city ward, the deathless king, the artifact nobody alive could make. Remove External Link and those things become GM fiat; keep it and they have a price, a build time and a named list of participants.
+>
+> So the catalogue's **"almost no one needs this"** entries should not be audited for take-up. They should be audited for **whether the setting's furniture can be derived from them** — and that is a completely different test.
+
+**Two open questions this raises**, both worth settling before the magic one-pager:
+
+1. **Can a link be held past its 24 hours by abeying it?** Master Abeyance delays indefinitely, and External Link is an effect like any other. If the two compose, great works can be built across generations — which is probably *desirable* for a setting with ancient artifacts, but it should be a decision rather than an accident of stacking.
+2. **How does a conclave's roll work?** "Combining their knowledge and skills" is the stated purpose, but nothing says whose Incantation is rolled, or how a chain of contributors' qualities combine. This is the single biggest undefined mechanic in magic, and it is load-bearing for every institution above.
+
 ### What "balance" means here, and it is not price parity (2026-11-29, Tonio)
 
 *"The balance isn't in things like this fundamental is the same value as that. It's that magic doesn't blow up the world in a way that other things cannot."*
