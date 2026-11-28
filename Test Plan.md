@@ -237,6 +237,22 @@ The line, because over-stripping destroys the test:
 
 ---
 
+### Test the intensity curve, not the applications (2026-11-28)
+
+**Derived pricing concentrates risk.** Because every one of the 232 magic applications is priced by its composition, they cannot be *independently* mispriced the way a hand-written spell list can. But the corollary is sharper: **if the intensity cost-curve is wrong, all 232 are wrong together.**
+
+So testing applications one at a time is close to worthless — each one is a sample of the same curve. **Test the curve.**
+
+**What to measure.** Pick one fundamental a group uses heavily and play it across the range: is an intensity 4 application really worth about twice an intensity 2, in *play*, judged by what it accomplishes rather than by its description? The failure signatures are specific and easy to spot:
+
+- **The curve is too flat** → everyone casts at the top of their range and the low intensities are dead text.
+- **The curve is too steep** → nobody buys past Basic, and Advanced fundamentals are a trap for enthusiasts.
+- **The curve is wrong in the middle** → the classic one, and it shows up as a single intensity that every build happens to sit at.
+
+**Second target: the Mana Cost → EF conversion.** `EF 7 − Mana Cost` on a WP roll is the only place the cost of a big effect is set, so it is the other number whose error propagates everywhere. Watch whether a wizard who commits to a haymaker is diminished for about the right length of time — one fight is intended, a whole adventure is too much, a single round is nothing.
+
+**Companion to the coverage claim** (Design Document → *"The coverage claim, and where the ceiling is"*): build D&D's canonical spell and item lists from the 23 fundamentals and record what resists. Anything that will not compose is a gap in the fundamentals, a missing application, or correctly above the ceiling — and writing the composition down is what tells the three apart.
+
 ## Where the rest of this went
 
 This document was the largest section of `REVIEW.md`, and the tail of that section had drifted

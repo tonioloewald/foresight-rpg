@@ -1194,6 +1194,29 @@ So the big effects are in, and not grudgingly:
 
 > **The rule this gives a GM, and it is worth more than the claim:** when a player asks for a godlike effect, **name the composition or refuse.** If it can be written as fundamentals and intensities, price it and let them have it, however large. If it cannot, it is not magic — **it is a plot**, and plots are granted by the story, not bought with points. That is a clean, non-arbitrary place to draw the line, and it never requires the GM to argue about how powerful is too powerful.
 
+### Why the balance holds, structurally (2026-11-28, Tonio: *"and it has pretty solid game balance"*)
+
+**The balance is not a tuned table of numbers; it is structural.** Worth setting the mechanisms out, because they are independent of each other and all point the same way:
+
+| Mechanism | What it prevents |
+|---|---|
+| **Time is the currency** — the EF ladder converts preparation into probability | the wizard dominating combat; he is strong exactly where he has time |
+| **Mana is carried exhaustion**, not a pool | a cost everyone forgets to subtract; the price is visible on the character |
+| **Something must hold an abeyed effect** — controlled / fixed / bestowed | stockpiling, in three different ways at once |
+| **Conscious targets intrinsically resist** direct effects when unwilling or unaware | "I charm the king" |
+| **Coercion never cheaper than consent** | the social shortcut being the efficient one |
+| **Bestowal gated per effect** | handing the party's power to whoever is holding the stick |
+| **Benchmark against the mundane** — combat effects versus a good archer | magic quietly obsoleting the rest of the character sheet |
+| **Price the capability, not its costume** | a discount for flavour text |
+| **Generative pricing** — cost derives from composition | the mispriced spell, the classic failure of a hand-written list |
+| **Intensity grading, Basic/Advanced, Magical Talent** | the deep end being reachable without the rare gift and the years |
+
+> **And the one thing derived pricing changes about *where* the risk lives.** A hand-written spell list can have 232 independently mispriced entries; this catalogue cannot, because each price falls out of its composition. But the errors it *can* have propagate: **get the intensity cost-curve wrong and all 232 applications are wrong together.** Derived pricing concentrates risk rather than removing it — fewer places to be wrong, each one load-bearing.
+>
+> **So the playtest priority is the curve, not the catalogue.** Testing applications one by one is close to useless; testing whether intensity 4 is really twice as dear as intensity 2 in play is everything. Recorded in the Test Plan.
+
+**The honest caveat**, which is this document's standing rule applied to our own favourite system: the structural argument above is an argument, and **2004 was never playtested**. What table evidence exists is 1986's and 1995's, under older numbers. So "solid balance" is a well-founded expectation, not a measurement — and the mechanisms listed are what a playtest should try hardest to break.
+
 **Validation.** The claim deserves the same treatment as the equipment-matching pilot (board #3062, *can testers pick Anduril and the Millennium Falcon out of the equipment data?*): take D&D's canonical spell and item lists and **build them from the fundamentals**, recording what resists. Anything that cannot be composed is either a gap in the 23, a missing application, or correctly outside the ceiling — and the three are easy to tell apart once you try to write the composition down.
 
 ## Not a calibration problem: comparing scores across skills is meaningless (2026-11-28, Tonio)
