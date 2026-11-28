@@ -15,14 +15,29 @@ Magic shapes a setting more than any other system, so ForeSight's transparency p
 
 These compose into the setting's **Magic level** (the character sheet's magic axis: *none · rare-weak · rare · common-weak · common*), and they change the world, not just the rules. A setting where a **reliable truth-spell** exists is a *different world* — its courts, its spies, its secrets all work differently. Decide that on purpose.
 
-## How casting works — gather, then weave
+## How casting works — one skill, five tempos
 
-Magic runs on **two skills**, and the split is the whole engine:
+**Magic runs on one skill: [Incantation](/skills/).** What you can cast is your Fundamentals; what powers it is the **Mana track** (an [Exhaustion](/exhaustion/) track, not a skill, and not a pool of points to spend down).
 
-- **Mana** — you **gather** the energy an effect needs. This is the roll that meters cost: it's the [Exhaustion](/exhaustion/) gather-roll, so reaching for a firestorm in a mana-poor place is simply more exhausting than a candle-flame in a mana-rich one.
-- **Incantation** — you **weave** the gathered energy into the effect. Its difficulty tracks the effect's **complexity**, *not* its size.
+> **This is a collapse of three skills into one** (2026-11-29, Tonio). Older editions had **Casting** for speed, **Incantation** for the standard act and **Ritual** for the long work — three skills to buy, three scores to track, for what is one competence exercised at different tempos. They are now **one skill used different ways, and the ease-factor ladder carries the entire difference.** Mana was a skill too; it is a power track now.
 
-**Complexity and energy are separate axes.** A big, simple effect (a wall of flame) is *energy*-hungry — that's what **rituals** buy: time traded for the power to gather more. A small, intricate effect (a subtle, conditional glamour) is *complexity*-hungry — that's a hard weave no amount of ritual makes trivial. **Snap-casting** is the reverse trade: speed bought with a harsh ease-factor penalty.
+**What you spend is time, and what you buy is ease factor:**
+
+| Tempo | | EF |
+|---|---|---|
+| **Snap-cast** | a *secondary* action | **−2** |
+| **Normal** | your *primary* action | **+0** |
+| **Careful** | *(highest intensity constituent + number of other applications)* primary actions | **+2** |
+| **Deliberate** | outside combat, unhurried | **+4** |
+| **Ritual** | hours | **+6** |
+
+These modify the Incantation roll, which starts from the skill's **BEF of 5**. So the same magician runs from **EF 3** snatching a spell out as a secondary action to **EF 11** at the end of a ritual — and because SC = Score × EF, that is the difference between a quarter chance and a near certainty on the *same* effect with the *same* score. **Time is the magician's real stat**; this table is where that is actually true.
+
+**Careful casting is the interesting rung**, because its price is *stated in the effect's own structure*: the highest intensity among its parts, plus one per other application. A simple effect is careful-cast in a couple of actions; an intricate one takes long enough that you had better not be in a fight. The effect tells you how long it takes to do properly.
+
+**Team casting needs no special rule.** Two mechanisms already cover it: the general **cooperative-task chaining** (one contributor's quality becomes the next one's ease factor, via the one chaining number `5 − QR`), and **[External Link](/magic-abeyance/)** for effects assembled out of separately-cast pieces — where each author rolls for their own piece and the specification does the coordinating.
+
+> ⚠ **The other half of this is not yet written: the effect's own difficulty.** The tempo ladder says what *time* buys; nothing yet says numerically what an effect's **complexity** costs in ease factor, so the net EF for a given spell cannot be computed from the rules as they stand. Intensity is the obvious axis and the Mana Cost rule (`EF 7 − Cost`, on the WP roll) is the model to follow. **Until that exists, this table is half a mechanic** — the GM sets the difficulty and the table modifies it.
 
 ## Effects are composed from Fundamentals
 

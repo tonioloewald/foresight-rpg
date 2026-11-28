@@ -44,7 +44,7 @@ A **score = formula + level** (see Scores). Formulas use the five attributes **S
 
 *Folding principle: when in doubt, it's one of these skills plus an LTF and/or a Field. Don't invent a new skill — narrow an existing one.*
 
-**Magic is not on this list.** It's a deliberately **expensive, multi-skill subsystem** — historically **Mana** (the power-pool/gather skill), **Incantation** (casting as an action), and the heavier **Ritual** and **Casting** — and even with all of those costed steeply it was *barely* game-balanced. That cost is the price of how powerful magic is. It requires the **Magical Talent** background factor and is deferred to the Magic chapter; leave it out of a quick playtest unless you've prepped that chapter.
+**Magic is not on this list.** It is **one expensive skill** — **Incantation** (cost 6, IN/2) — plus the Fundamentals you know as Fields and the **Mana** exhaustion track. *(Historically it was four things: Mana as a gather skill, Incantation, Ritual and Casting. Those collapsed in 2026 — Mana became a power track, and Ritual and Casting became tempos on the [casting-time ladder](/magic/) rather than skills of their own.)* Advanced Fundamentals require the **Magical Talent** background factor. It is deferred to the Magic chapter; leave it out of a quick playtest unless you have prepped that chapter.
 
 ---
 

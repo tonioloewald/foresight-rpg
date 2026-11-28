@@ -1194,6 +1194,28 @@ So the big effects are in, and not grudgingly:
 
 > **The rule this gives a GM, and it is worth more than the claim:** when a player asks for a godlike effect, **name the composition or refuse.** If it can be written as fundamentals and intensities, price it and let them have it, however large. If it cannot, it is not magic — **it is a plot**, and plots are granted by the story, not bought with points. That is a clean, non-arbitrary place to draw the line, and it never requires the GM to argue about how powerful is too powerful.
 
+### Decided: the casting-time ladder, and three casting skills become one (2026-11-29, Tonio)
+
+**It was not documented.** `src/docs/magic.md` discussed rituals and snap-casting qualitatively and gave no numbers; worse, it still said *"magic runs on two skills"* with **Mana as one of them**, and `playtest-pack.md` still described a four-part subsystem of Mana, Incantation, Ritual and Casting. Both are now corrected. **Tonio's ladder:**
+
+| Tempo | | EF |
+|---|---|---|
+| **Snap-cast** | a secondary action | **−2** |
+| **Normal** | your primary action | **+0** |
+| **Careful** | *(highest intensity constituent + number of other applications)* primary actions | **+2** |
+| **Deliberate** | outside combat, unhurried | **+4** |
+| **Ritual** | hours | **+6** |
+
+**Off Incantation's BEF of 5, that is EF 3 to EF 11 — a quarter chance to a near certainty, on the same effect, at the same score.** Everything this document has claimed about the wizard (*preparation is his real stat*; *not Tim the Enchanter*; *the prepared haymaker*) is this table. It was the load-bearing mechanic and it existed only as prose.
+
+**And it collapses three skills into one.** The old editions bought **Casting** for speed, **Incantation** for the standard act and **Ritual** for the long work: *"the original rules had three skills for casting, incantation, and ritual and we've collapsed that to one skill used different ways."* Three scores to track for one competence at three tempos — and the ladder carries the whole difference for free. **This is the same move as the five attributes and the single exhaustion track**: not features removed, features *relocated to where they were always implied*. Note too that a three-skill split made the tempos **mutually exclusive by purchase** — a Casting specialist was bad at ritual — which is precisely backwards, since any magician can obviously work fast or slow.
+
+> **Careful casting is the rung worth noticing**, because its cost is stated *in the effect's own structure*: highest intensity among its parts, plus one per other application. **The effect tells you how long it takes to do properly** — a simple one in a couple of actions, an intricate one long enough that you had better not be in a fight. That is a time cost derived from composition, exactly as the point costs are, and it needed no separate table.
+
+**Team casting needs no special rule, which the 2004 source itself implies.** `fundamentals/resolution.html` files cooperative work under the *general* resolution case — one contributor's quality becomes the next one's ease factor, via the one chaining number `5 − QR` — so a conclave is an ordinary cooperative task. Add **External Link** for effects assembled from separately-cast pieces, each author rolling their own, and team casting is fully covered by machinery that already exists. *(Another instance of **write the structure, not the cast of the scene**: the general rule covers magicians without having been written for them.)*
+
+> ⚠ **The missing half, and it should be logged as such rather than quietly left.** The ladder says what **time** buys; **nothing says numerically what an effect's complexity costs in ease factor.** So the net EF for a given spell still cannot be computed from the rules — the GM sets the difficulty and this table modifies it. **Intensity is the obvious axis, and the Mana Cost rule (`EF 7 − Cost`) is the model to copy.** Until it exists, the tempo ladder is half a mechanic, and it is the half that was easier to write. **It also means the ladder cannot yet be calibrated**: whether ritual at +6 is too generous depends entirely on what a mighty effect subtracts, so the two numbers have to be set together.
+
 ### Decided: matrices and permanence cost character points, not an EP debt (2026-11-29, Tonio)
 
 *"We should replace the EP costs mentioned in the rules with character points. 10 or 25 instead of 25 or 50 to remove the unshakeable exhaustion effects of creating matrices or permanent effects."*

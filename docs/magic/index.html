@@ -37,7 +37,7 @@
   <link rel="icon" href="../favicon.svg" />
 </head>
 <body>
-  <tosi-doc-system docs="../docs.json?v=435d59cc4a92" config="{&quot;projectName&quot;:&quot;ForeSight RPG&quot;,&quot;bookVolumes&quot;:&quot;/epub-volumes.json&quot;,&quot;ebooks&quot;:[{&quot;title&quot;:&quot;ForeSight RPG&quot;,&quot;url&quot;:&quot;/foresight-rpg.epub&quot;},{&quot;title&quot;:&quot;ForeSight 1986 — Original Edition (community restoration)&quot;,&quot;url&quot;:&quot;/foresight-rpg-foresight-1986.epub&quot;}]}">
+  <tosi-doc-system docs="../docs.json?v=3bb4e30c4335" config="{&quot;projectName&quot;:&quot;ForeSight RPG&quot;,&quot;bookVolumes&quot;:&quot;/epub-volumes.json&quot;,&quot;ebooks&quot;:[{&quot;title&quot;:&quot;ForeSight RPG&quot;,&quot;url&quot;:&quot;/foresight-rpg.epub&quot;},{&quot;title&quot;:&quot;ForeSight 1986 — Original Edition (community restoration)&quot;,&quot;url&quot;:&quot;/foresight-rpg-foresight-1986.epub&quot;}]}">
   <article class="doc-content" data-doc="magic.md">
 <h1 id="magic">Magic</h1>
 <!--{ "pin": "top", "order": 4 }-->
@@ -70,13 +70,52 @@
 </tr>
 </tbody></table>
 <p>These compose into the setting&#39;s <strong>Magic level</strong> (the character sheet&#39;s magic axis: <em>none · rare-weak · rare · common-weak · common</em>), and they change the world, not just the rules. A setting where a <strong>reliable truth-spell</strong> exists is a <em>different world</em> — its courts, its spies, its secrets all work differently. Decide that on purpose.</p>
-<h2 id="how-casting-works--gather-then-weave">How casting works — gather, then weave</h2>
-<p>Magic runs on <strong>two skills</strong>, and the split is the whole engine:</p>
-<ul>
-<li><strong>Mana</strong> — you <strong>gather</strong> the energy an effect needs. This is the roll that meters cost: it&#39;s the <a href="/exhaustion/">Exhaustion</a> gather-roll, so reaching for a firestorm in a mana-poor place is simply more exhausting than a candle-flame in a mana-rich one.</li>
-<li><strong>Incantation</strong> — you <strong>weave</strong> the gathered energy into the effect. Its difficulty tracks the effect&#39;s <strong>complexity</strong>, <em>not</em> its size.</li>
-</ul>
-<p><strong>Complexity and energy are separate axes.</strong> A big, simple effect (a wall of flame) is <em>energy</em>-hungry — that&#39;s what <strong>rituals</strong> buy: time traded for the power to gather more. A small, intricate effect (a subtle, conditional glamour) is <em>complexity</em>-hungry — that&#39;s a hard weave no amount of ritual makes trivial. <strong>Snap-casting</strong> is the reverse trade: speed bought with a harsh ease-factor penalty.</p>
+<h2 id="how-casting-works--one-skill-five-tempos">How casting works — one skill, five tempos</h2>
+<p><strong>Magic runs on one skill: <a href="/skills/">Incantation</a>.</strong> What you can cast is your Fundamentals; what powers it is the <strong>Mana track</strong> (an <a href="/exhaustion/">Exhaustion</a> track, not a skill, and not a pool of points to spend down).</p>
+<blockquote>
+<p><strong>This is a collapse of three skills into one</strong> (2026-11-29, Tonio). Older editions had <strong>Casting</strong> for speed, <strong>Incantation</strong> for the standard act and <strong>Ritual</strong> for the long work — three skills to buy, three scores to track, for what is one competence exercised at different tempos. They are now <strong>one skill used different ways, and the ease-factor ladder carries the entire difference.</strong> Mana was a skill too; it is a power track now.</p>
+</blockquote>
+<p><strong>What you spend is time, and what you buy is ease factor:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Tempo</th>
+<th></th>
+<th>EF</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Snap-cast</strong></td>
+<td>a <em>secondary</em> action</td>
+<td><strong>−2</strong></td>
+</tr>
+<tr>
+<td><strong>Normal</strong></td>
+<td>your <em>primary</em> action</td>
+<td><strong>+0</strong></td>
+</tr>
+<tr>
+<td><strong>Careful</strong></td>
+<td><em>(highest intensity constituent + number of other applications)</em> primary actions</td>
+<td><strong>+2</strong></td>
+</tr>
+<tr>
+<td><strong>Deliberate</strong></td>
+<td>outside combat, unhurried</td>
+<td><strong>+4</strong></td>
+</tr>
+<tr>
+<td><strong>Ritual</strong></td>
+<td>hours</td>
+<td><strong>+6</strong></td>
+</tr>
+</tbody></table>
+<p>These modify the Incantation roll, which starts from the skill&#39;s <strong>BEF of 5</strong>. So the same magician runs from <strong>EF 3</strong> snatching a spell out as a secondary action to <strong>EF 11</strong> at the end of a ritual — and because SC = Score × EF, that is the difference between a quarter chance and a near certainty on the <em>same</em> effect with the <em>same</em> score. <strong>Time is the magician&#39;s real stat</strong>; this table is where that is actually true.</p>
+<p><strong>Careful casting is the interesting rung</strong>, because its price is <em>stated in the effect&#39;s own structure</em>: the highest intensity among its parts, plus one per other application. A simple effect is careful-cast in a couple of actions; an intricate one takes long enough that you had better not be in a fight. The effect tells you how long it takes to do properly.</p>
+<p><strong>Team casting needs no special rule.</strong> Two mechanisms already cover it: the general <strong>cooperative-task chaining</strong> (one contributor&#39;s quality becomes the next one&#39;s ease factor, via the one chaining number <code>5 − QR</code>), and <strong><a href="/magic-abeyance/">External Link</a></strong> for effects assembled out of separately-cast pieces — where each author rolls for their own piece and the specification does the coordinating.</p>
+<blockquote>
+<p>⚠ <strong>The other half of this is not yet written: the effect&#39;s own difficulty.</strong> The tempo ladder says what <em>time</em> buys; nothing yet says numerically what an effect&#39;s <strong>complexity</strong> costs in ease factor, so the net EF for a given spell cannot be computed from the rules as they stand. Intensity is the obvious axis and the Mana Cost rule (<code>EF 7 − Cost</code>, on the WP roll) is the model to follow. <strong>Until that exists, this table is half a mechanic</strong> — the GM sets the difficulty and the table modifies it.</p>
+</blockquote>
 <h2 id="effects-are-composed-from-fundamentals">Effects are composed from Fundamentals</h2>
 <p>A <strong>Fundamental</strong> is a <em>Field of Magical Knowledge</em> (so it obeys the <a href="/fields/">Fields</a> rules — <strong>Basic</strong> covers the easy end, <strong>Advanced</strong> the deep). Each Fundamental offers a set of <strong>Applications</strong>, each rated by an <strong>Intensity</strong> (its difficulty and mana flux). A <strong>Magical Effect</strong> is one core application plus any number of <strong>modifiers</strong> — a <em>spell</em> and its <em>metaspells</em> — assembled just like modifying any other object in ForeSight. An effect is only ever as good as its meanest part: its <strong>range and duration are the smallest</strong> of its components&#39;. The GM adjudicates whether the combination actually produces the intended effect.</p>
 <p>There are <strong>23 Fundamentals</strong>, each with its own page and its applications laid out as a table and cards (browse them below) — or, if you know the effect you want but not where it lives, <strong><a href="/magic-find/">find any effect</a></strong> by name or description across all of them.</p>
