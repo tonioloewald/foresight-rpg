@@ -1194,6 +1194,30 @@ So the big effects are in, and not grudgingly:
 
 > **The rule this gives a GM, and it is worth more than the claim:** when a player asks for a godlike effect, **name the composition or refuse.** If it can be written as fundamentals and intensities, price it and let them have it, however large. If it cannot, it is not magic — **it is a plot**, and plots are granted by the story, not bought with points. That is a clean, non-arbitrary place to draw the line, and it never requires the GM to argue about how powerful is too powerful.
 
+### The operators, where the generativity actually lives (2026-11-29, Tonio)
+
+*"The really interesting stuff falls out of advanced metamagic, abeyance, sandestin, and the bestowal rule."*
+
+**The 23 fundamentals are not 23 of a kind.** Most of them are **content**: Fire makes fire, Water water, Form shape. They answer *what happens*. Four things answer *when, how long, who decides, and who holds it* — and essentially all of the system's generativity is in those four:
+
+| Operator | What it contributes |
+|---|---|
+| **Advanced Metamagic** | **scale and category** — reach, size, amplitude, duration; then Matrix Creation puts an effect in an object and Permanence makes it simply true |
+| **Abeyance** | **time and assembly** — delay, trigger, hold indefinitely, and External Link's specify-and-snap-together |
+| **Sandestin** | **agency** — and read in full it is an automation ladder: §17B2 takes **conditional clauses** (*if … then*, *do … until*), §17A3 gives it **three of the invoker's skills**, §17A4 **qualitative judgement of its surroundings**, §17A5 a **mind and skills equal to the invoker's**, §17A6 **mind transfer** |
+| **The bestowal rule** | **delegation** — controlled, fixed, bestowed, immediate: who is holding the thing, and therefore whether it needs you at all |
+
+**Put those four together and you are not casting spells, you are building machines.** An effect that persists (Permanence, Matrix Creation), fires on a condition (Abeyance, Conditional Sandestin), judges its circumstances (Judging Sandestin), acts with real skills (Skilled Sandestin), and is operated by someone who is not its creator (bestowal). That is wards that interrogate intruders, golems, self-maintaining infrastructure, guardians that have outlived their makers, and — **Mind Transfer plus Permanence plus a bestowed sandestin** — the deathless king. *(Which is, on inspection, most of how one would build Ardasodom; the setting's nastiest institution derives from the operators rather than from anything written specially for it. That is the world-facing test passing.)*
+
+**This is the difference between a wizard and a magical civilisation**, and it is why the content fundamentals look so modest next to the claim that this system does everything D&D does. Fire at Advanced is a good flamethrower. **Fire plus the four operators is a foundry that runs itself, a beacon that has burned for four centuries, and a furnace that knows who is allowed to open it.**
+
+**Four consequences, and they reorder work already planned:**
+
+1. **The magic one-pager leads with the operators**, not with Fire. A reader who understands Abeyance, Metamagic, Sandestin and bestowal can derive the rest; a reader who has read all 23 content fundamentals and none of the four has learned almost nothing about what magic *is* here.
+2. **Design and playtest attention belongs on the operators.** An error in Fire is local. An error in bestowal, or in Metamagic's intensity steps, propagates across all 23 at once — the same concentration-of-risk point as the cost curve, but about mechanics rather than prices.
+3. **The world test must be run on operator *combinations*, not single applications.** Nothing frightening lives in one application; everything frightening lives in a pair. This supersedes the "pick ten applications" instruction in the Test Plan, which was aimed one level too low.
+4. **The failure modes are therefore combinatorial, and cannot be enumerated.** Which settles a question that would otherwise come up: **there must be no list of banned combinations.** A list cannot cover a combinatorial space, and pretending otherwise is worse than admitting it — so the discipline has to be the **balance lenses applied to whatever a table actually builds**, which is exactly what they are for. The lenses are not a stopgap pending a list; they are the only instrument that fits the shape of the problem.
+
 ### Player-facing and world-facing applications are different things (2026-11-29, Tonio)
 
 *"If you look at advanced abeyance it has two very specific capabilities almost no one needs. One of them is a tool for snapping together really powerful magical effects."*
