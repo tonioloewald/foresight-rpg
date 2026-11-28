@@ -1214,6 +1214,25 @@ So the 50/50 flight-for-40-minutes is William *as built*. The system was working
 
 > **And this is the magic balance keystone being satisfied, not violated.** The benchmark for a combat effect is *a good archer* — magic is supposed to lose that comparison. So William's Incantation 9 beside Ezekiel's Archery 18 is not evidence of a mispriced skill; **it is the keystone holding.** The alarming number was the system working. Worth remembering the next time a comparison looks damning: check first whether it is a design goal wearing the costume of a bug.
 
+#### The prepared haymaker, and why it costs him the fight
+
+*"A wizard can do prep work to create say a horrific abeyed fireball and loose it when the fight starts or opportunity arises but then he's down to easy stuff."*
+
+**This needs no new mechanic — it is what the existing rules already do**, and the derivation is worth writing out because it is the clearest demonstration that exhaustion-as-mana was the right call:
+
+1. He builds the horrific effect **out of combat, at a ritual EF**, so he can actually land it.
+2. Its **Mana Cost is an EF penalty on a WP roll** at EF 7 − Cost. A horrific effect has a high Cost, so that roll is at a terrible EF and he **almost certainly fails it** — a Cost 5 effect is WP at EF 2, which WP 9 survives 18% of the time. He takes **mana exhaustion levels**, and a big one takes several.
+3. He **abeys** it (Abeyance §1B2, Basic, up to a day) and walks into the fight **already carrying that exhaustion**.
+4. He looses it when the moment comes. **That shot is free** — it was paid for yesterday.
+5. And everything else he casts that fight is at combat EF **minus his exhaustion**. Hence: **down to easy stuff.** Not by fiat, but because he is a tired man who already spent his power.
+
+**The haymaker's price is paid in advance and carried into the fight.** That is a better shape than a spell-slot, because the cost is *visible on the character* the whole time — he is walking around diminished, and anyone who delays the fight by a day beats him.
+
+> **The one exposure, and it is real: rest launders the cost.** Mana exhaustion recovers with rest, so a wizard with a week could prepare a haymaker, rest it off, prepare another, and arrive fresh with five of them. That is **Tim arriving by the back door** — the exact failure the guard above names. Two brakes already exist and a third is needed:
+> - **Basic Abeyance only holds for a day**, so a Basic caster cannot bank beyond one rest cycle. This is most of the defence, and it is already in the data.
+> - **Master Abeyance (§1A3) holds indefinitely** and is Advanced, hence gated behind Magical Talent plus three years. The exposure is specifically here.
+> - **Therefore: an abeyed effect holds its mana.** The exhaustion levels an abeyed effect cost do **not** rest off while it waits — the power is committed, like a charged capacitor, and comes back only when the effect is released or abandoned. So a wizard's standing arsenal is capped by his own exhaustion track: carry two haymakers and he is visibly worn; carry four and he is incapacitated. **This is an inference required to make the ruling above true rather than something Tonio stated**, so it is the piece to overrule if the intent was different.
+
 **Design consequence for the unwritten chapters.** Anything that lets a caster buy probability *without* spending time — a cheap EF bonus, a per-day free ritual, an item that pre-stores difficulty — is Tim the Enchanter arriving by the back door, and must be priced against that, not against its own flavour text.
 
 **Why this is worth a section rather than a line.** The argument I made is the one a player will make at the table, in good faith, holding the character sheet — the wizard's headline number is half the archer's and cost three times as much per point. The answer is not "trust us", it is *look at which rung you cast from, and read what the application does*. That answer needs to be written down, because the sheet itself will keep making the opposite case.

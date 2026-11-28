@@ -57,6 +57,10 @@ By default **magic is just fatigue**: gathering power is taxing, and casting in 
 
 > *A Mana Cost 5 incantation is WP at **EF 2**. A magician with WP 9 avoids the cost 18% of the time — which is to say, a big spell is paid for.*
 
+**An abeyed effect holds its mana.** Levels taken to build an effect you then hold in reserve do **not** rest off while it waits: the power is committed until the effect is released or abandoned. This is what stops a week of preparation becoming an arsenal — a wizard may walk into a fight with a prepared haymaker, but he walks in **tired**, and he can only carry as many as his exhaustion track will bear. Two and he is visibly worn; four and he is incapacitated before anything has happened.
+
+> *This is the price of the famous trick: build the horrific thing at a ritual ease factor where you can actually land it, abey it, and loose it when the fight starts. The shot is free because you paid yesterday — and you spend that fight as a tired man, down to easy magic.*
+
 | WP | cost 0 | cost 1 | cost 2 | cost 3 | cost 4 | cost 5 |
 |--:|--:|--:|--:|--:|--:|--:|
 | 7 | 49% | 42% | 35% | 28% | 21% | 14% |
