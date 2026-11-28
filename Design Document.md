@@ -1201,6 +1201,21 @@ So the 50/50 flight-for-40-minutes is William *as built*. The system was working
 >
 > **Corollary: cost should track consequence, and may discount for time pressure.** Incantation's 6 against Melee's 2 is not a double-charge on top of the ½ formula; it is the price of the breadth, and the ½ formula is paid for separately by the 1.5 limit. **Incantation's cost stays at 6.**
 
+### What the wizard is, stated positively (2026-11-28, Tonio)
+
+*"The wizard can cast a spell outside of combat using extra preparation to offset difficulty. What the Wizard isn't is Tim the Enchanter."*
+
+**Preparation is the wizard's real stat.** The EF ladder converts time into probability, so a caster's power is a function of how much time the situation grants them — and that single fact decides the class's whole shape:
+
+- **Out of combat, with hours to spend, he is transformative.** Ritual EF, a 50/50 or better on effects that change what is true about the world: flight, stasis, the dead restored. Nothing else in the game does these things at any price.
+- **In combat, at EF 1–2, he is nearly useless.** 9%, 18%. Casting under fire is meant to feel desperate, because it *is* desperate.
+
+**He is not Tim the Enchanter** — no casual explosions on demand, no artillery that fires every round at no cost. The famous failure mode of fantasy RPGs is the wizard who out-damages the fighter *and* keeps the utility; ForeSight's answer is not a nerf bolted onto the damage, it is **the EF ladder making time the currency**. Take the time and you reshape the world; don't have the time and you are a man in a robe.
+
+> **And this is the magic balance keystone being satisfied, not violated.** The benchmark for a combat effect is *a good archer* — magic is supposed to lose that comparison. So William's Incantation 9 beside Ezekiel's Archery 18 is not evidence of a mispriced skill; **it is the keystone holding.** The alarming number was the system working. Worth remembering the next time a comparison looks damning: check first whether it is a design goal wearing the costume of a bug.
+
+**Design consequence for the unwritten chapters.** Anything that lets a caster buy probability *without* spending time — a cheap EF bonus, a per-day free ritual, an item that pre-stores difficulty — is Tim the Enchanter arriving by the back door, and must be priced against that, not against its own flavour text.
+
 **Why this is worth a section rather than a line.** The argument I made is the one a player will make at the table, in good faith, holding the character sheet — the wizard's headline number is half the archer's and cost three times as much per point. The answer is not "trust us", it is *look at which rung you cast from, and read what the application does*. That answer needs to be written down, because the sheet itself will keep making the opposite case.
 
 ## Decided: Metamagic, and its Basic half is free (2026-11-28, Tonio)
