@@ -1177,6 +1177,32 @@ bookkeeping* applied to character creation rather than to play.
 the free-versus-expensive upbringing split went with it. Both were bookkeeping
 around a non-choice.)*
 
+## Not a calibration problem: comparing scores across skills is meaningless (2026-11-28, Tonio)
+
+**The claim, which was mine and was wrong:** Incantation is double-penalised — a halved formula *and* a tripled cost — because William's Incantation scores **9** where Ezekiel's Archery scores **18**, so the party's wizard is worse at his one trick than its archer, having paid more. Therefore cut Incantation's cost from 6 to 4.
+
+**Tonio:** *"The wizard's skills can be used at leisure and have massive impact. The archer's trick is hurting stuff. The wizard can for example confer flight for 40 minutes with 50/50 probability or create a stasis field or restore the dead to life."*
+
+**Two errors, and the second is the instructive one.**
+
+**First, I quoted the wrong operating point.** I reported "SC 9% at EF 1" as though EF 1 were how magic gets cast. It isn't. **Magic's normal operating rung is a ritual EF**, and the ladder is where the probability actually lives:
+
+| Score 9 at | EF 1 | EF 2 | EF 5 | EF 6 | EF 10 |
+|---|---|---|---|---|---|
+| SC | 9% | 18% | **45%** | **54%** | 90% |
+
+So the 50/50 flight-for-40-minutes is William *as built*. The system was working; the measurement wasn't.
+
+**Second, and generally: a score is not a capability, so scores are not comparable across skills.** Archery's 18 buys *this arrow, now, into that orc, for some damage*. Incantation's 9 buys *flight, stasis, resurrection* — at a time of your choosing, with as much preparation as you care to spend. Setting those two numbers beside each other and calling the smaller one weaker is a category error, and it is an easy one to make because both are printed in the same column of the same table.
+
+> **The test, when a cost looks wrong: compare SC × opportunity × consequence, never score against score.**
+> - **Opportunity** — can you choose when to roll, and retry? A skill used at leisure climbs the EF ladder; a skill used under fire is stuck near EF 1–2. **For a leisure skill the score is a weak lever and the EF is the strong one**, which is exactly why a modest Incantation is survivable and a modest Melee is not.
+> - **Consequence** — what does one success do? Hurting one thing is not the same purchase as changing what is true about the world for forty minutes.
+>
+> **Corollary: cost should track consequence, and may discount for time pressure.** Incantation's 6 against Melee's 2 is not a double-charge on top of the ½ formula; it is the price of the breadth, and the ½ formula is paid for separately by the 1.5 limit. **Incantation's cost stays at 6.**
+
+**Why this is worth a section rather than a line.** The argument I made is the one a player will make at the table, in good faith, holding the character sheet — the wizard's headline number is half the archer's and cost three times as much per point. The answer is not "trust us", it is *look at which rung you cast from, and read what the application does*. That answer needs to be written down, because the sheet itself will keep making the opposite case.
+
 ## Decided: Metamagic, and its Basic half is free (2026-11-28, Tonio)
 
 Expansion and Extension were fundamentals in 2004; this project merged them into one called **Dimension**. Both arrangements were wrong in the same way, and the fix is **Metamagic**: still one of the 23, but with **its Basic tier free to any magician** and its Advanced tier a single gated purchase.
