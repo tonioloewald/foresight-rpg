@@ -1213,10 +1213,28 @@ Advanced Abeyance is **Master Abeyance** (§1A3 — delay indefinitely) and **Ex
 >
 > So the catalogue's **"almost no one needs this"** entries should not be audited for take-up. They should be audited for **whether the setting's furniture can be derived from them** — and that is a completely different test.
 
-**Two open questions this raises**, both worth settling before the magic one-pager:
+#### The unfinished great work is a first-class game object (2026-11-29, Tonio)
 
-1. **Can a link be held past its 24 hours by abeying it?** Master Abeyance delays indefinitely, and External Link is an effect like any other. If the two compose, great works can be built across generations — which is probably *desirable* for a setting with ancient artifacts, but it should be a decision rather than an accident of stacking.
-2. **How does a conclave's roll work?** "Combining their knowledge and skills" is the stated purpose, but nothing says whose Incantation is rolled, or how a chain of contributors' qualities combine. This is the single biggest undefined mechanic in magic, and it is load-bearing for every institution above.
+*"It states explicitly that the whole thing must be planned carefully in advance and each piece snaps into it. And it sits there until complete. So this even allows for thing gigantic ritual never quite completed."*
+
+**An External Link that is never incorporated simply waits.** The whole effect is designed up front, each contribution snaps into its place, and until the last one arrives **nothing happens and nothing is lost.** That makes *the half-built ritual* a thing the rules produce rather than a thing a GM invents: the sealed chamber whose working needs one more component, the cathedral-scale effect three generations in and missing a fundamental nobody alive still studies, the apparatus that will function the moment someone brings it the right thing — **which is also an excellent reason for a party to be sent somewhere.**
+
+> **This settles the composition question** (previously logged as open). External Link's own duration is 24h, so an *eternal* unfinished ritual requires it to be held by **Master Abeyance** — and because the intended outcome above is one the rules should produce, **the two compose, deliberately.** Master Abeyance is the scaffolding that keeps a link open across years; that is most of what "delay indefinitely" is *for*, and it explains why two applications almost nobody needs sit next to each other at the top of the same fundamental. They are a matched pair: one assembles, the other waits.
+
+#### What actually gates world-altering magic: organisation (2026-11-29, Tonio)
+
+*"Most of the world altering effects require both major organization and social standing and organization to build. A player can't just create that."*
+
+**This is the mechanism that enforces world-commensurability, and it is social rather than magical.** A great work needs what a cathedral or a railway needs: capital, an institution, decades, specialists who will not be alive at the end, and **permission**. The gate on reshaping the world is not a rule forbidding it, nor a price in character points — it is that **you must be, or command, an organisation**.
+
+Which is exactly the commensurability claim arriving at its mechanism. Magic blows up the world the way railways do — slowly, expensively, visibly, and only for those who can assemble the means. **The same forces that gate a railway gate a city ward**, and that is why a setting full of fundamentals still looks like a setting.
+
+- **A player cannot just create that**, and the reason is not a prohibition. A lone PC, however talented, can reach the top of their *own* casting — and the great works are above any individual's ceiling by construction, which is what External Link exists to acknowledge.
+- **But a player can get there**, and the route is the interesting one: by founding, inheriting, infiltrating or being adopted by an institution. **That is a campaign, not a purchase** — and it is a far better endgame than "my character is now level 20."
+
+> **Cross-chapter consequence, and it reprioritises an unwritten chapter.** If standing and organisation are what gate world-altering magic, then **the Interpersonal rules are where magic's upper bound actually lives** (board #2990). They are not flavour beside the combat chapter; they are the governor on the most powerful system in the game. A magic one-pager written without them will quietly leave the ceiling undefined — which is an argument for drafting the two with one eye on each other.
+
+**One genuinely open question remains:** **how does a conclave's roll work?** *"Combining their knowledge and skills"* is the stated purpose of External Link, but nothing says whose Incantation is rolled for a shared effect, or how a chain of contributors' qualities combine. This is the single biggest undefined mechanic in magic, and every institution above depends on it.
 
 ### What "balance" means here, and it is not price parity (2026-11-29, Tonio)
 
