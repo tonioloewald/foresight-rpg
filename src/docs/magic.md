@@ -74,6 +74,24 @@ These modify the Incantation roll, which starts from the skill's **BEF of 5**. S
 
 **So a prepared, well-described ritual can earn +5 on top of the tempo's +6** — which is how a cabal of ordinary magicians gets a great work finished, and why the figure in the story is always surrounded by apparatus. *(2004 had all of these as optional rules. They are core here; only the **Strong Aesthetic** variant — −4 for the anachronistic through +2 for the delightful — stays optional, being, as the source says, "recommended only for whimsical GMs with tolerant players".)*
 
+#### Worked: a permanent portal
+
+*You want a gate between two places, standing for good.* The effect is an Apportation core at intensity 4, **Permanence** (5) to make it true rather than temporary, a **Judging Sandestin** (3) so it will not open for anyone who asks, and **Greater Reach** (1). Highest intensity **5**, three other applications, so **Difficulty 5 + 1.5 = 6.5**.
+
+**As a primary action in a fight, the ease factor is negative — the thing simply cannot be done that way.** Ritual-cast it is **EF 11 − 6.5 = 4.5**, and a magician with Incantation 12 lands it **54%** of the time. Once. After months of work.
+
+**So you build the sympathy in:**
+
+- **The two ends are one doorway.** You quarry a single block and **split it in two**, and each end is dressed from one half. That is **contagion** in its purest form — not a piece *of* the target but two things that were once one thing, which is the whole idea of a portal stated in stone.
+- **Both faces carry symbols of travel, motion and connection**, identical on each — **similarity**, and an easy **aesthetic** case besides.
+- **And you compose the verse**, in the setting's proper metre, describing this gate and nothing else.
+
+**Argue it to the GM and that is +3**, which is **EF 7.5** and **90%**. *(Arguing it is the mechanic. The GM may give you two, or ask what the symbols actually say.)*
+
+**The full bill, so the shape is clear:** 25 character points for Permanence, a month's uninterrupted rest, the quarrying and carving, a power-pool roll at EF 0.5 that he fails essentially always — and a **90%** chance instead of **54%** on the one attempt that matters. *That* is why the wizard in the story is surrounded by apparatus, and why he is tired.
+
+**And it is not only for curses and great works.** Vance's *Lyonesse* has the wizards' telecommunications: you speak to a colleague by putting **a mask resembling them on a dummy** and addressing it. That is a **similarity** claim on a Communication effect — ordinary magical infrastructure, built the same way, and one of the loveliest images in the genre. **A player hunting a +1 on a Communication effect will invent something very like it**, which is the point of the bonuses existing at all.
+
 > **These are the same principle as the social skills' BEF of 3: price the good habit, never penalise its absence.** 2004 says it outright about Poetry — if the verse is not deemed appropriate, *"no penalties should accrue (bar the lack of the EF bonus)"*. Nothing here punishes a player who just says "I cast it". The bonuses are there to make **describing your magic the most effective way to do magic**, which is the countermove that turns ritual casting from a delay into a scene. Without them, long casting is a tax; with them, it is the part of magic players will remember.
 >
 > *(And 2004's own flourish is worth keeping: a bad poem costs nothing, but a backfire may follow "the same verse malignly misinterpreted" — your doggerel becomes the shape of your disaster.)*
