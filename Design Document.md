@@ -1234,6 +1234,28 @@ Which is exactly the commensurability claim arriving at its mechanism. Magic blo
 
 > **Cross-chapter consequence, and it reprioritises an unwritten chapter.** If standing and organisation are what gate world-altering magic, then **the Interpersonal rules are where magic's upper bound actually lives** (board #2990). They are not flavour beside the combat chapter; they are the governor on the most powerful system in the game. A magic one-pager written without them will quietly leave the ceiling undefined — which is an argument for drafting the two with one eye on each other.
 
+#### Why it generalised: the brief was narrower than the answer (2026-11-29, Tonio)
+
+*"This effect was created to allow for the what would you use a whole bunch of magicians to do something and ended up answering how do you build really complex magical effects no one magician could do."*
+
+**External Link was written to answer a small question and turned out to answer a large one.** The brief was *what do you do with a lot of magicians?* — a reasonable thing to want, and the sort of question that usually produces a "group ritual" rule with a leader, a table of contributor bonuses, and a party-size modifier. What got written instead answers *how is any effect built that exceeds a single casting* — and the many-magicians case fell out as one instance of it.
+
+**It generalised because the mechanism was framed around the structure of the problem rather than the identity of the participants.** "Specify the whole; let the pieces snap in" says nothing about who supplies a piece, so every supplier works for free:
+
+| Who brings the pieces | What you get |
+|---|---|
+| several magicians at once | the conclave, the original brief |
+| one magician in stages | an effect past their own per-casting ceiling |
+| one magician across years | fundamentals they had not yet studied when they began |
+| successive generations | the cathedral, the ancient artifact |
+| nobody, yet | **the unfinished great work** |
+
+A group-ritual rule would have delivered the first row and nothing else. Four of the five are *gifts*, and the fifth is one of the best adventure objects in the game.
+
+> **The transferable lesson, and it is aimed squarely at the unwritten chapters:** **write the structure of the problem, not the cast of the scene.** A rule phrased in terms of participants ("when 3+ magicians cooperate…") can only ever cover the case that prompted it. A rule phrased in terms of what the effect *is* ("an effect may wait for a specified component") covers every arrangement of participants anyone will ever bring to it, including arrangements the author did not think of.
+>
+> So: not *a rule for group social influence*, but the structure of what a conversation does (which is why the four-dimensions model is right). Not *a caravan rule*, but what a journey's unit of resolution is. Not *a rule for divine intervention*, but what a favour owed looks like. **Each of those is the same move External Link made**, and this project has the inverse failure on record too — the inherent/trained dichotomy, *"a non solution to a non problem"*. One design framed around structure answered more than it was asked; one framed around a distinction answered less.
+
 #### There is no conclave roll, and that was never undefined (2026-11-29, Tonio)
 
 I logged *"how does a conclave's roll work?"* as the biggest undefined mechanic in magic. It is not undefined; **I was looking for a mechanic that should not exist.**
