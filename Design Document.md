@@ -2103,6 +2103,8 @@ The whole project is designed to be **data + static site now, backend later — 
 
 ## Direction: ForeSight becomes an app, and the app is the web app (2026-12-06, Tonio)
 
+*Sequence and go/no-go spikes: **`PLAN.md`**. This section is the why.*
+
 *"Let's turn this into an iOS / Android native app where the free tier gets you
 access to everything including storing your characters etc on your device."*
 
