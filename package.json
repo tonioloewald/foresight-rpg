@@ -7,7 +7,7 @@
     "build": "bun build.ts",
     "dev": "BASE_PATH= bun dev.ts",
     "tls": "bunx tosijs-dev-certs",
-    "check": "bun run src/character-rules.check.ts"
+    "check": "bun run src/character-rules.check.ts && bun run src/resolution.check.ts"
   },
   "devDependencies": {
     "@resvg/resvg-js": "^2.6.2",
@@ -19,5 +19,8 @@
     "tosijs": "^1.10.9",
     "tosijs-schema": "^1.8.0",
     "tosijs-ui": "1.16.39"
+  },
+  "overrides": {
+    "ws": "^8.23.1"
   }
 }
