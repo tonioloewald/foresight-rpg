@@ -2100,3 +2100,61 @@ The whole project is designed to be **data + static site now, backend later — 
 
 - **All major entity collections become Firestore-backed** (not just static JSON). Then the **author's fixes propagate automatically** to everyone, and **GMs add their own custom content**. The data model becomes a three-layer merge: **author base (live) → GM / community custom content → per-campaign overrides.** *Design consequence now:* abstract data-loading behind a **source** that is a static JSON file today and a Firestore collection later, so nothing downstream changes when they're swapped.
 - **`foresight-table` is really an *entity-view* component** — one data source, multiple presentations: a sortable **list/table**, a set of **rendered cards**, and a **single-record detail / atlas page**. E.g. a fundamental's applications viewed as a list *or* as cards; future entities like **planets** viewed as a summary list *or* a detailed atlas page. Driven by a per-collection presentation config. *Our data already supports both views:* e.g. `magic-applications.json` carries summary fields (name, intensity, code) for the list and a rich Markdown body for the card. Keep every entity JSON shaped with both a **summary projection** and a **full detail body**.
+
+## Direction: ForeSight becomes an app, and the app is the web app (2026-12-06, Tonio)
+
+*"Let's turn this into an iOS / Android native app where the free tier gets you
+access to everything including storing your characters etc on your device."*
+
+**The deliverable grows a third output.** One source has had to produce a live
+site and a book; it now also produces **iOS, iPadOS and Android apps** through
+[`tosijs-native`](https://native.tosijs.net/), with the cloud layer on
+[`service-compris`](https://service-compris.tosijs.net/). The structural point
+is that **tosijs-native does not ask for a second codebase** — the web app *is*
+the app, running in the platform's own web view behind a thin Swift or Kotlin
+shell — so this is a new *target*, not a port, and the long-standing rule that
+`src/` is the single source survives intact.
+
+**Tiers.** Free gets everything, stored on the device: the whole book, the
+character engine, play mode, no account. **$10/yr** is the GM / serious-player
+account: you may invite others into a campaign, and they load and store their
+characters and your customised rules **from your account**, so a table needs
+exactly one subscription. A paid invitee instead gets **copies in their own
+account**. The design goal is stated plainly — *"this lets a GM share
+characters and rules etc with no friction"* — and the mechanism follows from
+it: the person with the most to organise pays, and nobody else has to.
+
+### Why this is cheap for us and not for most games
+
+Three things were already true, each for its own reasons, and together they
+make the app mostly assembly rather than construction:
+
+1. **The rules are pure functions.** `character-rules.ts` and now
+   `resolution.ts` have no DOM, no imports and no I/O, so they run unchanged in
+   a web view, a unit check, or a future server.
+2. **`character-store.ts` was always a seam.** Fifty-seven lines, async at the
+   boundary with a local implementation behind it, written against the day the
+   backing store changed. That day is this one.
+3. **The data layer is JSON with an overlay model already decided** — base
+   (author) → GM/community custom → per-campaign overrides. Customisation is
+   therefore **an overlay resolved at read time, never a fork**: a GM who
+   changes one weapon's DC must not inherit a frozen copy of the other 231
+   entries, or every later author fix stops reaching their table.
+
+### What the app adds that paper cannot: play mode
+
+A **view mode distinct from the editor**, where touching an attribute or skill
+opens a resolution attempt: the net ease factor off its BEF, a modifier you
+dial in, the success chance with its four QR thresholds shown, and then — if
+you want it — a tap that rolls. **Dice are seeded and auditable**, and a field
+for a roll made with real dice sits beside the generated one, because *"players
+can choose to roll dice in the real world if they like"*. That last clause is
+the whole design brief for the feature: **the app serves a table, it does not
+replace one.** An app that insists on rolling for you has quietly decided that
+the physical dice were the problem, and they never were.
+
+*Designer's Note: the honest reason this is worth doing is that the character
+engine is already the most-used thing on the site, and a character sheet's
+natural habitat is a table — where nobody has a laptop open and everybody has a
+phone. The book wants to be read; the sheet wants to be held. They have
+different shapes and have been sharing one for too long.*
