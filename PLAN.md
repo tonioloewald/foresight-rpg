@@ -32,7 +32,7 @@ What the simulation needs, and where each piece comes from:
 
 | The sim needs | Where it comes from | State |
 |---|---|---|
-| Physics — resolve actions nobody pre-authored | `resolution.ts`, the point economy, the fundamentals | **exists, pure, checked** |
+| Physics — resolve actions nobody pre-authored | `resolution.ts`, the point economy, the fundamentals | **exists, pure, checked** — and **already implemented twice**, see #5005 |
 | **Calibrated** numbers | **play** — and only play | **the tabletop phase, and nothing else** |
 | **GM tools** — nudge plot without hand-building events | task-push, NPC voice, the display | **the tabletop phase, prototyped against humans** |
 | Multiplayer plumbing | rooms, the server roll, the log | mostly exists |
@@ -65,8 +65,23 @@ Three things it does **not** cover, which is where the real work now is:
 - **Environments, props, scenes and levels — untouched.** The post is
   characters and one sword. In most 3D projects environments cost more art
   than characters do, so the cost argument has moved rather than vanished.
-- **Interaction.** The Playground *"lacks combat, interaction and NPCs"* by its
-  own account — which is the ForeSight-shaped hole, and the good news.
+- **Interaction.** ~~The Playground lacks combat, interaction and NPCs.~~
+  **Out of date by a month** (owner, 2026-12-08): 0.14.0 shipped combat,
+  dialogue and NPCs — `npc-brain.ts`, `b3d-npc.ts`, `dialog-placement.ts`,
+  ambient people who go about their business, and voices heard from the
+  speaker's mouth. So the hole is **narrower and better shaped than I claimed**:
+  there is an interaction *structure* with **no resolution system under it** —
+  `target.damage?.(this.attackDamage)` is a flat number applied directly, with
+  no roll. Structure without physics is exactly the join ForeSight fits.
+  (It also means #4990, NPC voices, is largely solved upstream already, and
+  that headset panel layout exists, so the VR path is further along than
+  assumed.)
+- **Convergence worth noting:** `npc-brain.ts` carries the comment *"A seeded
+  0..1 generator (mulberry32): no Math.random in a sim."* The same conclusion
+  `resolution.ts` reached for dice, arrived at independently. And the sim lane
+  is already **narrative-blind** behind a `WorldApi`/`MinSimApi` contract with
+  a conformance kit — which is our display invariant, one layer down and
+  already enforced.
 - **Commercial terms.** The post says nothing about Meshy's or Gemini's
   licensing for generated assets, or the IP status of the designs. Fine for a
   demo; **worth settling before anything ships for money**, and cheap to settle

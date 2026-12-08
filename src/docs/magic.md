@@ -58,7 +58,7 @@ These modify the Incantation roll, which starts from the skill's **BEF of 5**. S
 **Worked, for a magician with Incantation 9 and WP 9:**
 
 - **A fire bolt** — one application at intensity 2. Difficulty **2**. As a primary action that is EF 3 (**27%**); ritual-cast, EF 9 (**81%**). The power-pool roll is WP at EF 5, so **45%** of the time it is free.
-- **A warded gate** — Permanence (intensity 5) over three other applications. Difficulty **6.5**. As a primary action the ease factor is *negative*: **it cannot be attempted at all in a fight.** Ritual-cast it is EF 4.5 (**40%**), and the power-pool roll is WP at EF 0.5 — about **4%**, so it will cost him a level of exhaustion essentially always.
+- **A warded gate** — Permanence (intensity 5) over three other applications. Difficulty **6.5**. As a primary action the ease factor is *negative*: **it cannot be attempted at all in a fight.** Ritual-cast it is EF 4.5 (**41%**), and the power-pool roll is WP at EF 0.5 — about **5%**, so it will cost him a level of exhaustion essentially always.
 
 ### What a magician can earn back
 

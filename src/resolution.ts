@@ -32,12 +32,52 @@ export function bandOf(qr: QR): Band {
   return qr <= 3 ? 'solid' : qr === 4 ? 'marginal' : qr === 7 ? 'poor' : 'bad'
 }
 
-/** SC = Score x EF, rounded DOWN, and deliberately NOT capped at 100: a score
- *  of 15 at a generous EF is past certainty, and the QR is what you read then.
- *  An EF of 0 or less is not a hard roll, it is "not that way" — see canAttempt. */
+/** EF cannot fall below 0 (flatly impossible) or rise above 15 (as easy as
+ *  things get) — the-one-rule.md. */
+export const EF_MAX = 15
+/** A Score counts as at most 20 for the multiplication. */
+export const SCORE_CAP = 20
+
+/** **The over-20 rule.** A Score past 20 counts as 20 and pays the surplus as
+ *  ease factor: **+1 EF per full 3 points above**, so 23-25 is 20+1, 26-28 is
+ *  20+2. This is not a rounding detail — melee-combat.md's "fencer's licence"
+ *  and intense-action.md's magazine example are both built on it, because the
+ *  surplus is denominated in the same currency as a penalty. */
+export function overTwenty(score: number): { score: number; efBonus: number } {
+  if (score <= SCORE_CAP) return { score, efBonus: 0 }
+  return { score: SCORE_CAP, efBonus: Math.floor((score - SCORE_CAP) / 3) }
+}
+
+/** **Modifiers move along the LADDER, not along the number line** — which only
+ *  differs below EF 1, where the rungs are 0, 1/4, 1/2. A BEF 4 shooter who
+ *  takes -4 "walks four rungs down to EF 1/2" (intense-action.md), where plain
+ *  subtraction would have said 0 and called it impossible.
+ *
+ *  OPEN (board #5004): magic computes a *fractional* net EF arithmetically
+ *  (EF 5 + tempo - difficulty, giving rungs like 4.5), which the ladder has no
+ *  place for. Off-ladder inputs here step from the nearest rung; the chapters
+ *  need reconciling before that is more than a guess. */
+export function stepEf(ef: number, steps: number): number {
+  let i = 0
+  for (let k = 1; k < EF_LADDER.length; k++) {
+    if (Math.abs(EF_LADDER[k] - ef) < Math.abs(EF_LADDER[i] - ef)) i = k
+  }
+  const j = Math.max(0, Math.min(EF_LADDER.length - 1, i + steps))
+  return EF_LADDER[j]
+}
+
+/** SC = Score x EF. Deliberately NOT capped at 100 — a score of 15 at a
+ *  generous EF is past certainty, and the QR is what you read then.
+ *
+ *  Rounds to NEAREST, half up: the-one-rule.md's own worked example is
+ *  "Score 13 at EF 1/4 -> 3.25 -> roll <= 3". An EF of 0 or less is not a hard
+ *  roll, it is "not that way" — see canAttempt. */
 export function successChance(score: number, ef: number): number {
-  if (!(score > 0) || !(ef > 0)) return 0
-  return Math.floor(score * ef)
+  const { score: s, efBonus } = overTwenty(score)
+  // Sum every modifier first, then apply it, then clamp (the-one-rule.md).
+  const e = Math.min(ef + efBonus, EF_MAX)
+  if (!(s > 0) || !(e > 0)) return 0
+  return Math.round(s * e)
 }
 
 export const canAttempt = (score: number, ef: number): boolean => successChance(score, ef) > 0
@@ -144,6 +184,8 @@ export function attempt(score: number, ef: number, rng?: Rng, roll?: number): At
     success: qr <= 4,
     yield: YIELD[qr],
     carry: carry(qr),
+    // The highest roll that still makes each grade. The QR test itself compares
+    // against the exact fraction, so these are for showing your working.
     thresholds: {
       qr1: Math.floor(sc / 10), qr2: Math.floor(sc / 4),
       qr3: Math.floor(sc / 2), qr4: sc,
