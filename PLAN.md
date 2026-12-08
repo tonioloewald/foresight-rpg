@@ -133,6 +133,87 @@ Two things fall out of task-push for almost nothing:
 - **The attempt log**, below, writes itself, because every roll now has a
   declared skill, modifier and stake attached to it.
 
+## Discord is a scope *reduction*, and it may be the biggest one available
+
+*(#4988.)*
+
+*"This could all be taking place over Discord with the app providing a back
+channel."* This sounds like an expansion and is the opposite. Voice, video,
+text, presence, identity, notification, history, moderation and the social
+graph are **all Discord's problem** and none of them are ours. What is left is
+the part Discord cannot do: **the rules, the dice, the sheet, the state and the
+display.**
+
+That is a smaller product than the one described above, not a larger one, and
+the "back channel" framing is exactly right: the app carries **structured state
+alongside a human conversation happening somewhere else.** It should never try
+to host the conversation. Every table already has a place to talk, and it is
+better at talking than we will ever be.
+
+Worth investigating rather than assuming: Discord's embedded-app surface may be
+a **lower-friction way to join a table than the App Store** — no install, the
+players are already in the room. If so, the room client has two front doors and
+the native app is the one you use at a physical table.
+
+## The shared display is not a virtual tabletop, and the difference is an arrow
+
+*(#4989; NPC voices #4990.)*
+
+*"A tabletop representation on the website everyone can see, or put it on a
+large screen TV."* This is cheap, it should come early, and it is categorically
+different from Roll20 — **not because it is simpler, but because of which way
+the arrow points.**
+
+A virtual tabletop is a **canvas you edit**, and the canvas holds the truth: a
+token's position is wherever someone dragged it. A display is a **view you
+render**, and the truth lives elsewhere. `tosijs-floorplan` already has exactly
+this shape — *"an agent-surface map (plain records) as a floorplan SVG: the
+affordance grammar as a pure, dependency-free function. No DOM, no framework"*
+— which is to say **state in, picture out, no state of its own.**
+
+**The invariant, and it is the one architectural rule in this document:**
+
+> **The room's log is the truth. Every display is a pure function of it.
+> Rules → render, never render → rules.**
+
+Keep that and the 2D table view, a TV in the corner, a 3D scene and anything
+later are **the same function with different renderers**, none of which can
+drift from the rules or from each other. Break it — let one thing be true only
+because it is on the screen — and we have built a virtual tabletop with a
+rules plugin, which is the thing worth not building.
+
+It also means the TV view needs no app, no account and no install. It is a URL
+the room broadcasts to.
+
+### NPC voices do not need a 3D engine
+
+*"Speech and speech balloons from an NPC, using a voice the GM picks, with
+acting instructions."* This is bundled with the simulation in the telling, and
+it is **separable and far cheaper than it sounds**: a line of text, a chosen
+voice, a direction, and a balloon on the shared display. It works on the 2D
+table view, today, with no scene and no avatars — and it is the single feature
+most likely to make a remote session feel like a table rather than a call.
+Measure latency and per-line cost before promising it live; prepared lines the
+GM writes before the session cost nothing and solve most of it.
+
+## The price is a position, and it should be defended as one
+
+*"Die rolling, campaign management, book keeping etc. for $10 per GM per year
+is cheaper than the damn stationery."*
+
+**That is the pitch, and it is also a constraint.** It is not a subscription
+competing with virtual tabletops on features; it is less than a table spends on
+paper, pencils, index cards and a second set of dice. A GM comparing it to the
+stationery drawer does not need to be sold anything.
+
+The discipline that follows: **the $10 must not rise.** Any feature that would
+force it up is suspect *by that fact alone*, however good it is — because the
+moment the price has to be justified by a feature list, we are competing on
+feature lists, and that is a competition that ends with a product nobody can
+explain. **Tonio's own price argument is the best available defence against
+Tonio's own feature list**, and it should be quoted back at this plan whenever
+a tempting thing appears.
+
 ## The part nobody has mentioned yet: the app is a playtest instrument
 
 This repo's deepest recurring problem is on the record in `CLAUDE.md`: *2004
@@ -218,9 +299,58 @@ point of the local-first free tier is that it needs nothing from us.
    decision below must be made *before* this ships, not after someone's table
    discovers it.
 8. **Android** (#4861). When #4866 lands upstream; by sideload before then.
-9. **Later: tactical maps and AR boards.** `tosijs-gametiles` and
-   `tosijs-floorplan` already exist in the ecosystem — read them before writing
-   anything here.
+9. **The shared display** (#4989, #4990). A read-only URL the room broadcasts to: who is at
+   the table, what was asked, what was rolled, what it meant. On a TV in the
+   corner or a second browser tab. Rendered from room state as a pure
+   function (`tosijs-floorplan`'s shape), no app and no account. NPC speech
+   balloons live here. **Cheap, and it could come earlier than its number** if
+   spike 5 goes well — it is mostly a second renderer of state we already have.
+10. **Later, and a genuine change of category:** a 3D scene, VR, a world sim.
+   `tosijs-3d` (0.14.0, Babylon + WebXR), `tosijs-3d-ensemble` (0.10.0, a scene
+   format with an editor) and `dramatis3d` (0.1.3, a character creator with CC0
+   base data, GLB and VRM out) mean the pieces exist and the asset licensing is
+   already solved. **See "the ladder" below before starting any of it.**
+
+## The ladder: every rung must also be a floor
+
+Steps 1–9 are one product getting better. Step 10 is **a different product**,
+and the difference is worth naming precisely, because it is not size:
+
+> Up to the display, the app is a **recorder**. It knows what happened because
+> a person told it. From the sim onward it is a **simulator**: it must know
+> what things *are*, where they are and what they look like — which is a
+> content pipeline, an art budget and an ongoing operation, not more code.
+
+So the rule for everything beyond step 9 is: **each rung must also be a floor.**
+Every step has to be a finished, shippable, worth-having thing *on the
+assumption that everything after it is cancelled*. A step whose value depends
+on the next one is not a step, it is a down payment.
+
+**On VR specifically, an honest dissent.** It is the most impressive rung and
+the least valuable one. A headset isolates, and at a physical table the social
+experience *is* the product — a TV in the corner that people glance at beats
+goggles that remove them from the room. For a remote table the bottleneck is
+conversation, which Discord already solves better than presence does. VR is
+worth doing when someone wants it badly enough to say why; it is not worth
+doing because the engine supports it.
+
+**On the MMO — it is a compass, not a destination.** *"GMs let the world sim
+do the housekeeping while they nudge plot and character"* is the right dream,
+and the reason EverQuest's GM events were rare, enormous and ham-fisted is
+exactly diagnosable: **that engine could not resolve anything its designers had
+not pre-built**, so a GM could only puppet mobs and spawn loot. ForeSight is
+the opposite by construction. The One Rule prices any action from a score and
+an ease factor; the magic chapter is a compositional language with a stated
+rule for the unpriceable (*name the composition or refuse*). **Generativity is
+the asset that makes a GM-nudged sim plausible here and implausible in a system
+with three hundred pre-authored spells.**
+
+But an MMO is tens of person-years and an operation that never ends, and the
+thing most likely to kill it is starting it. So use it as a **test of whether
+the architecture is still honest**: if the rules are pure and every display is
+a function of the log, then "more agents, acting" is a change of scale rather
+than of kind. The day we cannot imagine doing it, we have broken the invariant
+somewhere and should go and find out where.
 
 ## Decisions owed by the owner, not by code
 
@@ -241,13 +371,13 @@ mode is additive, and the editor earns its complexity. **Not** a replacement
 for physical dice — a roll typed in from real dice is a first-class result,
 not a fallback.
 
-**And emphatically not a virtual tabletop.** Roll20 and Foundry are enormous,
-and competing with them on maps, tokens and lighting would be a decade of work
-to arrive second. What those tools do badly is **be the rules** — they are
-canvases that happen to host a system. This app should be the resolution layer
-and nothing else: it knows the One Rule, the QR columns and the point economy,
-and it should stay the best thing in the world at precisely that. Step 9's maps
-and AR are the VTT direction and should be met with suspicion, not enthusiasm.
+**Not a virtual tabletop** — but the line is the arrow, not the dimension.
+Roll20 and Foundry are canvases that happen to host a system, and competing
+with them on maps, tokens and lighting is a decade of work to arrive second.
+What they do badly is **be the rules**. A display rendered from the room's log
+is not that, however pretty it gets, as long as the invariant above holds. The
+test to apply to any new surface is one question: **if this disagrees with the
+log, which one is wrong?** If the answer is ever "the log", stop.
 
 ## What would make this not worth doing
 

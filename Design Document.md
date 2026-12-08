@@ -2211,3 +2211,68 @@ rule we are tempted to enforce in software should first be asked the question
 the bonuses already answer — would a player arrive at this by themselves if we
 made it the easy thing? If yes, make it easy and stop. If no, the rule may be
 wrong, and the app will have made it permanent.*
+
+## The one architectural rule: rules → render, never render → rules (2026-12-08, Tonio)
+
+*"We can have a tabletop representation on the website everyone can see or put
+it on a large screen TV… we have realtime rooms, we can add WebRTC peer to
+peer pretty easily, we have a 3D engine with VR support."*
+
+Everything in that sentence is a **display**, and the whole question of whether
+this game grows a healthy second medium or a parasitic one turns on a single
+invariant:
+
+> **The room's log is the truth. Every display is a pure function of it.**
+
+A virtual tabletop is a **canvas you edit**, and the canvas holds the truth — a
+token is *there* because somebody dragged it there, and the rules are a plugin
+that reads the canvas. A display is a **view you render**, and the truth lives
+in the rules. The difference is not the dimension, the prettiness or the budget.
+**It is which way the arrow points**, and it decides everything downstream.
+
+`tosijs-floorplan` already has the correct shape and should be the model: *"an
+agent-surface map (plain records) as a floorplan SVG — the affordance grammar
+as a pure, dependency-free function. No DOM, no framework."* State in, picture
+out, **no state of its own.** Hold to that and the phone sheet, the TV in the
+corner, a 3D scene and anything after are **one function with several
+renderers**, none of which can drift from the rules or from each other — the
+same discipline that keeps `character-rules.ts` and `resolution.ts` pure, for
+the same reason, one layer up.
+
+**The test for any new surface is one question: if this disagrees with the log,
+which one is wrong?** The day the answer is "the log", we have built a virtual
+tabletop with a rules plugin, and the rules have become decoration in their own
+game.
+
+### Why this is also the MMO answer
+
+*"This could become a realtime MMO where the GMs let the world sim do the
+housekeeping while they just nudge plot and character — the kind of thing
+EverQuest GMs would occasionally do with enormous effort in a hamfisted way."*
+
+The diagnosis of why those events were rare and clumsy is exact, and it is not
+about effort: **that engine could not resolve anything its designers had not
+pre-built.** A GM could puppet a mob and spawn an item, because puppeting and
+spawning were the only verbs. Everything else required a programmer.
+
+**ForeSight is the opposite by construction, and that is the actual asset.** The
+One Rule prices any action whatever from a score and an ease factor; the magic
+chapter is a compositional language with an explicit rule for the unpriceable —
+*name the composition or refuse*. A world sim's hard problem is resolving
+actions nobody anticipated, and this is one of the few systems that was already
+built to do that, forty years before anyone needed it to.
+
+So the MMO is **a compass, not a destination**. If the rules stay pure and every
+display stays a function of the log, then "more agents, acting" is a change of
+*scale* and not of *kind* — and the day we cannot imagine doing it, the
+invariant has been broken somewhere and the job is to find out where. Treating
+it as a roadmap item instead would be the surest way never to get there, because
+it is tens of person-years and an operation that never ends, and the thing most
+likely to kill it is starting it.
+
+*Designer's Note: there is a reason to write this down now rather than when a
+3D scene exists. The moment there is something pretty on a screen, the
+gravity of the project changes — effort flows to the pretty thing, because
+progress there is visible and progress in the rules is not. The invariant is
+not a technical preference; it is the thing that will still be arguing for the
+rules when nobody feels like arguing for them.*
