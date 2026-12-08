@@ -2338,3 +2338,76 @@ killing blow into a bad wound", and both of those happen constantly — and only
 one of them is a problem. Software that cannot tell those two apart will either
 permit everything or break the game, and it will break it on the GM's side,
 because the GM is the one it is easiest to instrument.*
+
+## The rules are the physics of a simulation (2026-12-08, Tonio)
+
+*"My goal really isn't VTT. I don't even like real TT RPGs. D&D with
+miniatures is just an even slower way to play a bad game. I want interactive
+simulations and my stack already does all that."*
+
+**This resets what the book is for.** It has been written as a rulebook with a
+companion app; it is better understood as **the specification of a
+simulation's physics**, which happens to be readable by humans and playable at
+a table. That is not a change of content — everything decided here stands —
+but it changes which properties are load-bearing, and the one it promotes is
+the one this edition has spent its whole life on: **generativity**.
+
+**The two halves are the same shape.** `tosijs-3d`'s Biped Playground lacks,
+by its author's own account, *"combat, interaction and NPCs"* — it has bodies
+and no behaviour. ForeSight has behaviour and no bodies: the One Rule prices
+any action from a score and an ease factor, and the magic chapter is a
+compositional language with an explicit rule for what cannot be priced
+(*name the composition or refuse*). **A simulation's hard problem is resolving
+actions nobody pre-authored, and that is the problem this system was built to
+solve** — forty years before anything needed it to.
+
+It also explains, retroactively, why the EverQuest comparison bit so hard. Its
+GM events were rare and ham-fisted because **that engine could not resolve
+anything its designers had not pre-built**: a GM could puppet a mob or spawn an
+item, because those were the only verbs. The verb problem is the whole problem,
+and a generative rules system is a solution to it.
+
+### What the tabletop phase is actually for
+
+Not to make a virtual tabletop — we are not making one, and the owner would be
+a poor judge of it. It earns its place by producing two things the simulation
+cannot get anywhere else:
+
+1. **Calibrated numbers.** These rules have never been playtested; `CLAUDE.md`
+   has said so since the sources were catalogued. **A simulation running on
+   uncalibrated numbers will feel wrong and nobody will be able to say why** —
+   which is a far worse failure than a rulebook with a bad table in it, because
+   there is no GM in the loop to quietly correct it. The server-side roll log
+   is the only honest route to those numbers, and it needs humans playing.
+2. **GM tools.** *"GMs nudge plot and character while the world sim does the
+   housekeeping"* requires GM tools that have never really existed. The
+   tabletop features are exactly those tools, prototyped against humans while
+   they are cheap: **task-push is the nudge primitive, NPC voice with acting
+   direction is puppeting, and the shared display is the sim's view.**
+
+So the tabletop work is not a detour and not a hedge. It is where the physics
+gets measured and the GM's hands get designed, at a hundredth of the cost of
+doing either inside a 3D world.
+
+### The art-budget objection was wrong, and admitting it matters
+
+An earlier draft of `PLAN.md` argued the step into simulation was *"a content
+pipeline, an art budget and an ongoing operation, not more code"*, and used it
+to file the whole direction under "later, with suspicion". **For characters
+that is now false**: a reference image, a mesh service, an auto-rerig, a prop
+and an animation come to roughly five minutes of attention and €0.69, at about
+ten thousand triangles — a genuinely game-ready budget.
+
+What survives is narrower and should be said plainly rather than quietly
+dropped: **environments, props and scenes are unmeasured** (the demonstration
+is characters and one sword, and environments usually out-cost characters in
+art), and **the commercial terms of the generating services are unexamined**,
+which is fine for a demo and not fine for a product with a price on it.
+
+*Designer's Note: the useful lesson is about how cost arguments age. "That
+would need an art budget" was true for thirty years, load-bearing in a hundred
+design decisions, and stopped being true faster than anyone updated. A plan
+should name which of its constraints are **measurements** and which are
+**memories**, because the memories are the ones that quietly decide what never
+gets attempted. The one in this document that is still only a memory is the
+cost of a room.*

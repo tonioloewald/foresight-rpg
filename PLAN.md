@@ -1,9 +1,76 @@
-# ForeSight — app plan
+# ForeSight — plan
 
-*The sequence of work for the apps and the cloud layer. The **why** stays in
-`Design Document.md` ("ForeSight becomes an app, and the app is the web app");
-the **work** stays on the board (#4859 and children #4860–#4865, upstream
-#4866–#4867). This file is the order, and the reasons for the order.*
+*The sequence of work. The **why** stays in `Design Document.md`; the **work**
+stays on the board (#4859 and children). This file is the order, and the
+reasons for the order.*
+
+## What this is actually for (2026-12-08)
+
+**The goal is interactive simulation, not a virtual tabletop** — owner,
+2026-12-08: *"My goal really isn't VTT. I don't even like real TT RPGs. D&D
+with miniatures is just an even slower way to play a bad game. I want
+interactive simulations and my stack already does all that."*
+
+Earlier drafts of this file had the purpose backwards. They read as *serve
+tabletops, with 3D as a suspicious far rung*, and purpose decides what gets
+optimised — so that framing would have had us polishing play-by-post while the
+actual target went unserved. Corrected, the arc is:
+
+> **ForeSight's rules are the physics of a simulation.** The book is the spec.
+> The tabletop phase is how the physics gets calibrated and how the GM tools
+> get designed — against humans, cheaply, before there is a world to put them
+> in.
+
+**The two halves fit, and neither is much use alone.** The 3D stack has bodies
+and no behaviour: the Biped Playground's own stated gap is *"combat,
+interaction and NPCs"*. ForeSight has behaviour and no bodies — a resolution
+system that prices any action from a score and an ease factor, and a magic
+chapter that is a compositional language with a rule for the unpriceable.
+**That gap and this system are the same shape.**
+
+What the simulation needs, and where each piece comes from:
+
+| The sim needs | Where it comes from | State |
+|---|---|---|
+| Physics — resolve actions nobody pre-authored | `resolution.ts`, the point economy, the fundamentals | **exists, pure, checked** |
+| **Calibrated** numbers | **play** — and only play | **the tabletop phase, and nothing else** |
+| **GM tools** — nudge plot without hand-building events | task-push, NPC voice, the display | **the tabletop phase, prototyped against humans** |
+| Multiplayer plumbing | rooms, the server roll, the log | mostly exists |
+| Characters | Gemini → Meshy → Character Builder, ~10k tris, €0.69 | **solved and cheap** |
+| Environments, props, scenes | — | **not addressed anywhere yet** |
+
+**So the tabletop work survives the correction, but its justification changes
+completely**, and with it what to optimise. Not "be a good VTT" — we are not
+making one, and the owner would be a poor judge of one. Instead: **keep the
+task vocabulary general**, because it becomes the sim's action API; **keep the
+log clean**, because it is the calibration data; and **hold the display
+invariant**, because it is what makes a 3D scene merely another renderer
+instead of a second product.
+
+### The art-budget argument was wrong, and the real gap is elsewhere
+
+An earlier draft of this file said the step into simulation was *"a content
+pipeline, an art budget and an ongoing operation, not more code"*. For
+**characters that is now false**, and the post demonstrating it is worth taking
+at its word: a Gemini reference image → Meshy (about 80% good first try, 1.5M
+triangles) → remesh to **just over 10k triangles** → tosijs-3d's Character
+Builder auto-rerigs it, with manual fixes to knee, crotch and foot joints → a
+prop in the hand, an animation off the library. **About five minutes of
+undivided attention and €0.69 of services per character.** That is a real
+pipeline at a genuinely game-ready polygon budget, and it removes the single
+biggest cost objection to the whole arc.
+
+Three things it does **not** cover, which is where the real work now is:
+
+- **Environments, props, scenes and levels — untouched.** The post is
+  characters and one sword. In most 3D projects environments cost more art
+  than characters do, so the cost argument has moved rather than vanished.
+- **Interaction.** The Playground *"lacks combat, interaction and NPCs"* by its
+  own account — which is the ForeSight-shaped hole, and the good news.
+- **Commercial terms.** The post says nothing about Meshy's or Gemini's
+  licensing for generated assets, or the IP status of the designs. Fine for a
+  demo; **worth settling before anything ships for money**, and cheap to settle
+  now rather than after a few hundred characters exist.
 
 **Status: 2026-12-06. None of the app exists.** What exists is the engine it
 will run on, which is most of the hard part: `src/resolution.ts` (the One Rule
@@ -367,26 +434,33 @@ point of the local-first free tier is that it needs nothing from us.
 
 ## The ladder: every rung must also be a floor
 
-Steps 1–9 are one product getting better. Step 10 is **a different product**,
-and the difference is worth naming precisely, because it is not size:
+**The direction of travel is up, and that is the correction of 2026-12-08.**
+These steps are not a tabletop product with an optional 3D afterthought; they
+are the shortest honest route to a simulation, each rung chosen because it
+pays for itself on the way.
 
-> Up to the display, the app is a **recorder**. It knows what happened because
-> a person told it. From the sim onward it is a **simulator**: it must know
-> what things *are*, where they are and what they look like — which is a
-> content pipeline, an art budget and an ongoing operation, not more code.
+The distinction that still holds is the one between a **recorder** and a
+**simulator**: up to the display the system knows what happened because a
+person told it; from the sim onward it must know what things *are* and where.
+What has changed is the price of crossing that line. For **characters** it is
+about five minutes and €0.69. For **environments** nobody has measured it yet,
+and that is now the open cost question rather than art in general.
 
-So the rule for everything beyond step 9 is: **each rung must also be a floor.**
-Every step has to be a finished, shippable, worth-having thing *on the
-assumption that everything after it is cancelled*. A step whose value depends
-on the next one is not a step, it is a down payment.
+So the rule stands, with its justification swapped: **each rung must also be a
+floor.** Every step has to be a finished, worth-having thing *on the assumption
+that everything after it is cancelled* — not because the top is suspect, but
+because that is the only way to walk a long road without betting the project on
+arriving. A step whose value depends on the next one is not a step, it is a
+down payment.
 
-**On VR specifically, an honest dissent.** It is the most impressive rung and
-the least valuable one. A headset isolates, and at a physical table the social
-experience *is* the product — a TV in the corner that people glance at beats
-goggles that remove them from the room. For a remote table the bottleneck is
-conversation, which Discord already solves better than presence does. VR is
-worth doing when someone wants it badly enough to say why; it is not worth
-doing because the engine supports it.
+**Correcting myself on VR.** An earlier draft argued VR was the least valuable
+rung because *"a headset isolates, and at a physical table the social
+experience is the product"*. That reasoning assumed a product we are not
+making. **If the destination is an interactive simulation, VR is an ordinary
+target for it** and `tosijs-3d` already carries WebXR. The genuine note that
+survives is narrower and uncontroversial: it should follow the interaction
+model rather than lead it, because a VR build of a world with no combat, no
+interaction and no NPCs is a demo of an empty room.
 
 **On the MMO — it is a compass, not a destination.** *"GMs let the world sim
 do the housekeeping while they nudge plot and character"* is the right dream,
@@ -425,13 +499,22 @@ mode is additive, and the editor earns its complexity. **Not** a replacement
 for physical dice — a roll typed in from real dice is a first-class result,
 not a fallback.
 
-**Not a virtual tabletop** — but the line is the arrow, not the dimension.
-Roll20 and Foundry are canvases that happen to host a system, and competing
-with them on maps, tokens and lighting is a decade of work to arrive second.
-What they do badly is **be the rules**. A display rendered from the room's log
-is not that, however pretty it gets, as long as the invariant above holds. The
-test to apply to any new surface is one question: **if this disagrees with the
-log, which one is wrong?** If the answer is ever "the log", stop.
+**Not a virtual tabletop** — and after 2026-12-08 that is no longer a scope
+boundary we are policing but simply a different product we are not making.
+Roll20 and Foundry are canvases that happen to host a system; competing with
+them on maps, tokens and lighting would be a decade of work to arrive second
+at something the owner does not want. What they do badly is **be the rules**,
+and the rules are the whole asset here.
+
+The invariant still does the work, and now for a larger reason: a display
+rendered from the log is not a canvas however pretty it gets, **which is
+precisely what lets a 3D scene be a renderer rather than a second product**.
+The test for any new surface is one question: **if this disagrees with the log,
+which one is wrong?** If the answer is ever "the log", stop.
+
+**Also not:** a miniatures or battle-map feature, theatre-of-mind aids, or
+anything else whose only customer is a tabletop enthusiast. Not a judgement on
+them — just not our user, and we would judge them badly.
 
 ## What would make this not worth doing
 
