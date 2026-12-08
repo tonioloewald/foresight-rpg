@@ -2411,3 +2411,48 @@ should name which of its constraints are **measurements** and which are
 **memories**, because the memories are the ones that quietly decide what never
 gets attempted. The one in this document that is still only a memory is the
 cost of a room.*
+
+## The app externalises state; it does not adjudicate (2026-12-08)
+
+Three decisions taken separately this week turn out to be one decision, and
+naming it is worth more than any of them, because it is the rule that will
+settle the arguments nobody has had yet.
+
+- **The roll log** records what was rolled. It does not stop anyone rolling
+  again. *(The tool warns, it does not forbid.)*
+- **The shared display** shows what the table has established. It decides
+  nothing, and nothing is true because it is on the screen. *(Rules → render,
+  never render → rules.)*
+- **GM rolls are absent from both.** The one authority at the table that was
+  always meant to be discretionary stays discretionary. *(Players cheat to
+  win; GMs cheat to keep players alive.)*
+
+> **The app's whole contribution is to make shared state explicit without
+> taking authority away from anyone.**
+
+It is the answer to *"no one being quite sure what's happening"* (owner,
+2026-12-08), which is the honest failure mode of theatre-of-mind: the
+authoritative state lives in one person's head and reaches everyone else
+lossily, through narration, at the speed of speech. The other option a table
+has — a physical layout in miniatures and terrain — is accurate and *"a huge
+pain to marshal"*. **A screen rendered from the log is the first option's
+clarity without the second option's furniture**, and it buys that with no
+transfer of authority at all.
+
+**And this is also the test for every feature that will be proposed later.**
+When something new is suggested, ask which of the two it does. *Externalising
+state* — showing a position, a condition, a count, a history — is nearly always
+right. *Adjudicating* — deciding a result, enforcing a rule, blocking an
+action, overriding a person — is nearly always wrong, and wrong in a way that
+is hard to reverse once a table has come to rely on it. The exception that
+proves it is the server-side die roll, which adjudicates exactly one thing,
+the one thing with no human judgement in it at all.
+
+*Designer's Note: the reason to write this down before a 3D world exists is
+that a simulation is adjudication by nature — it must decide where things are
+and what happened. The moment there is a world, the pressure will be to let it
+decide more, because that is what worlds do. The principle that has to survive
+the transition is that the simulation adjudicates **physics** and never
+**consequence**: it can say the arrow arrived and what the dice said; the
+person running the game says what it meant. Lose that and we have rebuilt
+EverQuest, where the only verbs were the ones a programmer wrote down.*

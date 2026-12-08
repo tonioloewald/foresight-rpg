@@ -274,12 +274,23 @@ the native app is the one you use at a physical table.
 
 ## The shared display is not a virtual tabletop, and the difference is an arrow
 
-*(#4989; NPC voices #4990.)*
+*(#4989; NPC voices #4990; heterogeneous clients #5003.)*
 
-*"A tabletop representation on the website everyone can see, or put it on a
-large screen TV."* This is cheap, it should come early, and it is categorically
-different from Roll20 — **not because it is simpler, but because of which way
-the arrow points.**
+*"The big TV replaces a bunch of crap that's a huge pain to marshal, or
+sketched notes and no one being quite sure what's happening."*
+
+**The TV's job is agreement, not prettiness.** Those are the two states a table
+is otherwise in: a physical layout that is accurate and a nuisance to set up,
+move and put away, or narration, where the authoritative state lives in the
+GM's head and reaches everyone else lossily. *"No one being quite sure what's
+happening"* is not a cosmetic complaint — it is **shared state going
+ambiguous**, which is the same failure the roll log fixes one layer down. A
+screen rendered from the log makes the state external and common, and costs
+nothing to rearrange.
+
+This is cheap, it should come early, and it is categorically different from
+Roll20 — **not because it is simpler, but because of which way the arrow
+points.**
 
 A virtual tabletop is a **canvas you edit**, and the canvas holds the truth: a
 token's position is wherever someone dragged it. A display is a **view you
@@ -301,6 +312,40 @@ rules plugin, which is the thing worth not building.
 
 It also means the TV view needs no app, no account and no install. It is a URL
 the room broadcasts to.
+
+### Heterogeneous clients fall out of the invariant, and that is the whole VR story
+
+*"VR is for when everyone is in a different room and entirely optional… our
+stack allows the person playing remotely to use VR and everyone else to use
+the 80-inch TV."*
+
+**This is the invariant paying for itself.** If every display is a pure
+function of the log, then **clients need not match**: five people around a TV,
+one on a phone, one in a headset three time zones away, all rendering the same
+state at whatever fidelity their device affords. Not a feature to build — a
+consequence of refusing to let any display hold state of its own. Build one
+canonical log and the heterogeneity is free; let a scene own a position and
+every client must then be the same client.
+
+Two things follow, and both are useful:
+
+- **VR's job here is telepresence, not immersion.** The remote player's actual
+  loss is not atmosphere — it is **presence and shared reference**: they cannot
+  point at the map, cannot see what others are looking at, cannot be seen
+  gesturing. That is what a headset fixes. So the VR client needs the shared
+  scene plus **embodied pointing and gaze**, not fidelity. A crude scene with
+  good pointing beats a beautiful one with none, which puts the VR path's
+  content cost far below what "VR" usually implies.
+- **The same records must read two ways.** A VR user is *inside* the scene at
+  human scale; a room full of people are looking at a diorama from across a
+  room. Those want different projections of one state — a tactical read on the
+  TV, a first-person read in the headset — which is exactly what records-in,
+  picture-out already gives us, and would be a nightmare under a shared canvas.
+
+**So VR is not a rung on this ladder. It is the cheapest renderer to add once a
+3D scene exists, and impossible before** — which means it should never be
+planned, funded or argued about separately. It arrives with the scene, or it
+does not arrive.
 
 ### NPC voices do not need a 3D engine
 
@@ -426,7 +471,9 @@ point of the local-first free tier is that it needs nothing from us.
    function (`tosijs-floorplan`'s shape), no app and no account. NPC speech
    balloons live here. **Cheap, and it could come earlier than its number** if
    spike 5 goes well — it is mostly a second renderer of state we already have.
-10. **Later, and a genuine change of category:** a 3D scene, VR, a world sim.
+10. **Later, and a genuine change of category:** a 3D scene and a world sim —
+   **and VR arrives with the scene, not after it** (a second camera and input
+   on the same records, for whoever is not in the room).
    `tosijs-3d` (0.14.0, Babylon + WebXR), `tosijs-3d-ensemble` (0.10.0, a scene
    format with an editor) and `dramatis3d` (0.1.3, a character creator with CC0
    base data, GLB and VRM out) mean the pieces exist and the asset licensing is
@@ -453,14 +500,15 @@ because that is the only way to walk a long road without betting the project on
 arriving. A step whose value depends on the next one is not a step, it is a
 down payment.
 
-**Correcting myself on VR.** An earlier draft argued VR was the least valuable
-rung because *"a headset isolates, and at a physical table the social
-experience is the product"*. That reasoning assumed a product we are not
-making. **If the destination is an interactive simulation, VR is an ordinary
-target for it** and `tosijs-3d` already carries WebXR. The genuine note that
-survives is narrower and uncontroversial: it should follow the interaction
-model rather than lead it, because a VR build of a world with no combat, no
-interaction and no NPCs is a demo of an empty room.
+**Correcting myself on VR, twice.** The first draft called it the least
+valuable rung because *"a headset isolates, and at a physical table the social
+experience is the product"* — reasoning from a product we are not making. The
+correction after that still had it as a rung. It is **not a rung at all**: it
+is **telepresence for the one player who is not in the room**, a second
+renderer of a scene that has to exist anyway, entirely optional, and nearly
+free once there is something to render. See the display section above. The
+only durable note is that it cannot precede the interaction model, since a VR
+build of a world with no NPCs is a demo of an empty room.
 
 **On the MMO — it is a compass, not a destination.** *"GMs let the world sim
 do the housekeeping while they nudge plot and character"* is the right dream,
