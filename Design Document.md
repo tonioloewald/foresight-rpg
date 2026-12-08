@@ -2160,3 +2160,54 @@ engine is already the most-used thing on the site, and a character sheet's
 natural habitat is a table — where nobody has a laptop open and everybody has a
 phone. The book wants to be read; the sheet wants to be held. They have
 different shapes and have been sharing one for too long.*
+
+## An interface is whatever it makes easy (2026-12-08, Tonio)
+
+*"You can ask players to make a roll and the result is automatically sent to
+everyone immediately. We haven't even begun to consider that I can send a task
+to a player with modifiers etc."*
+
+This is the software corollary of **a game's texture is whatever its bonuses
+buy**, and it arrived the same way — not as a principle, but as a feature that
+turned out to carry one.
+
+**The task-push form has three fields and the third is a rule.** A GM sets who
+rolls, what the modifiers are, and **what is at stake**. That third field is
+not an affordance; it is [Quality Ratings](/quality-ratings/) speaking:
+*"A QR1 is fast **or** fabulous — never both. Decide before the roll what was
+at stake, quantify **that**, and let the rest be narration."* The book has
+asked GMs to do this since 1986 and has had no way to do anything but ask. A
+form that will not send until the column is named does not ask. And the
+companion rule — *never penalize the same choice twice* — falls out of the same
+shape, because the modifier is entered once, up front, by the person setting
+the task, and there is nowhere to charge for it a second time.
+
+**So: an interface is whatever it makes easy.** Prose can state a discipline;
+only the path of least resistance can instil one. A rule that depends on
+everyone remembering it at the table is a rule with a leak, and software is the
+first medium this game has had that can close it without nagging.
+
+The guard is the same as the one on the bonuses, and it matters more here
+because software is coercive in a way a book is not: **make the right habit the
+easy path, never the forced one.** A form that refuses to send until the GM has
+filled in six fields has stopped teaching and started obstructing, and a GM in
+a hurry will route around it — probably by not using the app. One required
+field that the rules already require is a lesson; three more are a tax.
+
+### The corollary for dice
+
+The same logic says why **verifiable rolls must be default and invisible**.
+Commit-reveal (`PLAN.md`) makes a relayed roll impossible to fake, which is
+worth having — but presented as a *feature*, it is an accusation, and it tells
+every table that the system expects them to cheat. Presented as nothing at all,
+it is simply what the dice are: honest by construction, the way a physical die
+is honest only by assumption. **The best version of this is the one no player
+ever notices**, which is also the version that makes play-by-post with
+strangers possible.
+
+*Designer's Note: the reason to be careful here is that this is the first time
+the game can make anyone do anything. A book persuades; an app enforces. Every
+rule we are tempted to enforce in software should first be asked the question
+the bonuses already answer — would a player arrive at this by themselves if we
+made it the easy thing? If yes, make it easy and stop. If no, the rule may be
+wrong, and the app will have made it permanent.*
