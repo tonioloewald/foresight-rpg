@@ -57,7 +57,7 @@ Worth being precise, because the list is shorter than the ambition suggests:
 | **Local storage** | **Already built.** `localStorage` in a web view persists, behind a seam that already exists. |
 | **Play mode** | **New, and the only substantial new UI in the plan.** |
 | **The room client** | **Mostly new**, but against a built and deployed interface. D26 lists "where the room client lives" as open; we may be its first serious consumer. |
-| **Verifiable dice** | **New, and about fifteen lines** — see below. Nearly free because the generator is already seeded. |
+| **Server-side rolls and the roll log** | **New, and very small**: one endpoint, one number, one log line. The smallest possible step past a relay, and it is also the calibration data. |
 | **Customisation overlays** | **New, and the riskiest data decision here.** |
 | **Accounts, campaigns, invites** | **New, and the only blocked part.** |
 
@@ -76,33 +76,83 @@ sheet is the part paper does adequately:
   work — somebody still divides the SC by 10, 4 and 2. That is arithmetic at
   the table, every single time, and it is exactly what a phone is for.
 
-### Shared rolls, and why app dice can be *more* trustworthy than real ones
+### The roll happens on the server, and the log is the whole mechanism
 
-D26 is relay-only and names its own cost: *"a client can report a result it
-didn't earn."* For an action game that is a minor exploit. **For us the
-relayed value IS the outcome**, so it has to be answered — and it can be, in
-about fifteen lines, because the generator is already seeded:
+*(#4986.)*
 
-1. On joining, each player's device commits a hash of its own secret seed to
-   the room. Nobody else learns the seed.
-2. A roll is `hash(player_seed ‖ task_id)` reduced to 1–100, where `task_id`
-   is issued by the room at the moment the task is sent.
-3. **Neither side can cheat.** The player cannot precompute, because `task_id`
-   did not exist until the GM sent the task. The GM cannot predict, because the
-   seed is secret. The player cannot re-roll, because the task id is fixed and
-   the result is broadcast.
-4. On reveal, **anyone can replay the entire session** and check every roll.
+*(Supersedes an earlier commit-reveal scheme in this file. It worked, and it
+was the wrong tool — the owner's answer is simpler and solves the problem that
+actually occurs.)*
 
-This is better than physical dice, which can be loaded, fumbled, mis-read, or
-simply misreported with a straight face. It should be **default and invisible**
-— nobody at a friendly table should ever have to think about it — and it
-should never be presented as a feature for catching your friends. It is what
-makes play-by-post with strangers possible, and it is what settles an argument
-without anyone having to be called a liar.
+**The server rolls and logs it.** There is then nothing to verify, because the
+client never produced a number: `roll(task_id) → result`, recorded. D26 is
+relay-only today and names its own cost — *"a client can report a result it
+didn't earn"* — but it also says the path stays the same *"when game logic
+later runs on the server"*. **A die roll is the smallest possible step past a
+relay**: one endpoint, one random number, one log line. No tick loop, no
+simulation. We may be the cheapest possible test of that path.
+
+**And the real exploit was never a faked number.** Nobody types "87" when they
+rolled 12 — they **roll again**. Faking is rare, awkward and socially
+expensive; re-rolling is easy, deniable and the thing people actually do. A
+cryptographic proof that *this* roll was honest says nothing about the four
+before it. **A count does.**
+
+So the mechanism is not prevention, it is the record: *"a player who rolls
+excessively is recorded."* Note the verb. Not blocked, not prevented —
+**recorded**. That is this project's oldest rule arriving in a new place:
+
+> **The tool warns, it does not forbid.** The character builder confirms an
+> overspend and then lets you overspend. The dice log counts and then lets you
+> roll. Cheating at a table is a social problem with a social fix, and the only
+> thing software needs to contribute is to stop hiding it.
+
+Two consequences for how the count is surfaced, and they matter more than the
+feature: it goes **to the GM, not to the room**, and it is **looked up, not
+announced**. A live "Bob has rolled 4 times" banner is an accusation machine
+that would poison a friendly table in one evening. The number should exist,
+cost nothing, and be there if anyone ever wants it — which is, almost always,
+never.
 
 *(`attempt()` already takes a roll rather than making one, so the engine needs
-no change: local solo play draws from the seeded generator, a room draws from
-the hash chain, and the rules code cannot tell the difference.)*
+no change: solo play draws from the seeded local generator, a table takes the
+server's number, and the rules code cannot tell the difference. Commit-reveal
+stays in the back pocket for the one case server rolls cannot serve — wholly
+peer-to-peer play with no host — which may never arrive.)*
+
+### The asymmetry that should shape the whole feature
+
+*(#4999.)*
+
+*"In practice players cheat to win, GMs cheat to keep players alive."*
+
+**These are not the same act and must not be built as one.** A player's fudge
+is **extractive**: it takes from the table's shared fiction for one person's
+benefit, and the others are poorer for it without being asked. A GM's fudge is
+**custodial**: the softened blow exists to protect the story and the people
+playing it, it is advice printed in the GM section of nearly every RPG ever
+published, and at most tables it is not a defect of the craft but part of it.
+
+**A system that prevented GM fudging would be worse than one that prevented
+neither.** It would remove the oldest safety valve the hobby has, in the name
+of a purity nobody asked for.
+
+So the design is deliberately asymmetric, and the asymmetry is the point:
+
+- **Player rolls** go through the server and are counted. Not to catch anyone —
+  just so the number exists.
+- **GM rolls are simply not in that system.** Private by default, uncounted,
+  unlogged. This is not "fudging support", which would be worse than useless:
+  **an app that announced "the GM overrode this roll" would destroy the very
+  thing it was trying to permit.** It is an absence. The app does not record
+  what it has no business recording.
+
+*(One cost to accept with open eyes: GM rolls staying out of the log means the
+playtest data below is player-side only. That is a real loss of calibration
+evidence — and it is the correct trade, because data bought by making a GM
+feel watched at their own table would poison the source it came from. An
+opt-in "log my rolls too" for GMs running deliberate playtests covers the gap
+without changing the default.)*
 
 ## The GM pushes a task — and the interface teaches the rule
 
@@ -222,8 +272,12 @@ has editorial quality but **zero table evidence** — it was never playtested.
 on numbers nobody has, and the 1995 edition is treated as more authoritative
 than the 2004 draft for precisely this reason — it had play behind it.
 
-**An app with a seeded generator and an attempt log can produce that evidence
-for the first time since 1986.** Not opinions about whether a rule feels right:
+**An app with a server-side roll log can produce that evidence for the first
+time since 1986 — and produce it clean.** This is the quiet dividend of rolling
+on the server: the log is **authoritative rather than self-reported**, and
+self-reported play data is worthless, because people remember and report the
+memorable rolls. A server log has no opinion about which rolls were
+interesting. Not opinions about whether a rule feels right:
 the actual distribution of rolls, modifiers, ease factors and QRs across real
 sessions. Board #4409's open question — whether the QR2 threshold belongs at
 SC/5 (1986 and 1995) or SC/4 (2026) — is answerable from a few thousand logged

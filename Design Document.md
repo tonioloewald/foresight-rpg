@@ -2276,3 +2276,65 @@ gravity of the project changes — effort flows to the pretty thing, because
 progress there is visible and progress in the rules is not. The invariant is
 not a technical preference; it is the thing that will still be arguing for the
 rules when nobody feels like arguing for them.*
+
+## Players cheat to win; GMs cheat to keep players alive (2026-12-08, Tonio)
+
+*"Rolls can take place on the server and be logged. So a player who rolls
+excessively is recorded. In practice players cheat to win, GMs cheat to keep
+players alive."*
+
+Three rulings are packed into that, and the third is the one that shapes the
+software.
+
+**1. The record, not the proof.** An earlier design here used commit-reveal so
+that a relayed roll could be proved honest. It worked, and it answered the
+wrong question. **Nobody types "87" when they rolled 12** — faking a number is
+rare, awkward and socially expensive. People **roll again**, which is easy and
+deniable. A cryptographic proof that *this* roll was honest says nothing
+whatever about the four before it. **A count does.** So the roll happens on the
+server and is logged, and the mechanism is arithmetic rather than cryptography.
+
+**2. "Recorded", not "prevented".** The verb is the ruling. This is
+**the tool warns, it does not forbid** arriving somewhere new: the character
+builder confirms an overspend and then lets you overspend; the dice log counts
+and then lets you roll. **Cheating at a table is a social problem with a social
+fix, and the only thing software needs to contribute is to stop hiding it.**
+Which also settles how the count is surfaced — **to the GM, looked up, never
+announced.** A live *"Bob has rolled 4 times"* banner is an accusation machine
+that would poison a friendly table in a single evening.
+
+**3. The asymmetry, which is the real design.** A player's fudge is
+**extractive**: it takes from the table's shared fiction for one person's
+benefit, and everyone else is poorer for it without having been asked. A GM's
+fudge is **custodial**: the softened blow exists to protect the story and the
+people playing it. It is printed advice in the GM section of nearly every RPG
+ever published, and at most tables it is **part of the craft, not a defect of
+it**.
+
+> **A system that prevented GM fudging would be worse than one that prevented
+> neither.** It would remove the oldest safety valve the hobby has, in the name
+> of a purity nobody asked for.
+
+So the build is deliberately asymmetric: player rolls go through the server and
+are counted; **GM rolls are simply not in that system** — private, uncounted,
+unlogged. Not *fudging support*, which would be worse than useless, because an
+app that announced *"the GM overrode this roll"* would destroy the very thing
+it was trying to permit. **An absence.** The app does not record what it has no
+business recording.
+
+The cost is taken with open eyes: the calibration log is then player-side only,
+which is a genuine loss of evidence for a project that has been short of
+evidence since 1986. It is still the right trade. **Data bought by making a GM
+feel watched at their own table would poison the source it came from**, and an
+opt-in "log mine too" for a deliberate playtest closes the gap without touching
+the default.
+
+*Designer's Note: the general lesson is that an honest rule about cheating has
+to start from what people actually do rather than from what the threat model
+says they could. The threat model says "a client could report a result it
+didn't earn", and it is correct, and almost nobody does it. The table says
+"someone rolled four times and took the best, and the GM quietly turned a
+killing blow into a bad wound", and both of those happen constantly — and only
+one of them is a problem. Software that cannot tell those two apart will either
+permit everything or break the game, and it will break it on the GM's side,
+because the GM is the one it is easiest to instrument.*
